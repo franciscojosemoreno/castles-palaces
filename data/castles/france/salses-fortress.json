@@ -1,0 +1,104 @@
+{
+  "id": "salses-fortress",
+  "name": "Salses Fortress",
+  "local_name": "Forteresse de Salses",
+  "alternate_names": [
+    "Forteresse de Salses"
+  ],
+  "type": "fortress",
+  "status": "published",
+  "featured": false,
+  "priority_score": 55,
+  "country": "france",
+  "region": "Occitanie — Pyrénées-Orientales, Roussillon, 16 km north of Perpignan",
+  "nearest_city": "Perpignan",
+  "address": "Le Portichol, 66600 Salses-le-Château, France",
+  "lat": 42.8396,
+  "lng": 2.9188,
+  "unesco": false,
+  "built_label": "1497–1504",
+  "architectural_style": "Half-sunken fortress, transition from medieval castle to bastioned fort",
+  "opening_hours": {
+    "seasonal_note": "Check the official website for current opening hours."
+  },
+  "booking_required": false,
+  "official_tickets_url": "https://www.forteresse-salses.fr/",
+  "best_season": "Year-round",
+  "accessibility": "According to the GetYourGuide page, the experience is wheelchair accessible.",
+  "tagline": "A half-sunken fort built for the Catholic Monarchs on the old border between Catalonia and France",
+  "highlights": [
+    "Half-sunken fortress of 1497–1504, a design between the medieval castle and the bastioned fort",
+    "Moats 12 to 15 metres wide around a plan of about 115 × 90 metres",
+    "The Tour de l'Hommage, a keep with seven levels",
+    "Stables for up to 300 horses and the chapel of St Sebastian",
+    "Self-guided audio tour on your phone"
+  ],
+  "description": "Salses Fortress stands on the old border between Catalonia and France, about 16 km north of Perpignan, where it guarded the narrow passage between the Corbières maritimes and the Leucate lagoon. It was built in 1497–1504 for the Catholic Monarchs, Ferdinand II of Aragon and Isabella of Castile, after the French army destroyed the village and castle of Salses in 1496. The engineer was Francisco Ramiro López. The fortress is half sunk into the ground, a design from the transition between the medieval castle and the bastioned fortress. It measures about 115 by 90 metres and is surrounded by moats 12 to 15 metres wide. The keep, the Tour de l'Hommage, has seven levels, and there are stables for up to 300 horses and a chapel of St Sebastian.\n\nIn 1503, still unfinished, the fort withstood a siege by Louis XII. During the Thirty Years' War the French took it on 20 July 1639 after 40 days of resistance, the Spanish retook it on 6 January 1640, and France conquered it for good on 5 September 1642. After the Treaty of the Pyrenees (1659) Roussillon became French and the fort lost its strategic value. It served as a prison from 1682, and Vauban judged it obsolete in 1691. It has been a listed historic monument since 1886 and is run by the Centre des monuments nationaux.\n\nThe GetYourGuide ticket includes entry and a self-guided audio tour on your phone. Bring a charged smartphone and headphones, which are not included.",
+  "history": "Salses Fortress was built in 1497–1504 for the Catholic Monarchs, Ferdinand II of Aragon and Isabella of Castile, after the French army destroyed the village and castle of Salses in 1496. It defended the narrow passage between the Corbières maritimes and the Leucate lagoon, on the old border between Catalonia and France. The engineer was Francisco Ramiro López. The half-sunken design belongs to the transition between the medieval castle and bastioned fortification.\n\nIn 1503 the fort, still unfinished, withstood a siege by Louis XII; a mine explosion caused hundreds of casualties. Emperor Charles V visited in 1538.\n\nDuring the Thirty Years' War the French took the fortress on 20 July 1639 after 40 days of resistance. The Spanish recovered it on 6 January 1640, and France conquered it for good on 5 September 1642. The Treaty of the Pyrenees (1659) gave Roussillon to France and the fort lost its strategic value.\n\nFrom 1682 Salses was a prison. Among the prisoners were people connected with the Affair of the Poisons. In 1691 Vauban ordered the parapets lowered, judged the fort obsolete and proposed demolishing it, but the sheer mass of the work made that impracticable. It has been a listed historic monument since 1886 and is managed by the Centre des monuments nationaux.",
+  "how_to_visit": "**Tickets:** The GetYourGuide ticket includes entry to the fortress and a self-guided audio tour on your phone. Bring a charged smartphone and headphones; they are not included. According to the GetYourGuide page, the experience is wheelchair accessible.\n\n**Getting there:** The fortress is about 16 km north of Perpignan, next to the A9 motorway and the RN9 road.\n\n**Opening hours:** Check the official website for current opening hours.",
+  "faqs": [
+    {
+      "question": "What does the GetYourGuide ticket include?",
+      "answer": "It includes entry to Salses Fortress and a self-guided audio tour on your phone. Bring a charged smartphone and headphones, which are not included."
+    },
+    {
+      "question": "Who built Salses Fortress?",
+      "answer": "It was built in 1497–1504 for the Catholic Monarchs, Ferdinand II of Aragon and Isabella of Castile. The engineer was Francisco Ramiro López."
+    },
+    {
+      "question": "Why was Salses Fortress built?",
+      "answer": "The French army destroyed the village and castle of Salses in 1496. The new fortress defended the narrow passage between the Corbières maritimes and the Leucate lagoon, on the old border between Catalonia and France."
+    },
+    {
+      "question": "Was Salses Fortress a prison?",
+      "answer": "Yes, from 1682. Among the prisoners were people connected with the Affair of the Poisons."
+    },
+    {
+      "question": "Is Salses Fortress wheelchair accessible?",
+      "answer": "According to the GetYourGuide page, the experience is wheelchair accessible."
+    }
+  ],
+  "hero_image": {
+    "url": "/images/castles/salses-fortress.webp",
+    "alt": "Salses Fortress (Forteresse de Salses), Roussillon, France: low brick and stone bastions on open ground",
+    "credit": "tiger rus / Wikimedia Commons, CC BY 3.0",
+    "width": 1000,
+    "height": 750
+  },
+  "gallery": [],
+  "og_image": "/images/castles/salses-fortress.webp",
+  "instagram_tag": "#forteressedesalses",
+  "meta_title": "Salses Fortress: Spanish Border Fort in Roussillon",
+  "meta_description": "Salses Fortress in Roussillon: a half-sunken fort of 1497–1504 built for the Catholic Monarchs. History, visiting tips and entry tickets from €35.",
+  "tags": [
+    "fortress",
+    "roussillon",
+    "catholic-monarchs",
+    "vauban",
+    "prison",
+    "pyrenees-orientales"
+  ],
+  "last_updated": "2026-11-26",
+  "routes": [],
+  "gyg_location_id": "169008",
+  "gyg_direct_link_override": true,
+  "gyg_search_query": "Salses Fortress entry ticket audio tour",
+  "gyg_widget_type": "activities",
+  "gyg_num_results": 1,
+  "gyg_featured_tours": [
+    {
+      "tour_id": "1580256",
+      "title": "Salses Fortress: Entry Ticket & Self-Guided Audio Tour",
+      "type": "entry_ticket",
+      "duration": "1 hour",
+      "price_from": 35,
+      "rating": null,
+      "reviews": 0,
+      "is_top_pick": false,
+      "covers_castles": [
+        "salses-fortress"
+      ],
+      "booking_url_override": "https://www.getyourguide.com/france-l169008/salses-fortress-entry-ticket-self-guided-audio-tour-t1580256/?partner_id=XDLEZT9&utm_medium=online_publisher"
+    }
+  ]
+}
