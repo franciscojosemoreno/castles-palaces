@@ -18,7 +18,13 @@
     "thumbnail_image": {
       "url": "/images/countries/france-thumb.webp",
       "alt": "Château de Chambord reflected in the Loire River at dawn"
-    }
+    },
+    "faq_extra": [
+      {
+        "question": "How many castles are there in France?",
+        "answer": "There is no official count. The figure most often quoted is around 45,000 châteaux, a number that includes manor houses and country houses; the count of officially listed châteaux and manors is in the low thousands. This guide lists {N} castles and palaces in France."
+      }
+    ]
   },
   {
     "slug": "georgia",
@@ -74,7 +80,13 @@
     "thumbnail_image": {
       "url": "/images/castles/malbork-castle.webp",
       "alt": "Malbork Castle's brick towers reflected in the Nogat River"
-    }
+    },
+    "faq_extra": [
+      {
+        "question": "How many castles are there in Poland?",
+        "answer": "There is no official count, and the number depends on what is counted as a castle. Travel and heritage guides usually put it at around 450–500 castles and castle ruins, with Lower Silesia holding the largest share, while palaces and manor houses run into the thousands. This guide lists {N} castles and palaces in Poland."
+      }
+    ]
   },
   {
     "slug": "spain",
@@ -393,7 +405,8 @@
     "thumbnail_image": {
       "url": "/images/countries/greece-thumb.webp",
       "alt": "Rhodes medieval city walls overlooking the Aegean"
-    }
+    },
+    "hub_intro_extra": "Greek castles are mostly the work of the Venetians, the Crusader princes and the Knights of St John, who built after the Fourth Crusade of 1204. [Chlemoutsi Castle](/castles/greece/chlemoutsi-castle) was built in 1220–1223 by Geoffrey I of Villehardouin, ruler of the Principality of Achaea, and [Methoni Castle](/castles/greece/methoni-castle) began after Venice acquired the site in 1209. Older layers are listed too: [Phaistos Palace](/castles/greece/phaistos-palace) is a Minoan palace dating from about 1850 BC."
   },
   {
     "slug": "latvia",
@@ -468,7 +481,8 @@
     "thumbnail_image": {
       "url": "/images/countries/estonia-thumb.webp",
       "alt": "Narva Castle on the banks of the Narva River"
-    }
+    },
+    "hub_intro_extra": "Estonia's castles were built in the 13th and 14th centuries by the Danish crown, the Sword Brothers, the Livonian Order and the bishops of Ösel-Wiek. [Toompea Castle](/castles/estonia/toompea-castle) in Tallinn began as a Danish stone castle in 1227, and [Viljandi Castle Ruins](/castles/estonia/viljandi-castle) date from the Sword Brothers' fortification of 1224. The manors listed here are later: the Baroque main house at [Palmse Manor](/castles/estonia/palmse-manor) was built by the von der Pahlen family in the 1720s and expanded in the 1780s."
   },
   {
     "slug": "luxembourg",
@@ -546,7 +560,8 @@
     "thumbnail_image": {
       "url": "/images/countries/isle-of-man-thumb.webp",
       "alt": "Castle Rushen limestone keep in Castletown, Isle of Man"
-    }
+    },
+    "hub_intro_extra": "Isle of Man castles reflect the island's Norse and English history, and the two in this guide show both sides. [Castle Rushen](/castles/isle-of-man/castle-rushen) in Castletown developed from a Norse-period fortification under the Kings of Man, passed to the Scottish Guardians in 1266 and came under English control in the early 14th century. [Peel Castle](/castles/isle-of-man/peel-castle) on St Patrick's Isle began as a 6th-century ecclesiastical site, with a Viking-age Round Tower and curtain walls built in the 1390s."
   },
   {
     "slug": "jersey",
@@ -611,7 +626,8 @@
     "thumbnail_image": {
       "url": "/images/countries/bosnia-thumb.webp",
       "alt": "Počitelj citadel rising above the Neretva River"
-    }
+    },
+    "hub_intro_extra": "Castles in Bosnia and Herzegovina fall into two groups: fortresses of the medieval Kingdom of Bosnia and forts built or reworked under the Ottomans after the conquest of 1463. [Jajce Fortress](/castles/bosnia/jajce-fortress), built from 1380 above the Pliva–Vrbas confluence, served as the kingdom's capital, while [Travnik Fortress](/castles/bosnia/travnik-fortress), built from 1464, was the residence of the Ottoman viziers from the late 17th century until 1850. [Počitelj Citadel](/castles/bosnia/pocitelj-citadel), founded in 1383, shows both layers: a medieval fortress that the Ottomans developed into a fortified town."
   },
   {
     "slug": "turkey",
@@ -626,7 +642,8 @@
     "thumbnail_image": {
       "url": "/images/countries/turkey-thumb.webp",
       "alt": "Yedikule Fortress walls in Istanbul at dusk"
-    }
+    },
+    "hub_intro_extra": "Castles in Turkey range from Byzantine walls and Seljuk coastal fortresses to Ottoman palaces. [Yedikule Fortress](/castles/turkey/yedikule-fortress) in Istanbul incorporates the Theodosian Walls of 413, with towers added by Mehmed II after 1453, while [Alanya Castle](/castles/turkey/alanya-castle) on the southern coast was built in 1226 under the Seljuk sultan Alaeddin Kayqubad I. The palaces in Turkey listed here are all Ottoman, most of them 19th-century Bosphorus palaces such as [Dolmabahçe Palace](/castles/turkey/dolmabahce-palace), built between 1843 and 1856."
   },
   {
     "slug": "north-macedonia",
@@ -673,7 +690,8 @@
         "question": "Are there castles on Gozo?",
         "answer": "Yes — the [Gozo Citadel](/castles/malta/gozo-citadel) in Victoria, Gozo's fortified hilltop capital."
       }
-    ]
+    ],
+    "hub_intro_extra": "Malta's castles and forts were shaped mostly by the Knights of St John, who arrived in 1530 and built the new capital, Valletta, after the Great Siege of 1565. Some sites are older: [Fort St. Angelo](/castles/malta/fort-st-angelo) in Birgu goes back to the Norman Castrum Maris established after Roger I of Sicily conquered Malta in 1091, and [Mdina](/castles/malta/mdina) was fortified by the Arabs in the 9th century. [Fort St. Elmo](/castles/malta/fort-st-elmo), the star-shaped fort built in 1553, lost its entire garrison in the 1565 siege."
   },
   {
     "slug": "san-marino",
@@ -691,7 +709,8 @@
     "thumbnail_image": {
       "url": "/images/countries/san-marino-thumb.webp",
       "alt": "Guaita Tower and Mount Titano, Republic of San Marino"
-    }
+    },
+    "hub_intro_extra": "San Marino's castles are three towers on Mount Titano: [Guaita Tower](/castles/san-marino/guaita-tower), first built in the 11th century, [Cesta Tower](/castles/san-marino/cesta-tower), from 1253, and Montale, from about 1353. Below them, the [Palazzo Pubblico](/castles/san-marino/palazzo-pubblico) is a neo-Gothic government palace built between 1884 and 1894 to designs by Francesco Azzurri."
   },
   {
     "slug": "kosovo",
@@ -727,7 +746,8 @@
     "thumbnail_image": {
       "url": "/images/countries/moldova-thumb.webp",
       "alt": "Soroca Fortress on the Dniester River, northern Moldova"
-    }
+    },
+    "hub_intro_extra": "Castles in Moldova are mostly frontier fortresses on the Dniester, begun under Stephen the Great of Moldavia in the late 15th century. [Soroca Fortress](/castles/moldova/soroca-fortress) was first built in wood and earth in 1499 and rebuilt in stone by Petru Rareș in the 1540s, while [Bender Fortress](/castles/moldova/bender-tighina-fortress) became a large stone fortress under the Ottomans, who took it in 1538. The third site, [Mimi Castle](/castles/moldova/mimi-castle), is a French-style château built around 1900 by Constantin Mimi, the last imperial governor of Bessarabia."
   },
   {
     "slug": "monaco",

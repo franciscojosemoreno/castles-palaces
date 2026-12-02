@@ -71,9 +71,12 @@ export default async function CountryPage({ params }: PageProps) {
   // Generated from the data for every country; a country with hand-written hub_faqs keeps its own (the pilot
   // hub, Malta, also gets the capital question and the palaces question).
   const palacesFaq = countryData.show_seo_sections ? buildPalacesFaq(country, countryData.name, castles) : null;
-  const allFaqs = countryData.show_seo_sections
+  const baseFaqs = countryData.show_seo_sections
     ? [...(countryData.hub_faqs ?? []), ...capitalFaq, ...(palacesFaq ? [palacesFaq] : [])]
     : (countryData.hub_faqs ?? buildHubFaqs(country, countryData.name, castles));
+  // Hand-written extra questions (data/countries.json faq_extra); "{N}" is the live count so it never drifts.
+  const extraFaqs = (countryData.faq_extra ?? []).map((faq) => ({ ...faq, answer: faq.answer.replace('{N}', String(castles.length)) }));
+  const allFaqs = [...baseFaqs, ...extraFaqs];
   // Regions: the pilot hub keeps its hand-tuned "by area" list; every other country gets one from the region field.
   const regionGroups = !countryData.show_seo_sections && castles.length >= 4 ? groupByRegion(castles) : [];
   const showRegions = worthShowingRegions(regionGroups); // nothing to say when every region has a single castle
@@ -125,6 +128,12 @@ export default async function CountryPage({ params }: PageProps) {
         />
 
         {intro2 && <p className="text-[#333] leading-relaxed mt-6 max-w-3xl">{intro2}</p>}
+        {countryData.hub_intro_extra && (
+          <p
+            className="text-[#333] leading-relaxed mt-4 max-w-3xl"
+            dangerouslySetInnerHTML={{ __html: renderEditorialHtml(countryData.hub_intro_extra) }}
+          />
+        )}
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-8">
           {castles.map((castle) => (

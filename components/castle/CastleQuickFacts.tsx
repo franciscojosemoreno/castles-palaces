@@ -69,7 +69,7 @@ export default function CastleQuickFacts({ castle }: CastleQuickFactsProps) {
     castle.opening_hours && {
       icon: '🕐',
       label: 'Hours',
-      value: formatHoursShort(castle.opening_hours),
+      value: castle.hours_short ?? formatHoursShort(castle.opening_hours),
     },
     hotelOnly && {
       icon: '🏨',

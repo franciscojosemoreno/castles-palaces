@@ -82,6 +82,8 @@ export interface Castle {
   description: string;
   history: string;
   how_to_visit?: string;
+  // One-line text for Quick Facts > Hours when the Mon–Sun fields cannot say it (closure, seasonal hours, no source).
+  hours_short?: string;
   // Short "{name} tickets" section rendered just before How to Visit (blank line = new paragraph;
   // markdown links allowed). Any € amount in it must equal the active GetYourGuide tour price.
   tickets_text?: string;
@@ -161,6 +163,11 @@ export interface Country {
   seo_description_override?: string;
   intro_paragraph_2?: string; // use "{N}" as a placeholder for the live castle count
   hub_faqs?: FAQ[]; // answers may use [text](/castles/...) markdown links
+  // Short paragraph shown under the hub's second intro paragraph: what sets this country's castles apart.
+  // Facts only from the country's own fichas; markdown links to /castles/... allowed.
+  hub_intro_extra?: string;
+  // Extra hub FAQs appended after the generated ones (visible FAQ, no FAQPage markup). "{N}" = live castle count.
+  faq_extra?: FAQ[];
 }
 
 export interface Route {
