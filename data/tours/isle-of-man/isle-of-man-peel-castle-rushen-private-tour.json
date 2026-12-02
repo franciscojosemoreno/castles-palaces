@@ -2,7 +2,7 @@
   "id": "isle-of-man-peel-castle-rushen-private-tour",
   "slug": "isle-of-man-peel-castle-rushen-private-tour",
   "name": "Isle of Man: Peel Castle & Castle Rushen Full-Day Private Tour",
-  "tagline": "Both Manx castles on one private 8-hour island circuit — Peel's Viking-era red sandstone fortress on St Patrick's Isle and Castle Rushen's medieval keep in Castletown (closed for works until March 2027)",
+  "tagline": "Both Manx castles on one private 8-hour island circuit — Peel's Viking-era red sandstone fortress on St Patrick's Isle and Castle Rushen's medieval keep in Castletown; both castles reopen in March 2027",
   "departure_country": "isle-of-man",
   "departure_city": "Cregneash",
   "visited_countries": [
@@ -20,9 +20,9 @@
     "English"
   ],
   "max_group_size": null,
-  "overview": "Full-day private tour of the Isle of Man covering both principal Manx castles — Peel Castle on St Patrick's Isle and Castle Rushen in Castletown — with entry to both listed as included. Castle Rushen is closed for works and due to reopen in March 2027, according to Manx National Heritage. The listing says entry is included, so confirm with the operator what the Castle Rushen stop covers before you book.\n\nThe 8-hour private circuit also takes in Douglas Head, the Great Laxey Wheel (exterior), Laxey Woollen Mills, King Orry's Grave, Maughold Churchyard, Tynwald Hill, Cregneash village, and The Sound at the island's southern tip. Priced per group (not per person) — price covers the entire private vehicle and guide regardless of group size. Lunch and beverages are excluded.",
+  "overview": "Full-day private tour of the Isle of Man covering both principal Manx castles — Peel Castle on St Patrick's Isle and Castle Rushen in Castletown — with entry to both listed as included. Castle Rushen is closed for works and due to reopen in March 2027, and Peel Castle is closed for the winter and reopens in March 2027, according to Manx National Heritage. Conservation works on the Barbican Wall at Peel run from November 2026 to spring 2027. The listing says entry to both is included, so confirm with the operator what each castle stop covers before you book.\n\nThe 8-hour private circuit also takes in Douglas Head, the Great Laxey Wheel (exterior), Laxey Woollen Mills, King Orry's Grave, Maughold Churchyard, Tynwald Hill, Cregneash village, and The Sound at the island's southern tip. Priced per group (not per person) — price covers the entire private vehicle and guide regardless of group size. Lunch and beverages are excluded.",
   "highlights": [
-    "Peel Castle — the red sandstone curtain-wall fortress on St Patrick's Isle above Peel Harbour, with a Viking-age Round Tower and the ruined Cathedral of St German within its walls; built on a site occupied since the 6th century CE and fortified by the Norse Kings of Man and the Isles from around 800 CE; entry fee is included",
+    "Peel Castle — the red sandstone curtain-wall fortress on St Patrick's Isle above Peel Harbour, with a Viking-age Round Tower and the ruined Cathedral of St German within its walls; built on a site occupied since the 6th century CE and fortified by the Norse Kings of Man and the Isles from around 800 CE; the listing says entry is included; Peel Castle reopens in March 2027, so confirm with the operator before you book",
     "Castle Rushen — a medieval castle built on Norse foundations in Castletown, the Isle of Man's ancient capital; the limestone keep and curtain walls have been occupied continuously since the 10th century under the Norse Kings of Man, the Scottish and English Lords of Mann, and the Stanley Earls of Derby; closed for works until March 2027, according to Manx National Heritage; the listing says entry is included, so confirm with the operator before you book",
     "Tynwald Hill — the ceremonial site of Tynwald, the Isle of Man's parliament, claimed to be the world's oldest continuously functioning legislative assembly; the tiered grass mound at St John's is where the annual Tynwald Day ceremony has taken place every year since at least the 10th century (documented since 979 CE), when enacted laws are read aloud in English and Manx Gaelic",
     "The Great Laxey Wheel (Lady Isabella) — the largest surviving working waterwheel in the world at 22 metres in diameter, built in 1854 to pump water from the Laxey lead and zinc mines; visited on an exterior stop alongside the Laxey Woollen Mills, which still produces the characteristic Manx tartan and tweeds",
@@ -68,7 +68,7 @@
       "castle_name": "Peel Castle",
       "castle_id": "peel-castle",
       "duration": "75 minutes",
-      "description": "First castle stop: Peel Castle on St Patrick's Isle, reached by a short causeway walk across Peel Harbour. Entry is included. The red sandstone castle enclosure contains the ruined Cathedral of St German (13th century, formerly the seat of the Bishop of Sodor and Man) and a Viking-age Round Tower — together representing over a thousand years of continuous occupation on this tidal island, from the 6th-century monastery associated with St Patrick through the Norse fortification of the 9th century to the late 14th-century curtain walls. The warm red sandstone, the open sky through the roofless cathedral nave, and the harbour views from the castle walls give Peel Castle a visual character unlike any other castle in the British Isles. The Moddey Dhoo (Black Dog) legend — a spectral black spaniel said to haunt the castle's passageways — is associated with this site and was recorded in 1726 by George Waldron."
+      "description": "First castle stop: Peel Castle on St Patrick's Isle, reached by a short causeway walk across Peel Harbour. Peel Castle is closed for the winter and reopens in March 2027, according to Manx National Heritage; the listing says entry is included, so confirm with the operator what this stop covers before you book. The red sandstone castle enclosure contains the ruined Cathedral of St German (13th century, formerly the seat of the Bishop of Sodor and Man) and a Viking-age Round Tower — together representing over a thousand years of continuous occupation on this tidal island, from the 6th-century monastery associated with St Patrick through the Norse fortification of the 9th century to the late 14th-century curtain walls. The warm red sandstone, the open sky through the roofless cathedral nave, and the harbour views from the castle walls give Peel Castle a distinctive visual character. The Moddey Dhoo (Black Dog) legend — a spectral black spaniel said to haunt the castle's passageways — is associated with this site and was recorded in 1726 by George Waldron."
     },
     {
       "order": 6,
@@ -96,7 +96,7 @@
     }
   ],
   "included": [
-    "Entry inside Peel Castle",
+    "Entry inside Peel Castle (listed in the tour; Peel Castle reopens in March 2027, so confirm with the operator)",
     "Entry inside Castle Rushen (listed in the tour; the castle is closed for works until March 2027, so confirm with the operator)",
     "Private vehicle and guide for the day",
     "All transport between sites on the Isle of Man"
@@ -108,15 +108,15 @@
   "meeting_point": "Cregneash, Isle of Man — confirm exact pickup point at booking",
   "tips": [
     "This is a private tour — the €466 price covers the entire group (vehicle + guide), not per person; it represents good value for groups of 3 or more splitting the cost",
-    "Both Peel Castle and Castle Rushen are managed by Manx National Heritage and have seasonal opening (April–October); the tour should be timed within the open season. Castle Rushen is closed for works and due to reopen in March 2027, according to Manx National Heritage, so for Castle Rushen the earliest visit is the 2027 season; check before you book.",
+    "Both Peel Castle and Castle Rushen are managed by Manx National Heritage and have seasonal opening (April–October); the tour should be timed within the open season. Castle Rushen is closed for works and due to reopen in March 2027, and Peel Castle is closed for the winter and reopens in March 2027, according to Manx National Heritage. The earliest visit to either castle is the 2027 season; check before you book.",
     "The Isle of Man is a Crown Dependency, not part of the UK or EU — UK and EU citizens do not need a passport but non-EU/non-UK nationalities should check entry requirements; the island uses the Isle of Man pound (pegged to GBP)",
     "The Great Laxey Wheel is an exterior stop; the Laxey Woollen Mills is a working factory floor visit — both are unusual industrial heritage stops that distinguish this tour from a purely military-castle itinerary",
     "Cregneash is the home of the Manx Loaghtan sheep — the native Manx breed with four or sometimes six horns, the breed used for the traditional salt-cured Manx meat that appears on the island's restaurant menus"
   ],
   "faqs": [
     {
-      "question": "Is Castle Rushen open on this tour?",
-      "answer": "Castle Rushen is closed for works and due to reopen in March 2027, according to Manx National Heritage. The tour listing says Castle Rushen entry is included, so the Castle Rushen stop may not be available until the castle reopens. Confirm with the operator what that stop covers before you book, and check the Manx National Heritage website for the reopening date."
+      "question": "Are Castle Rushen and Peel Castle open on this tour?",
+      "answer": "Castle Rushen is closed for works and due to reopen in March 2027, and Peel Castle is closed for the winter and reopens in March 2027, according to Manx National Heritage. The tour listing says entry to both castles is included, so the castle stops may not be available until they reopen. Confirm with the operator what each stop covers before you book, and check the Manx National Heritage website for the reopening dates."
     },
     {
       "question": "Is the €466 price per person or per group?",
@@ -137,6 +137,6 @@
   },
   "meta": {
     "title": "Isle of Man: Peel Castle & Castle Rushen Full-Day Private Tour",
-    "description": "Private 8-hour Isle of Man tour of Peel Castle and Castle Rushen. Rushen is closed until March 2027; confirm with the operator. €466 per group."
+    "description": "Private 8-hour Isle of Man tour of Peel Castle and Castle Rushen. Both reopen March 2027; confirm with the operator. €466 per group."
   }
 }
