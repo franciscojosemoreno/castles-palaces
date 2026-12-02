@@ -33,7 +33,7 @@
   "official_tickets_url": "https://www.villapisani.beniculturali.it",
   "visit_duration": "1.5–2.5 hours, including the park and the Maze of Love",
   "best_season": "Spring to autumn — the park and boxwood maze are best experienced with good light and dry conditions",
-  "accessibility": "The ground-floor state rooms and much of the park are accessible on level ground; the villa's upper floors and the maze's gravel paths present some limitations. Contact the museum directly regarding specific accessibility requirements.",
+  "accessibility": "The ground-floor state rooms and much of the park are accessible on level ground; the villa's upper floors and the maze's gravel paths present some limitations. Contact the museum directly regarding specific accessibility requirements. The GetYourGuide Brenta Riviera tour is not wheelchair accessible.",
   "booking_advance_days": 0,
   "tagline": "Napoleon bought it, Mussolini and Hitler first met inside it, and its nine-ring boxwood maze is one of the largest in Europe — a Venetian villa built to occupy an entire bend of the Brenta Canal",
   "highlights": [
@@ -69,8 +69,8 @@
   "gallery": [],
   "og_image": "/images/castles/villa-pisani.webp",
   "instagram_tag": "#villapisani",
-  "meta_title": "Villa Pisani Stra: Tickets, Maze & Visitor Guide 2026",
-  "meta_description": "Visit Villa Pisani on the Brenta Riviera — the Venetian villa Napoleon bought, where Mussolini and Hitler first met, with Tiepolo frescoes and Europe's largest boxwood maze. From €19.",
+  "meta_title": "Villa Pisani Stra: Maze, Frescoes & Visitor Guide 2026",
+  "meta_description": "Villa Pisani, Stra: the Venetian villa Napoleon bought, with Tiepolo frescoes and a nine-ring boxwood maze. Brenta Riviera villas with entry from €130.",
   "tags": [
     "italy",
     "veneto",
@@ -80,32 +80,32 @@
     "garden",
     "maze"
   ],
-  "last_updated": "2026-09-13",
+  "last_updated": "2026-12-02",
   "routes": [],
   "nearby_castles": [
     "doges-palace",
     "san-pelagio-castle"
   ],
   "gyg_location_id": "151263",
-  "gyg_search_query": "Villa Pisani Stra Veneto entrance tickets",
+  "gyg_search_query": "Villa Pisani Stra Brenta Riviera villas tour Padua",
   "gyg_widget_type": "activities",
   "gyg_num_results": 2,
   "gyg_featured_tours": [
     {
-      "tour_id": "1446252",
-      "title": "Villa Pisani Entrance Tickets",
-      "type": "entry_ticket",
-      "duration": "1.5–2.5 hours",
-      "price_from": 19,
-      "rating": null,
-      "reviews": 0,
+      "tour_id": "897018",
+      "title": "Tour of the Venetian Villas of the Brenta Riviera from Padua and the Euganean Thermal Baths",
+      "type": "guided_tour",
+      "duration": "4 hours",
+      "price_from": 130,
+      "rating": 4.6,
+      "reviews": 3,
       "is_top_pick": false,
-      "booking_url_override": "https://www.getyourguide.com/stra-veneto-l151263/villa-pisani-entrance-tickets-t1446252/?partner_id=XDLEZT9&utm_medium=online_publisher",
       "covers_castles": [
         "villa-pisani"
       ],
-      "note": "Rating/review count could not be verified via automated fetch (GetYourGuide returns 403 to non-browser requests) — confirm current rating directly on the GYG dashboard before relying on it. €19 per person, skip-the-line entry ticket."
+      "booking_url_override": "https://www.getyourguide.com/stra-veneto-l151263/tour-of-the-venetian-villas-of-the-brenta-riviera-from-padua-and-the-euganean-spas-t897018/?partner_id=XDLEZT9&utm_medium=online_publisher"
     }
   ],
-  "gyg_direct_link_override": true
+  "gyg_direct_link_override": true,
+  "how_to_visit": "**Tickets:** The GetYourGuide product is a 4-hour minivan tour of the Brenta Riviera from Padua. It includes entry to Villa Pisani and Villa Widmann; the visit inside Villa Pisani is on your own. Groups are limited to 8 people, and the guide speaks Italian, English, Spanish and Portuguese. The tour is not wheelchair accessible. The provider says the gardens of Villa Pisani can be closed for works, so check the official website for the gardens."
 }

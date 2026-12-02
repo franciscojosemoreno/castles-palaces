@@ -43,6 +43,18 @@ const nextConfig: NextConfig = {
         destination: '/castles/spain/belmez-castle',
         permanent: true,
       },
+      // GetYourGuide deactivated these two products (2-dic-2026): the tour pages described them, so they
+      // are gone and go to the castle page. statusCode 301 (instead of `permanent`, which is a 308).
+      {
+        source: '/tours/switzerland/interlaken-lake-thun-castles',
+        destination: '/castles/switzerland/thun-castle',
+        statusCode: 301,
+      },
+      {
+        source: '/tours/germany/frankfurt-eltz-castle-moselle',
+        destination: '/castles/germany/eltz-castle',
+        statusCode: 301,
+      },
       // Old tour slug retired; the same tour_id (1363721) is already covered by this existing page.
       {
         source: '/tours/slovakia/piestany-beckov-trencin-cicmany-tour',
