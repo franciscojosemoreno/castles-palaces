@@ -49,6 +49,14 @@
     {
       "question": "Who was Brian Boru and what is his connection to the Rock of Cashel?",
       "answer": "Brian Boru (c. 941–1014) was King of Munster and later High King of Ireland — the most powerful political figure in Irish history before the Norman invasion. He was inaugurated as King of Munster at the Rock of Cashel around 977. He is celebrated for breaking Viking power in Ireland at the Battle of Clontarf in 1014, though he was killed in his tent on the day of the battle. His dynasty, the Dál Cais, gave Cashel its position as the most important site in southern Ireland."
+    },
+    {
+      "question": "How much are Rock of Cashel tickets?",
+      "answer": "The GetYourGuide Rock of Cashel, Folklore Museum and Town Tour, a 2.5-hour guided tour with entry fees included, starts from €69. For standard admission prices to the Rock of Cashel, check the Heritage Ireland website."
+    },
+    {
+      "question": "Do you need to book Rock of Cashel tickets in advance?",
+      "answer": "Tickets are sold at the visitor centre at the base of the rock, so you can buy them on arrival. You can also reserve the guided tour online through GetYourGuide, and the Heritage Ireland website lists current prices and opening hours."
     }
   ],
   "hero_image": {
@@ -61,8 +69,8 @@
   "gallery": [],
   "og_image": "/images/castles/rock-of-cashel.webp",
   "instagram_tag": "#rockofcashel",
-  "meta_title": "Rock of Cashel: Tickets, Tours & Visitor Guide 2026",
-  "meta_description": "Visit the Rock of Cashel — Ireland's most dramatic medieval site and ancient seat of the Kings of Munster. Book tickets and explore Cormac's Chapel and the Gothic Cathedral.",
+  "meta_title": "Rock of Cashel Tickets, Tours & Opening Hours",
+  "meta_description": "Rock of Cashel tickets and tours: Cormac's Chapel, the Gothic cathedral and Golden Vale views. A guided visit with entry fees included starts from €69.",
   "tags": [
     "medieval",
     "romanesque",
@@ -70,7 +78,7 @@
     "instagram-worthy",
     "celtic"
   ],
-  "last_updated": "2026-05-01",
+  "last_updated": "2026-12-02",
   "routes": [
     "ireland-heritage-trail"
   ],
@@ -94,5 +102,6 @@
       "booking_url_override": "https://www.getyourguide.com/cashel-l182131/cashel-rock-of-cashel-folklore-museum-and-town-tour-t951621/?partner_id=XDLEZT9&utm_medium=online_publisher"
     }
   ],
-  "gyg_direct_link_override": true
+  "gyg_direct_link_override": true,
+  "tickets_text": "The GetYourGuide Rock of Cashel, Folklore Museum and Town Tour is a 2.5-hour guided tour priced from €69, with entry fees included. Standard tickets are sold at the visitor centre at the base of the rock, so you can also buy them on arrival. For current admission prices and opening hours, check the [Heritage Ireland page for the Rock of Cashel](https://www.heritageireland.ie/places-to-visit/rock-of-cashel/)."
 }

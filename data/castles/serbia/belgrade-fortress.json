@@ -29,7 +29,7 @@
   "price_adult": 0,
   "price_child": 0,
   "booking_required": false,
-  "official_tickets_url": "https://www.beograd.rs/",
+  "official_tickets_url": "https://www.beogradskatvrdjava.co.rs/?lang=en",
   "visit_duration": "1.5–3 hours",
   "best_season": "April to October — the park is lively and the river views are at their best at sunset",
   "accessibility": "The park paths and upper terrace are largely accessible. Underground tours and medieval stairways are not wheelchair accessible. The outer park areas are suitable for all visitors.",
@@ -53,6 +53,14 @@
     {
       "question": "What is the Roman well and why is it famous?",
       "answer": "The Roman well at Kalemegdan is actually an Austrian engineering feat built in the 1720s, not by the Romans — the name is simply colloquial. It was drilled 60 metres into the rock to provide a water supply independent of a besieged city above. The well became famous when Alfred Hitchcock visited Belgrade in the 1960s and reportedly declared it his favourite spot in the city, entranced by the perfect circle of light at the bottom. The story has made it one of Belgrade's most-photographed sites."
+    },
+    {
+      "question": "How much are Belgrade Fortress tickets?",
+      "answer": "Entry to Belgrade Fortress and its grounds is free. The GetYourGuide Guided City Tour and Kalemegdan Fortress Visit starts from €38 per person; for charges at individual attractions, check the official Belgrade Fortress website."
+    },
+    {
+      "question": "Do you need to book Belgrade Fortress tickets in advance?",
+      "answer": "No booking is needed to enter the fortress, because entry is free. Guided visits, including the underground tour, can be reserved in advance through GetYourGuide, and the official Belgrade Fortress website lists current opening hours."
     }
   ],
   "hero_image": {
@@ -65,8 +73,8 @@
   "gallery": [],
   "og_image": "/images/castles/belgrade-fortress.webp",
   "instagram_tag": "#kalemegdan",
-  "meta_title": "Belgrade Fortress (Kalemegdan): Guide, Tours & Visitor Info 2026",
-  "meta_description": "Explore Belgrade Fortress (Kalemegdan) — free entry, Roman wells, Cold War bunkers and sunset views over two rivers. Book underground tours and guided visits.",
+  "meta_title": "Belgrade Fortress Tickets, Tours & Opening Hours",
+  "meta_description": "Belgrade Fortress tickets: entry to Kalemegdan is free; guided city visits start from €38 per person. Roman well, Cold War bunkers and river views at sunset.",
   "tags": [
     "roman",
     "byzantine",
@@ -78,7 +86,7 @@
     "balkans",
     "sunset-views"
   ],
-  "last_updated": "2026-09-02",
+  "last_updated": "2026-12-02",
   "routes": [],
   "nearby_castles": [
     "golubac-fortress",
@@ -107,5 +115,6 @@
       "pricing_unit": "person"
     }
   ],
-  "gyg_direct_link_override": true
+  "gyg_direct_link_override": true,
+  "tickets_text": "Entry to Belgrade Fortress and its grounds is free, so you do not need a ticket just to walk in. The GetYourGuide Guided City Tour and Kalemegdan Fortress Visit is a guided tour priced from €38 per person, lasting between 1.5 and 4 hours. For current opening hours and paid attractions, check the [official Belgrade Fortress website](https://www.beogradskatvrdjava.co.rs/?lang=en)."
 }

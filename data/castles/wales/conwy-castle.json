@@ -49,6 +49,14 @@
     {
       "question": "Can I walk along Conwy's medieval town walls?",
       "answer": "Yes — the town walls of Conwy are among the best-preserved medieval town walls in Europe, running for 1.3km with 21 towers and three gateways. Access to parts of the wall walk is included with castle admission. Some sections of the walls can be accessed for free from various points around the town. The walls circuit takes about 45 minutes to walk completely."
+    },
+    {
+      "question": "How much are Conwy Castle tickets?",
+      "answer": "The GetYourGuide Conwy Castle Guided Tour, a 1-hour guided tour, starts from €20. For general admission to the castle and town walls, check Cadw's website for current prices."
+    },
+    {
+      "question": "Do you need to book Conwy Castle tickets in advance?",
+      "answer": "Walk-up entry to the castle is available, so booking ahead is not required for a standard visit. You can also reserve the guided tour online through GetYourGuide, and Cadw's website lists current prices and opening hours."
     }
   ],
   "hero_image": {
@@ -61,15 +69,15 @@
   "gallery": [],
   "og_image": "/images/castles/conwy-castle.webp",
   "instagram_tag": "#conwycastle",
-  "meta_title": "Conwy Castle: Tickets, Tours & Visitor Guide 2026",
-  "meta_description": "Visit Conwy Castle — Edward I's UNESCO-listed Welsh fortress with intact medieval town walls and views over the Conwy Estuary and Snowdonia.",
+  "meta_title": "Conwy Castle Tickets, Tours & Town Walls",
+  "meta_description": "Conwy Castle and town walls tickets and tours: admission includes parts of the medieval walls. A one-hour guided visit starts from €20; check Cadw for prices.",
   "tags": [
     "medieval",
     "unesco",
     "dramatic",
     "instagram-worthy"
   ],
-  "last_updated": "2026-09-02",
+  "last_updated": "2026-12-02",
   "routes": [
     "welsh-castles-ring"
   ],
@@ -116,5 +124,6 @@
       "pricing_unit": "person"
     }
   ],
-  "gyg_direct_link_override": true
+  "gyg_direct_link_override": true,
+  "tickets_text": "The GetYourGuide Conwy Castle Guided Tour is a 1-hour guided tour priced from €20; the listing shows exactly what the booking includes. Admission to the castle includes access to parts of the town walls, and the full circuit of the walls can be walked separately, with free access to much of the exterior. Walk-up entry to the castle is available, and [Cadw's Conwy Castle page](https://cadw.gov.wales/visit/places-to-visit/conwy-castle) has current prices and opening hours."
 }

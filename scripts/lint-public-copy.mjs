@@ -34,6 +34,7 @@ function castleFields(d) {
   push('tagline', d.tagline);
   push('description', d.description);
   push('history', d.history);
+  push('tickets_text', d.tickets_text);
   push('how_to_visit', d.how_to_visit);
   push('architectural_style', d.architectural_style);
   push('visit_duration', d.visit_duration);

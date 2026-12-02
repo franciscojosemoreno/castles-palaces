@@ -57,6 +57,14 @@
     {
       "question": "Can you see Normandy from Mont Orgueil Castle?",
       "answer": "Yes — on clear days, the Cotentin Peninsula of Normandy is visible from the Great Tower summit of Mont Orgueil, approximately 40km to the east across the Channel. This is one of the most historically resonant views from any castle in the British Isles: Jersey's proximity to Normandy is precisely why the castle was built in 1204, when Normandy fell to the French and Jersey remained under English control. Standing at the summit and looking east toward Normandy is a direct geographical encounter with the reason the castle exists."
+    },
+    {
+      "question": "How much are Mont Orgueil Castle tickets?",
+      "answer": "The GetYourGuide Jersey Heritage Pass, which covers Mont Orgueil Castle and Elizabeth Castle for 7 days, starts from €61. For tickets to Mont Orgueil alone, check the Jersey Heritage website for current prices."
+    },
+    {
+      "question": "Do you need to book Mont Orgueil Castle tickets in advance?",
+      "answer": "Booking ahead is not required: tickets for a single castle can be bought at the gate or on the Jersey Heritage website. The Heritage Pass is available through GetYourGuide if you plan to visit both Mont Orgueil and Elizabeth Castle."
     }
   ],
   "hero_image": {
@@ -69,8 +77,8 @@
   "gallery": [],
   "og_image": "/images/castles/mont-orgueil-castle.webp",
   "instagram_tag": "#montorgueil",
-  "meta_title": "Mont Orgueil Castle Jersey: Medieval Fortress Above Gorey Harbour — Visitor Guide 2026",
-  "meta_description": "Visit Mont Orgueil Castle in Jersey — 820 years of English-French border fortification on a granite headland, views to Normandy, WWII occupation layers. Heritage Pass from €61.",
+  "meta_title": "Mont Orgueil Castle Tickets & Heritage Pass",
+  "meta_description": "Mont Orgueil Castle tickets in Jersey: the Heritage Pass covers it and Elizabeth Castle for 7 days from €61. Climb to the Great Tower for views toward Normandy.",
   "tags": [
     "jersey",
     "channel-islands",
@@ -81,7 +89,7 @@
     "heritage-pass",
     "concentric"
   ],
-  "last_updated": "2026-08-01",
+  "last_updated": "2026-12-02",
   "routes": [],
   "nearby_castles": [
     "elizabeth-castle",
@@ -111,5 +119,6 @@
       "note": "Shared Heritage Pass covering BOTH Mont Orgueil Castle and Elizabeth Castle (7-day validity). GYG Includes: 'Entry to Mont Orgueil Castle,' 'Entry to Elizabeth Castle.' 1 review → rating: null, reviews: 0, is_top_pick: false (per REGLA #3). type: guided_tour (multi-site heritage pass; not a simple single-entry ticket). Jersey Heritage managed sites."
     }
   ],
-  "gyg_direct_link_override": true
+  "gyg_direct_link_override": true,
+  "tickets_text": "The GetYourGuide Jersey Heritage Pass is a 7-day pass priced from €61 that includes entry to Mont Orgueil Castle and Elizabeth Castle. It is an entry pass rather than a guided tour. Tickets for Mont Orgueil on its own are sold at the gate or on the Jersey Heritage website, and the [Jersey Heritage page for Mont Orgueil Castle](https://www.jerseyheritage.org/places-to-visit/mont-orgueil-castle) has current prices and opening hours."
 }

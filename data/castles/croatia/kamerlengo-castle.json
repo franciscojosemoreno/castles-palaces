@@ -58,6 +58,14 @@
     {
       "question": "Is Kamerlengo Castle worth visiting as a standalone stop, or primarily as part of Trogir's old town?",
       "answer": "Kamerlengo is worth approaching from the waterfront to appreciate the circular tower and the castle's relationship to the sea — this gives the best sense of why the fortress was positioned here and how it reads as a maritime landmark. But the castle is architecturally most interesting in context: understanding that it is the western fortified anchor of Trogir's UNESCO island, with the Cathedral's Romanesque portal at the centre and the St. Mark's Tower at the eastern end, makes the visit richer than standing at the castle alone. The combination of the castle, the cathedral, and the old town streets makes a full afternoon."
+    },
+    {
+      "question": "How much are Kamerlengo Castle tickets?",
+      "answer": "The GetYourGuide Trogir: Guided Walking Tour of the Old Town starts from €16 per person. It covers Kamerlengo Castle from the outside and does not include castle entry, so check Trogir's page for Kamerlengo Fortress for current admission prices."
+    },
+    {
+      "question": "Do you need to book Kamerlengo Castle tickets in advance?",
+      "answer": "No advance booking is needed to enter Kamerlengo Castle: walk-up tickets are available on site, with access to the tower in season. The guided walking tour of Trogir's old town can be reserved online through GetYourGuide."
     }
   ],
   "hero_image": {
@@ -70,8 +78,8 @@
   "gallery": [],
   "og_image": "/images/castles/kamerlengo-castle.webp",
   "instagram_tag": "#kamerlengo",
-  "meta_title": "Kamerlengo Castle Trogir — Venetian Fortress on Croatia's UNESCO Island",
-  "meta_description": "Visit Kamerlengo Castle in Trogir, Croatia — the 15th-century Venetian fortress on the waterfront of Trogir's UNESCO-listed medieval island, with its circular tower rising above the Adriatic and Dalmatia's finest Romanesque cathedral nearby.",
+  "meta_title": "Kamerlengo Castle Tickets, Tours & Opening Hours",
+  "meta_description": "Kamerlengo Castle tickets and tours in Trogir: the 15th-century Venetian fortress with its circular tower, and a 2-hour guided old town walk from €16 each.",
   "tags": [
     "croatia",
     "trogir",
@@ -83,7 +91,7 @@
     "medieval",
     "adriatic"
   ],
-  "last_updated": "2026-09-02",
+  "last_updated": "2026-12-02",
   "routes": [],
   "nearby_castles": [
     "st-nicholas-fortress",
@@ -112,5 +120,6 @@
       "pricing_unit": "person"
     }
   ],
-  "gyg_direct_link_override": true
+  "gyg_direct_link_override": true,
+  "tickets_text": "The GetYourGuide Trogir: Guided Walking Tour of the Old Town is a 2-hour guided walk priced from €16 per person. It covers Kamerlengo Castle from the outside, along with the Cathedral of St. Lawrence and the North Gate, and does not include a castle entry ticket. Walk-up entry to the castle itself is available on site; for current prices and opening hours, see [Trogir's page for Kamerlengo Fortress](https://trogir.hr/locations/kamerlengo-fortress/)."
 }

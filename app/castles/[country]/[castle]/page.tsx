@@ -254,6 +254,20 @@ export default async function CastlePage({ params }: PageProps) {
               </section>
             )}
 
+            {/* Tickets */}
+            {castle.tickets_text && (
+              <section className="mb-10">
+                <h2 className="font-serif font-bold text-[#1761a0] text-2xl mb-4">{castle.name} tickets</h2>
+                <div className="prose-editorial">
+                  {castle.tickets_text.split('\n\n').map((para, i) => (
+                    <p key={i}
+                      dangerouslySetInnerHTML={{ __html: renderEditorialHtml(para) }}
+                    />
+                  ))}
+                </div>
+              </section>
+            )}
+
             {/* How to visit */}
             {castle.how_to_visit && (
               <section className="mb-10">

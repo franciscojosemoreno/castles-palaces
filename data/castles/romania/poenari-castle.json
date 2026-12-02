@@ -59,6 +59,14 @@
     {
       "question": "When is the Transfăgărășan road open?",
       "answer": "The Transfăgărășan road (DN7C, which passes the base of the Poenari steps) typically opens in late June and closes in November, depending on snow conditions at the high pass. The closure dates vary annually; check the current status with the road authority before travelling. The castle site itself is broadly open May–October; in practice, the road closure determines accessibility for most visitors."
+    },
+    {
+      "question": "How much are Poenari Castle tickets?",
+      "answer": "The GetYourGuide private day tour from Bucharest, Vlad the Impaler's Royal Court & Poenari Fortress, starts from €267. Entry to the castle itself is paid at the base of the 1,480 steps, and current admission prices are best confirmed locally before you go."
+    },
+    {
+      "question": "Do you need to book Poenari Castle tickets in advance?",
+      "answer": "No. Basic entry is paid at the base of the 1,480 steps, and no booking or advance purchase is needed. A private day tour from Bucharest can be reserved online through GetYourGuide."
     }
   ],
   "hero_image": {
@@ -71,8 +79,8 @@
   "gallery": [],
   "og_image": "/images/castles/poenari-castle.webp",
   "instagram_tag": "#poenarcastle",
-  "meta_title": "Poenari Castle Romania: Vlad the Impaler's Real Fortress Visitor Guide 2026",
-  "meta_description": "Visit Poenari Castle — Vlad the Impaler's documented fortress in the Argeș Valley, reached by 1,480 steps above the Transfăgărășan road. The real Dracula's castle. Entry from €6.",
+  "meta_title": "Poenari Castle Tickets, Tours & Opening Hours",
+  "meta_description": "Poenari Castle tickets and tours: pay at the base of the 1,480 steps to Vlad the Impaler's fortress, or take a private day trip from Bucharest from €267.",
   "tags": [
     "romania",
     "wallachia",
@@ -85,7 +93,7 @@
     "off-beaten",
     "medieval"
   ],
-  "last_updated": "2026-07-12",
+  "last_updated": "2026-12-02",
   "routes": [],
   "nearby_castles": [
     "targoviste-royal-court",
@@ -113,5 +121,6 @@
       ]
     }
   ],
-  "gyg_direct_link_override": true
+  "gyg_direct_link_override": true,
+  "tickets_text": "Basic entry to Poenari Castle is paid at the base of the 1,480 steps, with no booking or advance purchase needed. The GetYourGuide private day tour from Bucharest, Vlad the Impaler's Royal Court & Poenari Fortress, lasts 11 hours and is priced from €267. It is a full-day excursion rather than an entry ticket: it includes transport, a private guide, the Vidraru Dam and the Transfăgărășan road, and pairs Poenari with the Royal Court of Târgoviște."
 }

@@ -58,6 +58,14 @@
     {
       "question": "Is the €275 GetYourGuide tour price per person or per group?",
       "answer": "Per group. The GetYourGuide tour is priced at €275 for the entire group of up to 10 people — not per person. The effective per-person cost depends on group size: two people pay €137.50 each; a group of five pays €55 each; a group of ten pays €27.50 each. For families or small groups of four or more, this makes Castle Rushen + Cregneash one of the most affordable full-day private guided heritage experiences in the Irish Sea region. The guide is private to your group throughout, and the 7-hour itinerary (steam railway journey, Cregneash Folk Museum, Castle Rushen with battlement access) is entirely at the group's pace."
+    },
+    {
+      "question": "How much are Castle Rushen tickets?",
+      "answer": "The GetYourGuide Cregneash Village & Castle Tour with Guide starts from €275 for a group of up to 10 people, not per person. For general entry to Castle Rushen, check the Manx National Heritage website for current prices."
+    },
+    {
+      "question": "Do you need to book Castle Rushen tickets in advance?",
+      "answer": "Walk-up entry to Castle Rushen is available at the castle, so booking ahead is not required for a standard visit. You can reserve the guided day with Cregneash online through GetYourGuide, and the Manx National Heritage website lists current prices and opening hours."
     }
   ],
   "hero_image": {
@@ -70,8 +78,8 @@
   "gallery": [],
   "og_image": "/images/castles/castle-rushen.webp",
   "instagram_tag": "#castlerushen",
-  "meta_title": "Castle Rushen — Isle of Man's Best-Preserved Medieval Castle in Castletown",
-  "meta_description": "Visit Castle Rushen in Castletown, Isle of Man — one of Europe's best-preserved medieval castles, the Norse-founded seat of the Kings of Mann and home of Tynwald's ancient capital, with period-dress staff and Irish Sea views from the battlements.",
+  "meta_title": "Castle Rushen Tickets, Tours & Opening Hours",
+  "meta_description": "Castle Rushen tickets in Castletown, Isle of Man: a guided day with Cregneash village from €275 per group of up to 10, plus Irish Sea views from the walls.",
   "tags": [
     "isle-of-man",
     "castletown",
@@ -83,7 +91,7 @@
     "manx-heritage",
     "irish-sea"
   ],
-  "last_updated": "2026-08-28",
+  "last_updated": "2026-12-02",
   "routes": [],
   "nearby_castles": [
     "peel-castle",
@@ -113,5 +121,6 @@
       "note": "PRICED PER GROUP UP TO 10 PEOPLE (not per person) — €275 total. Includes: journey to Cregneash (steam railway or bus), Cregneash Folk Museum visit, tour of Castle Rushen (confirmed ✓), stories of history and legends, view from battlements (confirmed ✓), period-dress staff interaction. Only exclusion: lunch/refreshments. 5.0★ from 2 reviews (meets REGLA#3 2+ threshold — stars shown)."
     }
   ],
-  "gyg_direct_link_override": true
+  "gyg_direct_link_override": true,
+  "tickets_text": "The GetYourGuide Cregneash Village & Castle Tour with Guide is a 7-hour guided excursion from Douglas, priced from €275 for a group of up to 10 people (not per person). It includes a tour of Castle Rushen, a visit to the Cregneash Folk Museum and the journey to Cregneash by steam railway or bus; lunch is not included. Walk-up entry to the castle is also available, and the [Manx National Heritage page for Castle Rushen](https://manxnationalheritage.im/our-sites/castle-castletown/) has current prices and opening hours."
 }

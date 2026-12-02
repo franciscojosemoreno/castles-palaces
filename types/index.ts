@@ -82,6 +82,9 @@ export interface Castle {
   description: string;
   history: string;
   how_to_visit?: string;
+  // Short "{name} tickets" section rendered just before How to Visit (blank line = new paragraph;
+  // markdown links allowed). Any € amount in it must equal the active GetYourGuide tour price.
+  tickets_text?: string;
   faqs?: FAQ[];
 
   year_built?: number;

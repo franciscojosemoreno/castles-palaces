@@ -47,7 +47,7 @@ function castleFields(c) {
     ...list(c.faqs).map((f, i) => [`faqs[${i}].answer`, f?.answer]),
   ];
   const stripped = [['opening_hours.seasonal_note', c.opening_hours?.seasonal_note], ['accessibility', c.accessibility]];
-  const editorial = [['how_to_visit', c.how_to_visit], ['hotel.how_to_stay', c.hotel?.how_to_stay]];
+  const editorial = [['tickets_text', c.tickets_text], ['how_to_visit', c.how_to_visit], ['hotel.how_to_stay', c.hotel?.how_to_stay]];
   return { plain, stripped, editorial };
 }
 

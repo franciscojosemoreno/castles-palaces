@@ -53,6 +53,14 @@
     {
       "question": "Who were the Knights Hospitaller?",
       "answer": "The Knights Hospitaller (officially the Order of Knights of the Hospital of Saint John of Jerusalem) was a Catholic military order founded in Jerusalem around 1099 to care for sick pilgrims and defend the Crusader states. After the fall of the Holy Land, the Order relocated to Cyprus (1291), then Rhodes (1310), and finally Malta (1530), where they are still based today as the Sovereign Military Order of Malta. Cyprus was their most profitable estate during the Crusader period."
+    },
+    {
+      "question": "How much are Kolossi Castle tickets?",
+      "answer": "The GetYourGuide trip from Paphos to Limassol with Kourion and Kolossi Castle, a 7-hour guided day, starts from €50. For general entry to Kolossi Castle, check the Cyprus Department of Antiquities website for current prices."
+    },
+    {
+      "question": "Do you need to book Kolossi Castle tickets in advance?",
+      "answer": "No advance booking is required: tickets are sold at the gate. The guided day from Paphos with Kourion and Limassol can be reserved online through GetYourGuide, and the Cyprus Department of Antiquities website lists current prices and opening hours."
     }
   ],
   "hero_image": {
@@ -65,8 +73,8 @@
   "gallery": [],
   "og_image": "/images/castles/kolossi-castle.webp",
   "instagram_tag": "#kolossicaste",
-  "meta_title": "Kolossi Castle Cyprus: Tickets, Commandaria Wine & Visitor Guide 2026",
-  "meta_description": "Visit Kolossi Castle in Cyprus — the Crusader keep of the Knights Hospitaller and birthplace of Commandaria, one of the world's oldest wines. Near Limassol. Complete guide.",
+  "meta_title": "Kolossi Castle Tickets, Tours & Opening Hours",
+  "meta_description": "Kolossi Castle tickets near Limassol: a guided day from Paphos with Kourion from €50. Crusader keep of the Knights Hospitaller and home of Commandaria wine.",
   "tags": [
     "crusader",
     "gothic",
@@ -75,7 +83,7 @@
     "cyprus",
     "wine"
   ],
-  "last_updated": "2026-05-01",
+  "last_updated": "2026-12-02",
   "routes": [],
   "nearby_castles": [
     "limassol-castle"
@@ -100,5 +108,6 @@
       ]
     }
   ],
-  "gyg_direct_link_override": true
+  "gyg_direct_link_override": true,
+  "tickets_text": "The GetYourGuide From Paphos: Trip to Limassol with Kourion & Kolossi Castle is a 7-hour guided day trip priced from €50. It combines Kolossi with the Roman city of Kourion and central Limassol, so it is an excursion from Paphos rather than a stand-alone entry ticket. Tickets for Kolossi itself are sold at the gate, with no advance booking required; for current prices and opening hours, check the official Cyprus Department of Antiquities website."
 }

@@ -38,6 +38,17 @@ for (const country of fs.readdirSync(castlesDir)) {
     const entry = getEntryPrice(castle);
     const search = searchPriceLabel(castle);
     const range = priceRangeLabel(castle);
+    // tickets_text may quote only the active tour's price.
+    const activeForText = getActiveTour(castle);
+    const ticketTexts = [['tickets_text', castle.tickets_text]];
+    for (const [field, text] of ticketTexts) {
+      if (typeof text !== 'string') continue;
+      for (const m of text.matchAll(/€\s?(\d+(?:\.\d+)?)/g)) {
+        if (!activeForText || Number(m[1]) !== Number(activeForText.price_from)) {
+          errors.push(`${where}: ${field} quotes €${m[1]} but the active tour price is ${activeForText ? '€' + activeForText.price_from : 'none'}`);
+        }
+      }
+    }
     if (!getActiveTour(castle)) {
       if (entry || search || range) errors.push(`${where}: shows a price (${[entry && entry.value, search, range].filter(Boolean).join(' / ')}) but has no active GetYourGuide tour`);
       continue;

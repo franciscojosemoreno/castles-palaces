@@ -32,6 +32,10 @@
   "history": "A wooden stronghold built by the Lithuanian Gasztołd family on an island in the Narew was replaced in the 16th century by a brick royal castle of King Sigismund II Augustus; at the end of the 16th century it held one of the Commonwealth's largest arsenals. In November 1705 Augustus II the Strong was received here by Tsar Peter the Great, and it was here that the Order of the White Eagle was first awarded. The castle was destroyed in the wars and from 1734 fell into ruin, and was dismantled in the 18th century; it was rebuilt from the foundations at the turn of the 21st century, using archaeological data and historical sources. It now houses a museum, a restaurant and guest rooms.",
   "faqs": [
     {
+      "question": "Who built Tykocin Castle?",
+      "answer": "The first stronghold at Tykocin was a wooden castle built by the Lithuanian Gasztołd family on an island in the Narew. In the 16th century it was replaced by a brick royal castle of King Sigismund II Augustus, and the building visitors see today is a reconstruction completed at the turn of the 21st century."
+    },
+    {
       "question": "Is Tykocin Castle an original 16th-century building?",
       "answer": "No — the original royal castle was dismantled in the 18th century after falling into ruin. The building standing today is a 21st-century reconstruction, built from the foundations using archaeological data and historical sources."
     },
@@ -64,7 +68,7 @@
     "museum",
     "reconstruction"
   ],
-  "last_updated": "2026-10-13",
+  "last_updated": "2026-12-02",
   "routes": [],
   "nearby_castles": [],
   "gyg_location_id": null,
@@ -82,7 +86,10 @@
     "source": "booking-aggregate-high-confidence",
     "sourced_date": "2026-10-13",
     "room_location": "castle",
-    "amenities": ["restaurant", "museum"],
+    "amenities": [
+      "restaurant",
+      "museum"
+    ],
     "how_to_stay": "**Getting there:** In the small town of Tykocin in Podlaskie, on an island in the Narew river, reached by road; the castle stands at the edge of the old town.\n\n**Rooms & rates:** From approx. €97/night for an 18 m² double with a private bathroom and a garden view, breakfast included and free cancellation on the rate seen; the rooms are under the castle roof.\n\n**On-site:** Restaurant serving regional Podlasie and Jewish-influenced dishes, a terrace over the courtyard, and a museum with an underground exhibition, a Glass Hall with a reconstructed tiled stove and the prison tower; buffet breakfast is served overlooking the courtyard.\n\n**Good to know:** This is a modern reconstruction built on the foundations of the 16th-century royal castle, not an original building. Tykocin also has a separate hotel in the former Alumnat building, so check you are booking the castle itself.\n\n**Combine with:** The castle museum and the historic old town of Tykocin."
   }
 }
