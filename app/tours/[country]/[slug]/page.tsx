@@ -258,7 +258,7 @@ export default async function TourPage({ params }: Props) {
                             {stop.castle_name}
                           </span>
                         )}
-                        <span className="text-xs text-[#666] bg-[#f5f0e8] px-2 py-0.5 rounded-full">{stop.duration}</span>
+                        {stop.duration && <span className="text-xs text-[#666] bg-[#f5f0e8] px-2 py-0.5 rounded-full">{stop.duration}</span>}
                       </div>
                       <p className="text-[#555] leading-relaxed">{inlineText(stop.description, resolveInternalLink)}</p>
                     </div>
@@ -280,6 +280,7 @@ export default async function TourPage({ params }: Props) {
                   ))}
                 </ul>
               </div>
+              {tour.excluded.length > 0 && (
               <div>
                 <h3 className="font-serif text-xl font-bold text-[#1761a0] mb-4">Not Included</h3>
                 <ul className="space-y-2">
@@ -290,6 +291,7 @@ export default async function TourPage({ params }: Props) {
                   ))}
                 </ul>
               </div>
+              )}
             </div>
 
             {/* Tips */}
