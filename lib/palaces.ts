@@ -50,30 +50,6 @@ export function palaceUrl(castle: Castle): string {
   return `${BASE_URL}/castles/${castle.country}/${castle.id}`;
 }
 
-function ordinal(n: number): string {
-  const mod100 = n % 100;
-  if (mod100 >= 11 && mod100 <= 13) return `${n}th`;
-  return `${n}${({ 1: 'st', 2: 'nd', 3: 'rd' } as Record<number, string>)[n % 10] ?? 'th'}`;
-}
-
-/** The date of the building as its own ficha shows it: built_label, else "Built {year}", else "{n}th century". */
-export function builtText(castle: Castle): string | null {
-  if (castle.built_label) return castle.built_label;
-  if (castle.year_built) return `Built ${castle.year_built}`;
-  if (castle.built_century) return `${ordinal(castle.built_century)} century`;
-  return null;
-}
-
-/**
- * "near Vienna · Built 1714" — the big city nearby (the ficha's "Near {city}") and the date, both from the ficha.
- * nearest_city is the large city close to the palace, not necessarily the town the palace stands in, so the
- * list says "near"; a value that already starts with "near" is not doubled.
- */
-export function palaceLine(castle: Castle): string {
-  const city = castle.nearest_city ? (/^near\b/i.test(castle.nearest_city) ? castle.nearest_city : `near ${castle.nearest_city}`) : null;
-  return [city, builtText(castle)].filter(Boolean).join(' · ');
-}
-
 export function buildPalacesTitle(dir: PalaceDirectory): string {
   return `Palaces in Europe: ${dir.total} Palaces to Visit`;
 }
