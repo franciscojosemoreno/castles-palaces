@@ -219,7 +219,7 @@ export default async function CountryPage({ params }: PageProps) {
         )}
 
         {showPalaces && (
-          <div className="mt-14 max-w-3xl">
+          <div id="palaces" className="mt-14 max-w-3xl scroll-mt-24">
             <h2 className="font-serif text-2xl font-bold text-[#1761a0] mb-4">
               Palaces in {countryData.name}
             </h2>
@@ -236,6 +236,11 @@ export default async function CountryPage({ params }: PageProps) {
                 </li>
               ))}
             </ul>
+            <p className="mt-4 text-sm">
+              <Link href="/palaces" prefetch={false} className="text-[#1761a0] hover:underline">
+                See all palaces in Europe
+              </Link>
+            </p>
           </div>
         )}
 

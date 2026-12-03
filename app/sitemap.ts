@@ -91,6 +91,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticUrls: MetadataRoute.Sitemap = [
     { url: BASE_URL, ...withDate(getSiteLastModified()), changeFrequency: 'weekly', priority: 1.0 },
     { url: `${BASE_URL}/castles`, ...withDate(getAllCastlesLastModified()), changeFrequency: 'weekly', priority: 0.9 },
+    { url: `${BASE_URL}/palaces`, ...withDate(getAllCastlesLastModified()), changeFrequency: 'weekly', priority: 0.8 },
     { url: `${BASE_URL}/castle-hotels`, ...withDate(getAllCastlesLastModified()), changeFrequency: 'weekly', priority: 0.9 },
     { url: `${BASE_URL}/map`, ...withDate(getAllCastlesLastModified()), changeFrequency: 'weekly', priority: 0.8 },
     { url: `${BASE_URL}/tours`, ...withDate(getAllToursLastModified()), changeFrequency: 'weekly', priority: 0.9 },

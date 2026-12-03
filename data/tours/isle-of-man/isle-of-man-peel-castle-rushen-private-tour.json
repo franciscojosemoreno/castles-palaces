@@ -44,6 +44,7 @@
       "day": 1,
       "castle_name": "Maughold Churchyard",
       "castle_id": null,
+      "plain": true,
       "duration": "",
       "description": "Maughold Churchyard stands at the northeastern tip of the island — an early Christian site with one of the most significant collections of Manx Ogham inscriptions, runic cross slabs, and keeill (Manx early Christian chapel) foundations in the island. The churchyard's collection of Manx carved crosses spans the 5th to 12th centuries and provides a material record of the island's conversion from Celtic paganism through early Christian monastic culture to the Norse-Christian synthesis of the Viking period. Several of the crosses are inscribed in both Ogham (the early Irish alphabet) and Old Norse runes, representing the cultural transition between the Celtic and Norse periods."
     },
@@ -69,6 +70,7 @@
       "day": 1,
       "castle_name": "Tynwald Hill",
       "castle_id": null,
+      "plain": true,
       "duration": "",
       "description": "Tynwald Hill stands at St John's — the ceremonial site of Tynwald, the Isle of Man's parliament, claimed to be the world's oldest continuously functioning legislative assembly with documented history from at least 979 CE. The tiered grass mound is where the annual Tynwald Day ceremony takes place every 5th July (a Manx national holiday): newly enacted legislation is read aloud in English and Manx Gaelic, a practice continued every year since the Norse period. The name Tynwald derives from Old Norse 'Þingvöllr' (assembly field) — the same root as Iceland's Þingvellir, where the Althing (the Icelandic parliament) met from 930 CE. The Tynwald connection gives the Isle of Man a unique claim in European parliamentary history."
     },

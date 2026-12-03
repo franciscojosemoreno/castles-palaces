@@ -42,9 +42,12 @@ export default function Header() {
           </Link>
 
           {/* ── Desktop nav ── */}
-          <nav className="hidden md:flex items-center gap-8 text-sm font-medium">
+          <nav className="hidden md:flex items-center gap-5 lg:gap-8 text-sm font-medium">
             <Link href="/castles" prefetch={false} className="text-[#1761a0]/80 hover:text-[#1761a0] transition-colors">
               Castles
+            </Link>
+            <Link href="/palaces" prefetch={false} className="text-[#1761a0]/80 hover:text-[#1761a0] transition-colors">
+              Palaces
             </Link>
             <Link href="/castle-hotels" prefetch={false} className="text-[#1761a0]/80 hover:text-[#1761a0] transition-colors">
               Castle Hotels
@@ -131,6 +134,7 @@ export default function Header() {
         {menuOpen && (
           <div className="md:hidden border-t border-stone-100 py-4 flex flex-col gap-4 text-sm font-medium">
             <Link href="/castles" prefetch={false} onClick={() => setMenuOpen(false)} className="text-[#1761a0]/80 hover:text-[#1761a0]">Castles</Link>
+            <Link href="/palaces" prefetch={false} onClick={() => setMenuOpen(false)} className="text-[#1761a0]/80 hover:text-[#1761a0]">Palaces</Link>
             <Link href="/castle-hotels" prefetch={false} onClick={() => setMenuOpen(false)} className="text-[#1761a0]/80 hover:text-[#1761a0]">Castle Hotels</Link>
             <Link href="/tours" prefetch={false} onClick={() => setMenuOpen(false)} className="text-[#1761a0]/80 hover:text-[#1761a0]">Tours</Link>
             <Link href="/map" prefetch={false} onClick={() => setMenuOpen(false)} className="text-[#1761a0]/80 hover:text-[#1761a0]">Map</Link>

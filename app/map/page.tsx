@@ -95,7 +95,8 @@ export default function MapPage() {
           <p>
             For a browsable, text-based alternative to the map, the{' '}
             <Link href="/castles" className="text-[#1761a0] hover:underline">full castle directory</Link> lists every
-            site with a short description and links through to the same visitor guides.
+            site with a short description and links through to the same visitor guides. To browse palaces only, see the
+            guide to <Link href="/palaces" className="text-[#1761a0] hover:underline">palaces in Europe</Link>.
           </p>
         </div>
       </div>

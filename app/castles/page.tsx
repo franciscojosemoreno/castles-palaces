@@ -30,6 +30,13 @@ export default function CastlesIndexPage() {
         <p className="text-stone-600 text-lg max-w-2xl">
           {castles.length} historic sites across {countries.length} countries, with visitor guides, ticket information and curated tours.
         </p>
+        <p className="text-stone-600 mt-2 max-w-2xl">
+          Looking for palaces only? See our guide to{' '}
+          <Link href="/palaces" prefetch={false} className="text-[#1761a0] hover:underline">
+            palaces in Europe
+          </Link>
+          .
+        </p>
       </div>
 
       {/* Country filter */}
