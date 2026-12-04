@@ -38,6 +38,7 @@
     },
     {
       "order": 2,
+      "castle_id": "st-andrews-castle",
       "castle_name": "St Andrews Castle",
       "duration": "1.5 hours",
       "description": "Explore the dramatic ruins of St Andrews Castle, built for the Archbishop of St Andrews and scene of the murder of Cardinal Beaton in 1546 — the act that triggered the Scottish Reformation. Walk the mine and counter-mine tunnels cut into the rock as besieging and defending forces tried to undermine each other, then stand on the castle cliff above St Andrews Bay and the Old Course."
@@ -50,13 +51,14 @@
     },
     {
       "order": 4,
-      "castle_id": "",
+      "castle_id": "dunnottar-castle",
       "castle_name": "Dunnottar Castle",
       "duration": "2 hours",
       "description": "The approach to Dunnottar is one of Scotland's great experiences — a clifftop walk above the North Sea before the castle appears on its isolated stack 160 feet above the waves. Inside the 14th-century fortress: the drawing room where Charles II was crowned King of Scots, the Whig's Vault dungeon, and the spot where the Honours of Scotland were smuggled out past Cromwell's besieging army by a minister's wife concealing them in her sewing basket."
     },
     {
       "order": 5,
+      "castle_id": "falkland-palace",
       "castle_name": "Falkland Palace",
       "duration": "1 hour",
       "description": "The favourite palace of the Stuart monarchs — built in French Renaissance style by James IV and V, and beloved by Mary Queen of Scots who played real tennis here on Britain's oldest surviving tennis court (still in use today). The guide connects Mary's story at Falkland to her later imprisonment and execution."

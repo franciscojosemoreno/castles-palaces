@@ -32,6 +32,7 @@
   "itinerary": [
     {
       "order": 1,
+      "castle_id": "cardiff-castle",
       "castle_name": "Cardiff Castle",
       "duration": "Approx. 1.5 hours",
       "description": "Cardiff Castle occupies the site of a Roman fort founded in the 1st century AD, whose perimeter walls were incorporated into the Norman shell keep built in the 12th century and are still visible in the castle grounds. The outer walls, gatehouse, and Black Tower date from various medieval phases. The castle's defining character, however, is the transformation carried out by the 3rd Marquess of Bute and his architect William Burges between 1866 and 1927: a suite of state apartments fitted out in an extraordinary polychrome Gothic Revival style that took medieval European, Islamic, and Italianate decoration and merged them into something wholly Bute. The Clock Tower's Lady Bute Bedroom (with a domed ceiling inlaid with astrological symbols), the Arab Room (gilded Moorish stalactite vault and marble walls), the Chaucer Room (panels depicting Canterbury Tales scenes), and the Banqueting Hall form the core of the tour. During the Second World War, the tunnels beneath the castle walls were converted into air raid shelters — the Firing Line Museum covers the military history of the Cardiff garrison alongside the wartime shelters."
@@ -51,6 +52,7 @@
     },
     {
       "order": 4,
+      "castle_id": "castell-coch",
       "castle_name": "Castell Coch",
       "duration": "Approx. 1.5 hours",
       "description": "Castell Coch — the Red Castle — stands in the Taff gorge nine kilometres north of Cardiff, on the site of a medieval fortress of the Clare and Despenser families that had been ruinous since the 15th century. William Burges, the same architect as Cardiff Castle's apartments, designed the new building for the 3rd Marquess of Bute from 1875 — not as a restoration of the medieval ruins but as a new castle inspired by them, incorporating the original foundations and towers while completely replacing the fabric above ground. The result is the most complete example of Victorian Neo-Gothic castle building in Wales: three circular towers with tall conical roofs, a working drawbridge and portcullis (original and functional), a central courtyard, and interiors of extraordinary elaboration. The Lady Bute bedroom ceiling is painted with astrological medallions; the drawing room vault is covered in hand-painted frescoes of Aesop's Fables; the banqueting hall ceiling is painted with 700 birds of paradise from William Burges's personal aviary records. Burges died in 1881 before the interiors were complete; his team finished the programme under his detailed drawings. Castell Coch was never a primary residence — the Marquess used it occasionally as a Gothic summer retreat — but it was built and decorated to Burges's obsessive specification throughout."

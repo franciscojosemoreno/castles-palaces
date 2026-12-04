@@ -39,12 +39,14 @@
     },
     {
       "order": 2,
+      "castle_id": "lednice-castle",
       "castle_name": "Lednice Castle",
       "duration": "~2 hours (self-guided)",
       "description": "Visit Lednice Castle — the largest palace in the Liechtenstein dynasty's Moravian estate system, rebuilt in its current neo-Gothic form between 1846 and 1858 by Prince Alois II of Liechtenstein. The palace and its 200 km² of surrounding English-style parkland form the Lednice-Valtice Cultural Landscape, a UNESCO World Heritage Site since 1996. Notable features include the Moorish-style Winter Garden attached to the south wing, the 19th-century minaret (60 metres high, the tallest minaret in Central Europe outside Turkey, built as a romantic folly in the palace park in 1802), and the extensive formal gardens connecting Lednice to Valtice through 7 kilometres of allée. Palace visit is self-guided with the palace audio guide (available on-site); palace entry tickets are paid separately at the gate."
     },
     {
       "order": 3,
+      "castle_id": "valtice-chateau",
       "castle_name": "Valtice Castle",
       "duration": "~2 hours (self-guided + optional wine salon)",
       "description": "Visit Valtice Castle — the Liechtenstein dynasty's primary Moravian seat from the 13th century onward, rebuilt in late Baroque style in the early 18th century by Johann Bernhard Fischer von Erlach (the same architect who designed the Karlskirche in Vienna and Schönbrunn Palace's initial design). The palace interior is open to visitors; the most distinctive stop is the National Wine Salon of the Czech Republic in the palace's vaulted underground cellars — a permanent exhibition of the 100 best Czech wines selected annually by national blind tasting, available for purchase. Palace and wine salon entry paid separately; allow time for the cellar if Czech wine is of interest."
@@ -57,6 +59,7 @@
     },
     {
       "order": 5,
+      "castle_id": "kreuzenstein-castle",
       "castle_name": "Kreuzenstein Castle",
       "duration": "~1 hour (exterior; optional entry own expense)",
       "description": "Return stop at Kreuzenstein Castle (Austria) north of Leobendorf, 25 kilometres north of Vienna. Kreuzenstein is a 19th-century neo-medieval castle reconstructed by Count Johann Nepomuk Wilczek between 1879 and 1906 using authentic Gothic architectural elements collected from demolished buildings across Europe — carved portals, tombstones, room interiors, and ecclesiastical fittings assembled into a convincing medieval whole. Entry tickets are purchased at the gate separately (see the [Vienna: Kreuzenstein, Liechtenstein Palace & Seegrotte](/tours/austria/vienna-kreuzenstein-liechtenstein-seegrotte) tour for the full Kreuzenstein circuit). Return to Vienna hotel."

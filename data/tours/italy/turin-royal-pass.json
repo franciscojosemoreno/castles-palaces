@@ -40,6 +40,7 @@
     },
     {
       "order": 2,
+      "castle_id": "palazzo-madama",
       "castle_name": "Palazzo Madama",
       "duration": "1.5–2 hours recommended",
       "description": "On the opposite side of Piazza Castello from the Royal Palace — the medieval gatehouse of Roman Augusta Taurinorum, rebuilt as a Baroque palace in the 17th and 18th centuries by the Savoy regent queens. Now houses the Museo Civico d'Arte Antica (Piedmontese and Italian medieval and Renaissance art). Filippo Juvara's Baroque facade and ceremonial staircase (1718–21) are among the finest architectural compositions in northern Italy."
@@ -52,6 +53,7 @@
     },
     {
       "order": 4,
+      "castle_id": "racconigi-castle",
       "castle_name": "Castello di Racconigi",
       "duration": "2–3 hours recommended",
       "description": "55km south of Turin — the grandest of the Piedmontese countryside residences: a formal Baroque castle with an English-landscape park of considerable scale, frescoed state apartments, and the most extensive castle grounds in the Savoy network outside of the Turin city residences. Accessible by car; confirm public transport options from Turin."

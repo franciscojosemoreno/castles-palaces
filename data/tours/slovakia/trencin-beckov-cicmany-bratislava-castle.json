@@ -33,12 +33,14 @@
   "itinerary": [
     {
       "order": 1,
+      "castle_id": "cerveny-kamen-castle",
       "castle_name": "Červený Kameň Castle",
       "duration": "1 hour",
       "description": "The day begins with pickup from the Bratislava or Vienna meeting point and a drive southwest into the Little Carpathians wine country. Červený Kameň (Red Stone Castle) was built in the 1530s by the Fugger banking dynasty — the Augsburg family whose credit operations financed the Habsburg empire and whose commercial reach extended from Lisbon to Kraków — as a fortified storage depot for luxury trade goods passing through Central Europe. The castle's commercial origins give it a different character from the defensive frontier castles that dominate Slovak heritage: it was designed for maximum internal storage volume (the ground-floor vaulted storerooms are enormous) with a secondary requirement for military resilience. The Pálffy family, who acquired the castle in the 1590s, added a residential palace wing and maintained the castle as a noble residence until the 20th century. The guided tour covers the palace interiors, the weapons and furnishings collection, and the castle's wine cellar (the Little Carpathians region is the country's principal wine-producing area). The external circuit gives views of the Italian-influenced Renaissance bastion system."
     },
     {
       "order": 2,
+      "castle_id": "beckov-castle",
       "castle_name": "Beckov Castle (or Smolenice Castle, November–April)",
       "duration": "1 hour",
       "description": "Beckov Castle is the tour's unique element — and the most visually arresting castle ruin in Slovakia. The volcanic rock on which it stands rises almost vertically 50 metres above the Váh River valley; the village of Beckov sits at its foot, and the castle's outer walls and the surviving palace block of the Stibor family climb the rock face from the village level to the summit. The castle's strategic importance was the Váh valley road and the Moravian passes — it controlled the primary corridor between Hungary proper and Moravia, the same route armies used for centuries. The Stibor of Stiboricz (Stibor ze Stiboříc), the most powerful noble in 15th-century Hungary, made Beckov his primary residence and invested in the palace and chapel that give the upper castle its residential character. The castle burned in 1729 when a fire started by soldiers was not controlled; the noble family relocated, and the ruin has remained uninhabited since. **In the off-season (November–April), GetYourGuide substitutes Smolenice Castle** for this stop — a 19th-century neo-Gothic château in the Little Carpathians that is beautiful but lacks Beckov's drama and historical depth; confirm the current itinerary with the provider before booking in winter."
@@ -57,6 +59,7 @@
     },
     {
       "order": 5,
+      "castle_id": "bratislava-castle",
       "castle_name": "Bratislava Castle",
       "duration": "1 hour",
       "description": "The day ends at Bratislava Castle — the tour's architectural finale and the one element that fully distinguishes this tour from the folk-culture Slovakia day trip (which ends at a Bratislava viewpoint rather than the castle itself). Bratislava Castle (Bratislavský hrad) is the dominant medieval structure above the Slovak capital, a 9th-century Great Moravia fortification that became the royal castle of the Hungarian Kingdom from the 16th century when the Ottomans captured Buda in 1541 and forced the relocation of the royal court to Bratislava (then called Pozsony). The city served as the capital of the Kingdom of Hungary for nearly three centuries (1536–1830); Hungarian kings were crowned in St. Martin's Cathedral at the castle's foot throughout that period; the castle housed the Crown of St. Stephen and the Hungarian royal archives. The castle burned in 1811 following an accidental fire started by Austrian soldiers and stood as a ruin for 140 years. Reconstruction began in the 1950s and continued through the 2010s, restoring the castle's distinctive 18th-century plan — a rectangular block with a circular tower at each corner, nicknamed the 'upturned table' by locals — and creating the Slovak National Museum's collections inside. The terraces give 360-degree views across the Danube to Austria and Hungary. Drop-off in Bratislava follows."

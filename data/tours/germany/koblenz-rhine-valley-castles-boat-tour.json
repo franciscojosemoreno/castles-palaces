@@ -39,12 +39,14 @@
     },
     {
       "order": 2,
+      "castle_id": "lahneck-castle",
       "castle_name": "Lahneck Castle",
       "duration": "Passing view",
       "description": "Pass Lahneck Castle on its rock above the confluence of the Lahn and Rhine. The fortress was built in the 13th century to protect the silver mines of the Taunus hills from the north; it passed through Knights Templar and Electoral Mainz ownership before falling into ruin and being rebuilt in the 19th century in the same neo-Gothic spirit that animated the wider Rhine Romantic revival."
     },
     {
       "order": 3,
+      "castle_id": "stolzenfels-castle",
       "castle_name": "Stolzenfels Castle",
       "duration": "Passing view",
       "description": "Pass Stolzenfels on the eastern bank — a medieval customs castle rebuilt in neo-Gothic Rhineland Romantic style (1836–1842) by the Berlin architect Karl Friedrich Schinkel for Crown Prince Frederick William IV of Prussia. The rebuilt Stolzenfels is one of the finest examples of the 19th-century romantic interpretation of medieval fortress architecture; it sits above a terraced garden visible from the river."

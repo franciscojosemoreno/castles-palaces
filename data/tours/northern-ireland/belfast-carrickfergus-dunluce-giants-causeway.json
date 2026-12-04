@@ -32,6 +32,7 @@
   "itinerary": [
     {
       "order": 1,
+      "castle_id": "carrickfergus-castle",
       "castle_name": "Carrickfergus Castle",
       "duration": "1 hour",
       "description": "Carrickfergus Castle was built by John de Courcy, the Anglo-Norman adventurer who invaded and conquered Ulster in 1177 — one of the most audacious individual military campaigns in medieval Irish history. De Courcy arrived from England with a small force, defeated the Ulster king at the Battle of Down, and carved out a personal kingdom in northeast Ireland, building Carrickfergus as his headquarters on the shore of Belfast Lough. The castle's keep — four storeys of grey basalt, still complete with its original battlements — is one of the finest Norman keeps in the British Isles. The guide covers the castle's remarkable history: King John of England (the Magna Carta king) besieged it in 1210; Edward Bruce of Scotland seized it in 1316 during the Bruce invasion of Ireland; William III landed nearby in 1690 on his way to the Battle of the Boyne. The castle was in military use until 1928."
@@ -44,6 +45,7 @@
     },
     {
       "order": 3,
+      "castle_id": "dunluce-castle",
       "castle_name": "Dunluce Castle",
       "duration": "1.5 hours",
       "description": "Dunluce Castle stands on a detached basalt sea stack at the edge of the Antrim plateau, connected to the mainland by a narrow rock bridge over a 30-metre drop to the cave and sea below. The castle was the seat of the MacDonnell clan — the most powerful lords of northeast Ireland — and was built in the 13th century, expanded in the 15th and 16th centuries, and finally abandoned in the late 17th century after the clan's power collapsed. The most famous incident in the castle's history: in 1639, during a dinner party, the castle's kitchen — built overhanging the sea cave below — collapsed into the cave, taking an unknown number of kitchen staff with it. The Countess of Antrim reportedly never returned to Dunluce after this. The ruins are the most dramatically positioned in Ireland: the outer ward walls drop vertically into the sea cave, the inner ward towers overlook the Atlantic, and the entire basalt stack is isolated from the mainland on three sides by the sea."

@@ -857,10 +857,6 @@
    "2026-12-04",
    "2026-10-29"
   ],
-  "data/castles/italy/govone-castle.json": [
-   "2026-11-01",
-   "2026-12-04"
-  ],
   "data/castles/italy/julius-ii-castle.json": [
    "2026-12-04",
    "2026-11-15"
@@ -1837,10 +1833,6 @@
    "2026-12-04",
    "2026-10-08"
   ],
-  "data/tours/latvia/riga-rundale-bauska-private-transfer.json": [
-   "2026-12-04",
-   "2026-11-01"
-  ],
   "data/tours/lithuania/kaunas-nemunas-river-castles-tour.json": [
    "2026-12-04",
    "2026-09-07"
@@ -1848,10 +1840,6 @@
   "data/tours/romania/bucharest-poenari-targoviste-dracula-tour.json": [
    "2026-12-04",
    "2026-09-07"
-  ],
-  "data/tours/scotland/oban-dunstaffnage-kilchurn-coffin-trail.json": [
-   "2026-12-04",
-   "2026-10-08"
   ]
  }
 }

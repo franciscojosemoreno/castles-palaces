@@ -40,6 +40,7 @@
     },
     {
       "order": 2,
+      "castle_id": "kreuzenstein-castle",
       "castle_name": "Kreuzenstein Castle",
       "duration": "75 minutes (optional interior entry)",
       "description": "Visit Kreuzenstein Castle north of Vienna — a 19th-century neo-medieval reconstruction by Count Johann Nepomuk Wilczek, who purchased the ruins of the original medieval castle in 1879 and spent decades rebuilding it as a home for his collection of Gothic art, armour, and medieval objects. The result is one of the finest examples of the Romantic medievalist revival in Austria: a towered castle on a hill above the Leiser Berge with period-furnished rooms and a genuine medieval atmosphere. Exterior access is free; interior guided tours are seasonal. **Interior tours generally closed November 1–April 1.** Entrance fee extra."
@@ -52,6 +53,7 @@
     },
     {
       "order": 4,
+      "castle_id": "liechtenstein-castle",
       "castle_name": "Liechtenstein Castle (Mödling / Vienna Woods)",
       "duration": "75 minutes (optional interior entry)",
       "description": "Visit Liechtenstein Castle in the Vienna Woods above Mödling — a genuine medieval fortress (12th-century origins, distinct from the Liechtenstein Palace in Vienna's 9th district), still owned by the House of Liechtenstein and perched above the Mödling gorge on the eastern edge of the Wienerwald. Beethoven walked the gorge paths when staying in Mödling; the views over the Vienna Basin are exceptional. Interior open Friday–Sunday October–March, more days April–September; closed Wednesdays. Entrance fee extra."

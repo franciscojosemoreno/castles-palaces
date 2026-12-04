@@ -44,12 +44,14 @@
     },
     {
       "order": 3,
+      "castle_id": "vranduk-fortress",
       "castle_name": "Vranduk Fortress",
       "duration": "Guided visit",
       "description": "Guided visit to Vranduk Fortress — a compact 14th-century Bosnian royal fortress perched on a rock spur above the Bosna River gorge, where the river narrows between sheer limestone cliffs. Vranduk controlled the main road through north-central Bosnia; it was the gateway fortress of the medieval Bosnian kingdom and later an Ottoman administrative centre. The fortress includes a small museum covering medieval Bosnian history and the original charter-room where Bosnian court documents were sealed. The Bosna River gorge views from the fortress walls are among the most dramatic of any accessible site in Bosnia."
     },
     {
       "order": 4,
+      "castle_id": "tesanj-castle",
       "castle_name": "Tešanj Castle",
       "duration": "Guided visit",
       "description": "Guided visit to Tešanj Castle — one of the largest and most architecturally complex medieval castle systems in Bosnia, built on a hilltop above the old town of Tešanj. The castle complex has three museum sections covering successive historical periods: the medieval Bosnian castle core, the Ottoman administrative buildings within the walls (Tešanj was an important Ottoman administrative town, with a still-functioning medieval covered bazaar below the castle), and the Austro-Hungarian additions of the 19th century. The guide covers all three periods and the continuity of the site's strategic importance across five and a half centuries."
@@ -62,6 +64,7 @@
     },
     {
       "order": 6,
+      "castle_id": "srebrenik-fortress",
       "castle_name": "Srebrenik Fortress",
       "duration": "Guided visit",
       "description": "Guided visit to Srebrenik Fortress — the most dramatically situated of the day's three sites, a medieval hilltop citadel reached via a stone bridge over the gorge below the fortress. Srebrenik was one of the last Bosnian fortresses to resist the Ottoman conquest in the 1460s; it was never taken by force, eventually surrendering only after the fall of the rest of the Bosnian kingdom. The site's position — a cliff-edged hilltop above the town of Srebrenik — gives the most panoramic views of the day. The drone footage of Srebrenik is typically the most striking segment of the included video."

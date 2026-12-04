@@ -44,12 +44,14 @@
     },
     {
       "order": 3,
+      "castle_id": "pieskowa-skala-castle",
       "castle_name": "Pieskowa Skała Castle",
       "duration": "2 hours",
       "description": "The finest castle on the entire Eagles' Nests trail, Pieskowa Skała (Dog's Rock) occupies a limestone cliff 515m above sea level above the Prądnik River gorge. Founded by Casimir the Great in the 14th century, it was comprehensively rebuilt in the Italian Renaissance style around 1542 by the Szafraniec family — the rebel lords who defied both king and church from this impregnable perch. The arcaded courtyard, with three tiers of loggia in pale limestone, is one of the finest examples of Renaissance architecture in Poland outside Kraków's Wawel. It is the only Eagles' Nest castle that survived fully intact into the modern era and now houses a museum of Polish decorative arts from the medieval to the Baroque period."
     },
     {
       "order": 4,
+      "castle_id": "ogrodzieniec-castle",
       "castle_name": "Ogrodzieniec Castle Ruins",
       "duration": "2 hours",
       "description": "The most dramatic ruin on the entire trail, Ogrodzieniec spreads across three limestone hilltops at 516m — the highest point in the Kraków-Częstochowa Upland. Originally a Casimir the Great fortification, it was massively expanded in the early 16th century by the Boner family (Florentine bankers who became the wealthiest merchants in Poland) into a Gothic-Renaissance palace-fortress covering nearly three hectares. The Swedish invasions of the 1650s (the Deluge) left it a ruin. Walk the towers, cellars, the gate complex, and the approach path past Hercules' Club (Maczuga Herkulesa) — a 25m free-standing limestone column that has become the geological emblem of the Jurassic upland."

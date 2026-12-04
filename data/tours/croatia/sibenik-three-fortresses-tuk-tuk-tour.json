@@ -32,12 +32,14 @@
   "itinerary": [
     {
       "order": 1,
+      "castle_id": "barone-fortress",
       "castle_name": "Barone Fortress",
       "duration": "40 minutes",
       "description": "The tour begins with hotel pickup (confirm with Eco Tuk Tuk Šibenik at booking) and proceeds to Barone Fortress on the hill above the old town. Barone was built in 1646 in a matter of months — the Venetian Republic's emergency response to the Ottoman advance through the Dalmatian hinterland that year — using a design that incorporated all the lessons of artillery-era siege warfare: bastioned earthwork walls, a compact plan designed for all-round defence, and artillery platforms giving overlapping fire across the Šibenik channel. It worked: Barone and its twin St. John's Fortress together repelled an Ottoman assault later in 1646 in one of the most significant Venetian defensive successes of the century. The fortress was abandoned after Venice ceded Dalmatia to Austria in 1797 and fell into ruin. A restoration completed in 2016, backed by European heritage funding, stabilised the fabric and added an augmented-reality exhibit that reconstructs the 1646 battle and the fortress's construction — the first AR heritage installation of its kind in Croatia. It was named Croatia's Cultural Attraction of the Year 2018. Entry fee included."
     },
     {
       "order": 2,
+      "castle_id": "st-johns-fortress-sibenik",
       "castle_name": "St. John's Fortress",
       "duration": "30 minutes",
       "description": "From Barone, the tuk-tuk climbs to St. John's Fortress (Tvrđava Sv. Ivana or Šubićevac), built simultaneously with Barone on the highest hill of the Šibenik defensive ring. Where Barone guards the seaward approach to the city, St. John's commands the inland hillside approaches — the two were designed as a coordinated system, with interlocking fields of fire that left no dead ground for attackers. The fortress follows an irregular polygonal plan adapted to the hilltop terrain, with earthwork bastions reinforced by stone facing. Its position gives the best panoramic view in Šibenik — the city's rooftops, the Šibenik channel, the island of Prvić, and on clear days the open Adriatic to the southwest. After 1797, St. John's shared Barone's fate as an abandoned military structure; unlike Barone, it has not been fitted with an interpretive exhibit, and its atmospheric semi-ruined state is part of its appeal. Entry fee included."
@@ -50,6 +52,7 @@
     },
     {
       "order": 4,
+      "castle_id": "st-michaels-fortress-sibenik",
       "castle_name": "St. Michael's Fortress",
       "duration": "30 minutes",
       "description": "The tour ends at St. Michael's Fortress (Tvrđava Sv. Mihovila), the oldest of the three, perched on the rocky spur directly above the old town harbour entrance. St. Michael's was the original fortress of Šibenik — a medieval fortification built in the 12th or 13th century that predates the Venetian period of the city's history, when Šibenik was under the Croatian kings and then the Hungarian crown. The Venetians reinforced it in the 15th–16th centuries, but its medieval plan — a compact keep with curtain walls following the rock's natural contour — distinguishes it architecturally from the 17th-century purpose-built Barone and St. John's. Since 2014, St. Michael's has been the primary venue of the Šibenik International Festival of Ancient Greek Drama and several other summer festivals; the fortress's open-air courtyard and its views over the harbour make it one of the most dramatic outdoor event venues in Croatia. Entry fee included. Drop-off at hotel or central location follows the fortress visit."

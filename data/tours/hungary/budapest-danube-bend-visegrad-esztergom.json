@@ -44,12 +44,14 @@
     },
     {
       "order": 3,
+      "castle_id": "visegrad-royal-palace",
       "castle_name": "Visegrád Royal Palace",
       "duration": "2 hours",
       "description": "Visegrád was the seat of the Hungarian royal court from the 13th to 16th centuries. The Royal Palace of Matthias Corvinus was one of the wonders of late-medieval Europe — described by ambassadors from Florence and Naples as surpassing anything they had seen north of the Alps. After the Ottoman conquest of 1526, the palace was abandoned, looted, and buried under successive landslides until the archaeologist Johannes Schulek identified the site in 1934. Excavations over the following 90 years have recovered the red marble lion fountain, the royal chapel, the arcaded loggia overlooking the Danube, and the carved limestone heraldic plaques of the Corvinus court. The Upper Castle (citadel) on the hilltop 350m above provides the definitive view of the Danube Bend that has made this landscape the emblem of Hungary."
     },
     {
       "order": 4,
+      "castle_id": "esztergom-castle",
       "castle_name": "Esztergom",
       "duration": "2 hours",
       "description": "Esztergom (Gran in Latin and German) was Hungary's first capital and the seat of the Archbishop-Primate, the highest Catholic prelate in the country, for over a thousand years. Saint Stephen I was born here around 969 AD and crowned on Christmas Day in the year 1000 as the first Christian King of Hungary. The Esztergom Basilica — the largest church in Hungary and one of the largest Neo-Classical buildings in Europe — stands on the castle hill where the medieval cathedral once stood. Inside, the red marble Bakócz Chapel (1519) survives from the original medieval complex. The Castle Museum beneath the basilica preserves the Romanesque royal palace, including the throne room that preceded the move to Buda."

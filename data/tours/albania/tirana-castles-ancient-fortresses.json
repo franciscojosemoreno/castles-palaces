@@ -32,6 +32,7 @@
   "itinerary": [
     {
       "order": 1,
+      "castle_id": "toptani-castle",
       "castle_name": "Toptani Castle (Tirana Castle)",
       "duration": "1.5 hours",
       "description": "The tour begins at Tirana's own castle — a partially surviving Byzantine and Ottoman fortress in the pedestrianised centre of the capital, now integrated into a cultural park and garden. The original Byzantine fortification dates to the 5th–6th century AD; the Ottomans rebuilt and expanded it significantly in the 17th–18th centuries, and the Toptani family — the Albanian noble clan from whom the castle takes its secondary name — held it as their administrative centre during the late Ottoman period. The castle walls, towers, and mosque foundations within the park area are covered in a 1.5-hour guided session, with the guide setting Albania's Byzantine and Ottoman layers in the context of the broader Illyrian-to-Albanian historical narrative."
@@ -56,6 +57,7 @@
     },
     {
       "order": 5,
+      "castle_id": "preze-castle",
       "castle_name": "Prezë Castle",
       "duration": "Approx. 1.5 hours",
       "description": "Prezë Castle, on a hill above the village of Prezë northwest of Tirana, is among the most complete surviving medieval fortifications in the immediate Tirana area. The castle preserves intact curtain walls, towers, and an internal cistern system across its hilltop site, with panoramic views over the Tirana plain to the east and the Albanian coastal lowlands to the west. The castle's strategic position — commanding the route between Tirana and the Adriatic coast — made it a significant fortification during the medieval period; the guide covers its role in the Albanian resistance to Ottoman expansion in the 15th century. Return to Skanderbeg Square follows."

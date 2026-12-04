@@ -38,6 +38,7 @@
     },
     {
       "order": 2,
+      "castle_id": "aughnanure-castle",
       "castle_name": "Aughnanure Castle",
       "duration": "Guided visit",
       "description": "Guided visit to Aughnanure Castle — a six-storey 15th-century O'Flaherty clan tower house on the east shore of Lough Corrib, under the management of the Office of Public Works. The O'Flaherty clan controlled western Connacht for centuries; the Galway city gates reportedly bore the inscription 'From the ferocious O'Flaherties, Good Lord deliver us.' The castle has an unusual feature: the Abhainn Drimneen river runs through its lower courtyard, providing a natural water defence in addition to the outer bawn walls. The guided visit covers the banqueting hall, the spiral staircase to the watchtower, the double bawn, and the grotto garden on the riverbank."
@@ -62,12 +63,14 @@
     },
     {
       "order": 6,
+      "castle_id": "kylemore-abbey",
       "castle_name": "Kylemore Abbey",
       "duration": "Free time (entry fee not included)",
       "description": "Free time at Kylemore Abbey — the neo-Gothic Victorian castle and Gothic church built in 1868 by Manchester industrialist Mitchell Henry as a wedding gift to his wife Margaret. Henry spent £1.5 million (approximately £150 million today) on the estate; both he and Margaret are buried in the lakeside mausoleum on the grounds. After a series of subsequent owners, the estate was acquired in 1920 by a community of Benedictine nuns from Belgium, who established an abbey and boarding school here. The abbey is still a working Benedictine community. Kylemore's own entrance fee is paid separately at the gate — it is not included in the tour price."
     },
     {
       "order": 7,
+      "castle_id": "ballynahinch-castle",
       "castle_name": "Ballynahinch Castle",
       "duration": "Viewing stop",
       "description": "View Ballynahinch Castle from the lake shore — a medieval tower-house site developed into a country house hotel on a river island below the Twelve Bens, currently operating as one of Connemara's most celebrated hotels. The castle interior is not entered; the approach road through the estate and the lake-shore view of the castle-on-island setting are the draw."
