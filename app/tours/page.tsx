@@ -4,26 +4,28 @@ import { getAllTours, getAllTourCountrySlugs } from '@/lib/tours';
 import { getCountryBySlug } from '@/lib/countries';
 import TourCard from '@/components/tours/TourCard';
 
+// Countries shown as filter chips: every departure country that has a country record. The meta description
+// and the intro quote this same number, so they cannot drift from the chips.
+function getTourCountryList() {
+  return getAllTourCountrySlugs()
+    .map(slug => getCountryBySlug(slug))
+    .filter(Boolean)
+    .sort((a, b) => a!.name.localeCompare(b!.name));
+}
+
 export async function generateMetadata(): Promise<Metadata> {
-  const tours = getAllTours();
-  const tourCount = tours.length;
-  const prices = tours.map(t => t.price_from).filter((p): p is number => p != null);
-  const minPrice = prices.length ? Math.min(...prices) : null;
-  const priceSuffix = minPrice != null ? ` from €${minPrice}` : '';
+  const tourCount = getAllTours().length;
+  const countryCount = getTourCountryList().length;
   return {
-    title: `European Castle Tours 2026 — Skip-the-Line Tickets${priceSuffix}`,
+    title: `Castle Tours & Day Trips in Europe: ${tourCount} Tours`,
     alternates: { canonical: '/tours' },
-    description: `${tourCount} curated castle tours across 30+ European countries. Multi-castle day trips, guided experiences and skip-the-line entry${priceSuffix}. Instant confirmation.`,
+    description: `${tourCount} castle tours and day trips in ${countryCount} European countries: multi-castle excursions, guided visits and entry tickets, with prices in euros from GetYourGuide.`,
   };
 }
 
 export default function ToursPage() {
   const tours = getAllTours();
-  const countrySlugs = getAllTourCountrySlugs();
-  const countries = countrySlugs
-    .map(slug => getCountryBySlug(slug))
-    .filter(Boolean)
-    .sort((a, b) => a!.name.localeCompare(b!.name));
+  const countries = getTourCountryList();
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
@@ -33,7 +35,7 @@ export default function ToursPage() {
           Castle Tours in Europe
         </h1>
         <p className="text-stone-600 text-lg max-w-2xl">
-          {tours.length} multi-castle day trips and guided experiences across more than 30 countries, curated from thousands of verified reviews.
+          {tours.length} castle tours and day trips from {countries.length} countries, most of them with several stops in one day. Each tour page lists the stops in order, what is included and the meeting point.
         </p>
       </div>
 
