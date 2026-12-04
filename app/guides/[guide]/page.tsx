@@ -4,6 +4,7 @@ import Link from 'next/link';
 import type { Metadata } from 'next';
 import { getAllGuides, getGuideBySlug } from '@/lib/guides';
 import { getCastlesByIds } from '@/lib/castles';
+import { fillYear } from '@/lib/year';
 import CastleCard from '@/components/castle/CastleCard';
 import GYGWidget from '@/components/affiliate/GYGWidget';
 import Breadcrumb from '@/components/ui/Breadcrumb';
@@ -21,8 +22,8 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const guide = getGuideBySlug(guideSlug);
   if (!guide) return {};
 
-  const title = guide.meta_title ?? guide.title;
-  const description = guide.meta_description ?? '';
+  const title = fillYear(guide.meta_title) ?? guide.title;
+  const description = fillYear(guide.meta_description) ?? '';
 
   return {
     title,

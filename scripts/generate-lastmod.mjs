@@ -11,6 +11,7 @@
 //     changes gets today's date, so building before the commit already writes the commit-day date.
 //   - Shallow clone / no git: leave the committed file as it is and only report anything missing.
 // Commit lib/lastmod.generated.json together with the content change (the build regenerates it).
+// lib/lastmod.overrides.json holds the few dates git alone gets wrong (see below).
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
@@ -71,6 +72,19 @@ for (const line of status.split('\n')) {
   if (!line.trim()) continue;
   const file = line.slice(3).replace(/^"|"$/g, '').split(' -> ').pop();
   dates[file] = today;
+}
+
+// lib/lastmod.overrides.json: "file": [git date, date to publish]. Used only while git still reports the first
+// date, so a real later edit (a newer git date) wins by itself. It covers two cases git cannot tell apart: a
+// mass edit that does not change the published text (the {year} placeholder, 2026-12-04: keep the real date)
+// and a visible change that comes from code instead of the file (the "Stay in a castle nearby" block: publish
+// 2026-12-04 although the file did not change).
+const overridesFile = path.join(root, 'lib/lastmod.overrides.json');
+if (fs.existsSync(overridesFile)) {
+  const overrides = JSON.parse(fs.readFileSync(overridesFile, 'utf8')).files ?? {};
+  for (const [file, [gitDate, publishDate]] of Object.entries(overrides)) {
+    if (dates[file] === gitDate) dates[file] = publishDate;
+  }
 }
 
 const out = {};

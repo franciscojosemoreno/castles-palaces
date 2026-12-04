@@ -116,6 +116,31 @@ export function getNearbyCastles(castle: Castle, limit = 4): NearbyCastle[] {
   return ranked.slice(0, NEARBY_FALLBACK_COUNT);
 }
 
+/** The "Stay in a castle nearby" block lists castle hotels within this straight-line distance. */
+export const NEARBY_HOTEL_RADIUS_KM = 30;
+const NEARBY_HOTEL_LIMIT = 3;
+
+/** A castle with a visit product (a GetYourGuide tour or a GetYourGuide search): hotel-only pages have neither. */
+export function hasVisitProduct(castle: Castle): boolean {
+  return Boolean(castle.gyg_featured_tours?.length) || Boolean(castle.gyg_search_query);
+}
+
+/**
+ * The "Stay in a castle nearby" block of a visit page: up to NEARBY_HOTEL_LIMIT published castle hotels within
+ * NEARBY_HOTEL_RADIUS_KM in a straight line, closest first, with their distance. The castle itself is never listed
+ * (a castle that is both a visit and a hotel), and a hotel whose booking is paused is left out. Hotel-only pages
+ * show no block: it is for the visit pages, which are the ones that receive the traffic of the well-known castles.
+ */
+export function getNearbyHotels(castle: Castle): NearbyCastle[] {
+  if (!hasVisitProduct(castle)) return [];
+  return getPublishedCastles()
+    .filter((c) => c.id !== castle.id && c.hotel?.is_hotel === true && !c.hotel.booking_paused)
+    .map((c) => ({ castle: c, distanceKm: haversineDistanceKm(castle.lat, castle.lng, c.lat, c.lng) }))
+    .filter((item) => item.distanceKm <= NEARBY_HOTEL_RADIUS_KM)
+    .sort((a, b) => a.distanceKm - b.distanceKm)
+    .slice(0, NEARBY_HOTEL_LIMIT);
+}
+
 /** The "More castles in <country>" block: same-country castles listed by hand that are too far to be "nearby" (max 4). */
 export function getMoreCastlesInCountry(castle: Castle, limit = 4): Castle[] {
   return getCastlesByIds(castle.more_castles_in_country ?? []).slice(0, limit);

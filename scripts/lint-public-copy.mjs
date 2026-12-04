@@ -28,6 +28,10 @@ const UK_LIKE_COUNTRIES = new Set(['england', 'scotland', 'wales', 'northern-ire
 // ---------------------------------------------------------------------------
 // FIELD SCOPE — only what a visitor actually sees rendered on the page.
 // ---------------------------------------------------------------------------
+// `{year}` in a meta title/description is replaced by the build year when the page is rendered (lib/year.ts),
+// so the lint reads the text as it will be published.
+const fillYear = (v) => (typeof v === 'string' ? v.replace(/\{year\}/g, String(new Date().getFullYear())) : v);
+
 function castleFields(d) {
   const out = [];
   const push = (field, val) => { if (typeof val === 'string' && val) out.push([field, val]); };
@@ -39,7 +43,7 @@ function castleFields(d) {
   push('architectural_style', d.architectural_style);
   push('visit_duration', d.visit_duration);
   push('best_season', d.best_season);
-  push('meta_description', d.meta_description);
+  push('meta_description', fillYear(d.meta_description));
   const oh = d.opening_hours || {};
   push('opening_hours.seasonal_note', oh.seasonal_note);
   (d.highlights || []).forEach((h, i) => push(`highlights[${i}]`, h));
@@ -62,7 +66,7 @@ function tourFields(d) {
   push('overview', d.overview);
   push('meeting_point', d.meeting_point);
   const meta = d.meta || {};
-  push('meta.description', meta.description);
+  push('meta.description', fillYear(meta.description));
   (d.highlights || []).forEach((h, i) => push(`highlights[${i}]`, h));
   (d.tips || []).forEach((t, i) => push(`tips[${i}]`, t));
   (d.excluded || []).forEach((t, i) => push(`excluded[${i}]`, t));
@@ -89,7 +93,7 @@ function castleTitleFields(d) {
   push('name', d.name);
   push('local_name', d.local_name);
   push('built_label', d.built_label);
-  push('meta_title', d.meta_title);
+  push('meta_title', fillYear(d.meta_title));
   if (d.hotel) push('hotel.hotel_name', d.hotel.hotel_name);
   (d.gyg_featured_tours || []).forEach((t, i) => {
     push(`gyg_featured_tours[${i}].title`, t.title);
@@ -104,7 +108,7 @@ function tourTitleFields(d) {
   const push = (field, val) => { if (typeof val === 'string' && val) out.push([field, val]); };
   push('name', d.name);
   const meta = d.meta || {};
-  push('meta.title', meta.title);
+  push('meta.title', fillYear(meta.title));
   return out;
 }
 

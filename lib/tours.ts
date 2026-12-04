@@ -4,6 +4,7 @@ import type { Castle } from '@/types';
 import type { Tour, TourCountry } from '@/types/tours';
 import { getPublishedCastles } from '@/lib/castles';
 import { shouldShowStars } from '@/lib/rating-thresholds';
+import { fillYear } from '@/lib/year';
 
 // A tour below the display threshold never outranks one above it on rating
 // alone — same invariant as the stars/badge display, so a 2-review 5.0
@@ -67,7 +68,7 @@ function normalizeText(value: string): string {
 }
 
 function tourSearchText(tour: Tour): string {
-  const parts = [tour.name, tour.tagline, tour.overview, tour.meta?.title, tour.meta?.description, ...(tour.highlights ?? []), ...(tour.tips ?? [])];
+  const parts = [tour.name, tour.tagline, tour.overview, fillYear(tour.meta?.title), fillYear(tour.meta?.description), ...(tour.highlights ?? []), ...(tour.tips ?? [])];
   for (const stop of tour.itinerary ?? []) parts.push(stop.castle_name, stop.description);
   return ` ${normalizeText(parts.filter(Boolean).join(' '))} `;
 }

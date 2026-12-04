@@ -2,7 +2,7 @@ import { notFound } from 'next/navigation';
 import Image from 'next/image';
 import Link from 'next/link';
 import type { Metadata } from 'next';
-import { getCastleBySlug, getAllCastleParams, getNearbyCastles, getMoreCastlesInCountry } from '@/lib/castles';
+import { getCastleBySlug, getAllCastleParams, getNearbyCastles, getNearbyHotels, getMoreCastlesInCountry, NEARBY_HOTEL_RADIUS_KM } from '@/lib/castles';
 import { getCountryBySlug } from '@/lib/countries';
 import Breadcrumb from '@/components/ui/Breadcrumb';
 import Badge from '@/components/ui/Badge';
@@ -22,6 +22,7 @@ import { resolveInternalLink } from '@/lib/internal-links';
 import { getToursVisitingCastle } from '@/lib/tours';
 import { getGuidesFeaturingCastle } from '@/lib/guides';
 import { formatMonthYear, getCastleLastModified } from '@/lib/lastmod';
+import { fillYear } from '@/lib/year';
 
 /** 1 -> "1st", 12 -> "12th", 21 -> "21st" — standard English ordinal suffix rules. */
 function ordinal(n: number): string {
@@ -49,8 +50,8 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   if (!castle) return {};
 
   const year = new Date().getFullYear();
-  const title = castle.meta_title ?? `${castle.name}: Tickets, Tours & Visitor Guide ${year}`;
-  const description = castle.meta_description ?? `Plan your visit to ${castle.name}. Book tickets, guided tours and get insider tips for visiting this incredible historic site.`;
+  const title = fillYear(castle.meta_title) ?? `${castle.name}: Tickets, Tours & Visitor Guide ${year}`;
+  const description = fillYear(castle.meta_description) ?? `Plan your visit to ${castle.name}. Book tickets, guided tours and get insider tips for visiting this incredible historic site.`;
 
   return {
     title,
@@ -73,7 +74,11 @@ export default async function CastlePage({ params }: PageProps) {
 
   if (!castle || castle.status !== 'published') notFound();
 
-  const nearby = getNearbyCastles(castle, 4);
+  // "Stay in a castle nearby" comes first; a hotel listed there is taken out of "Nearby Castles" on the same page so it
+  // never shows twice (the hand-written nearby_castles lists in the data stay as they are).
+  const nearbyHotels = getNearbyHotels(castle);
+  const nearbyHotelIds = new Set(nearbyHotels.map((h) => h.castle.id));
+  const nearby = getNearbyCastles(castle, 4).filter((n) => !nearbyHotelIds.has(n.castle.id));
   const moreInCountry = getMoreCastlesInCountry(castle);
   const visitingTours = getToursVisitingCastle(castle.id);
   const featuredInGuides = getGuidesFeaturingCastle(castle.id);
@@ -364,6 +369,19 @@ export default async function CastlePage({ params }: PageProps) {
                   </span>
                 ))}
               </p>
+            )}
+
+            {/* Castle hotels within NEARBY_HOTEL_RADIUS_KM of a visit page (never on hotel-only pages) */}
+            {nearbyHotels.length > 0 && (
+              <section className="mb-10">
+                <h2 className="font-serif font-bold text-[#1761a0] text-2xl mb-4">Stay in a castle nearby</h2>
+                <p className="text-sm text-stone-600 mb-4">Castle hotels within {NEARBY_HOTEL_RADIUS_KM} km (straight-line distance).</p>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  {nearbyHotels.map(({ castle: c, distanceKm }) => (
+                    <CastleCard key={c.id} castle={c} variant="hotel" distanceKm={distanceKm} />
+                  ))}
+                </div>
+              </section>
             )}
 
             {/* Nearby castles */}

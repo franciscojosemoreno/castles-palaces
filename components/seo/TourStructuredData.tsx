@@ -1,3 +1,5 @@
+import { fillYear } from '@/lib/year';
+
 interface TourStructuredDataProps {
   tour: {
     name: string;
@@ -29,7 +31,7 @@ export default function TourStructuredData({ tour, url }: TourStructuredDataProp
     '@context': 'https://schema.org',
     '@type': 'TouristTrip',
     name: tour.name,
-    description: tour.meta?.description ?? tour.description ?? '',
+    description: fillYear(tour.meta?.description) ?? tour.description ?? '',
     url: fullUrl,
     ...(absoluteImage && { image: absoluteImage }),
     ...(tour.price && {

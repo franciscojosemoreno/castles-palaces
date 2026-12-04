@@ -4,9 +4,9 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "prebuild": "node scripts/check-country-codes.mjs && node scripts/check-url-case.mjs && node scripts/check-nearby.mjs && node scripts/check-markdown.mjs && node scripts/check-prices.mjs && node scripts/generate-lastmod.mjs && node scripts/generate-search-index.js && LINT_COPY_STRICT=1 node scripts/lint-public-copy.mjs",
+    "prebuild": "node scripts/check-country-codes.mjs && node scripts/check-url-case.mjs && node scripts/check-nearby.mjs && node scripts/check-markdown.mjs && node scripts/check-prices.mjs && node scripts/check-year-placeholder.mjs && node scripts/generate-lastmod.mjs && node scripts/generate-search-index.js && LINT_COPY_STRICT=1 node scripts/lint-public-copy.mjs",
     "build": "next build",
-    "postbuild": "node scripts/check-url-case.mjs --built",
+    "postbuild": "node scripts/check-url-case.mjs --built && node scripts/check-year-placeholder.mjs --built",
     "start": "next start",
     "lint": "eslint",
     "check:countries": "node scripts/check-country-codes.mjs",

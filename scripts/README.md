@@ -114,6 +114,28 @@ A failure prints `Capital letters in URL source: <file>: <value>`. Make the fiel
 lowercase and equal to the folder / file name. `proxy.ts` and `next.config.ts` also
 redirect capitalised incoming URLs with a 301, but our own links must never need it.
 
+## check-year-placeholder.mjs
+
+`{year}` in a `meta_title` / `meta_description` (castles, guides) or in `meta.title` /
+`meta.description` (tours) is the year of the guide: the page templates replace it with the
+build year (`fillYear` in `lib/year.ts`), so "Visitor Guide {year}" is published as
+"Visitor Guide 2026" and becomes 2027 on the first build of 2027. A real date inside a meta
+("newly opened in 2026", "Valid March 28–November 8, 2026") stays written by hand. Two checks,
+both automatic:
+
+- **`prebuild` (data):** `{year}` appears only in those four meta fields. In any other field
+  (description, FAQ, tagline) nothing would replace it.
+- **`postbuild` (output):** no generated `.html` file contains the literal `{year}`, i.e. every
+  place that prints a meta field (title, description, Open Graph, JSON-LD) used `fillYear`.
+
+```sh
+node scripts/check-year-placeholder.mjs           # data check
+node scripts/check-year-placeholder.mjs --built   # output check, after `next build`
+```
+
+A new place that renders a meta field must wrap it in `fillYear()`; the output check fails
+until it does. `scripts/lint-public-copy.mjs` fills the year the same way before it lints a meta.
+
 ## check-nearby.mjs
 
 Fails the build when a castle's Nearby data is wrong. Every castle page has two blocks
@@ -230,6 +252,12 @@ node scripts/generate-lastmod.mjs
   the committed file is the source of truth there. A file missing from it falls back to the
   ficha's `last_updated` field and the script prints how many are missing.
 - Hubs use the newest date among the pages they list; a page with no date omits `<lastmod>`.
+- **`lib/lastmod.overrides.json`** (`"file": [git date, date to publish]`) holds the few dates git alone
+  gets wrong: a mass edit that does not change the published text (the `{year}` placeholder of
+  2026-12-04: the file keeps the date of its last real edit) and a visible change that comes from code
+  instead of the file (the "Stay in a castle nearby" block of 2026-12-04: those visit fichas publish
+  2026-12-04). An override applies only while git still reports its first date, so a real later edit
+  wins by itself. After adding entries, run the script twice: the second run must change nothing.
 
 ## generate-search-index.js
 

@@ -8,7 +8,7 @@ import { getCurrencySymbol, formatHotelPrice, ROOM_LOCATION_BADGE } from '@/lib/
 interface CastleCardProps {
   castle: Castle;
   variant?: 'default' | 'compact' | 'hotel';
-  /** Distance from the castle being viewed, shown on the compact card (the "Nearby Castles" block). */
+  /** Distance from the castle being viewed, shown on the compact card ("Nearby Castles") and the hotel card ("Stay in a castle nearby"). */
   distanceKm?: number;
 }
 
@@ -80,6 +80,10 @@ export default function CastleCard({ castle, variant = 'default', distanceKm }: 
           {castle.name}
         </h3>
         <p className="text-sm text-stone-500 leading-relaxed line-clamp-2">{inlineText(castle.tagline)}</p>
+
+        {isHotelVariant && distanceKm != null && (
+          <p className="text-xs text-stone-500 mt-2">{Math.max(1, Math.round(distanceKm))} km away</p>
+        )}
 
         {isHotelVariant && castle.hotel?.star_category && (
           <div

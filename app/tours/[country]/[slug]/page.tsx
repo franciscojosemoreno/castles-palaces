@@ -2,6 +2,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { getAllTourParams, getTourBySlug } from '@/lib/tours';
 import { getPublishedCastleCountryById } from '@/lib/castles';
+import { fillYear } from '@/lib/year';
 import { getCountryBySlug } from '@/lib/countries';
 import { notFound } from 'next/navigation';
 import Breadcrumb from '@/components/ui/Breadcrumb';
@@ -30,15 +31,17 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { country, slug } = await params;
   const tour = getTourBySlug(country, slug);
   if (!tour) return {};
+  const title = fillYear(tour.meta.title);
+  const description = fillYear(tour.meta.description);
   return {
-    title: tour.meta.title,
-    description: tour.meta.description,
+    title,
+    description,
     alternates: {
       canonical: `/tours/${country}/${slug}`,
     },
     openGraph: {
-      title: tour.meta.title,
-      description: tour.meta.description,
+      title,
+      description,
       images: tour.hero_image?.url ? [{ url: tour.hero_image.url }] : [],
       type: 'article',
     },

@@ -1,0 +1,1857 @@
+{
+ "_note": "Dates the git history alone gets wrong. Format: \"file\": [git date, date to publish]. generate-lastmod uses the second date only while git still reports the first one, so a real later edit (a newer git date) wins by itself. See scripts/generate-lastmod.mjs.",
+ "_groups": {
+  "keep-real-date": "files whose only change on 2026-12-04 was the {year} placeholder in meta_title/meta_description (published text identical in 2026): keep the date of their last real edit",
+  "bump-to-2026-12-04": "visit fichas that gained the 'Stay in a castle nearby' block on 2026-12-04 (visible change that comes from code, not from their own data file)"
+ },
+ "files": {
+  "data/castles/albania/fortress-of-bashtova.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/albania/gjirokastra-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/albania/kruje-castle.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/albania/lekuresi-castle.json": [
+   "2026-12-04",
+   "2026-10-29"
+  ],
+  "data/castles/albania/lezhe-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/albania/petrele-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/albania/porto-palermo-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/albania/preze-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/albania/rozafa-castle.json": [
+   "2026-12-04",
+   "2026-10-31"
+  ],
+  "data/castles/albania/skanderbeg-castle.json": [
+   "2026-12-04",
+   "2026-10-31"
+  ],
+  "data/castles/albania/toptani-castle.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/austria/durnstein-castle.json": [
+   "2026-10-08",
+   "2026-12-04"
+  ],
+  "data/castles/austria/forchtenstein-castle.json": [
+   "2026-11-26",
+   "2026-12-04"
+  ],
+  "data/castles/austria/hohenwerfen-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/austria/mauterndorf-castle.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/austria/schloss-hof-palace.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/austria/schloss-ort.json": [
+   "2026-12-04",
+   "2026-10-29"
+  ],
+  "data/castles/belgium/beersel-castle.json": [
+   "2026-12-04",
+   "2026-11-14"
+  ],
+  "data/castles/belgium/chateau-de-bioul.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/belgium/chateau-de-veves.json": [
+   "2026-12-04",
+   "2026-08-11"
+  ],
+  "data/castles/belgium/citadel-of-dinant.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/belgium/gravensteen.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/belgium/huy-castle.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/belgium/laarne-castle.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/bosnia/jajce-fortress.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/bosnia/srebrenik-fortress.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/bosnia/tesanj-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/bosnia/vranduk-fortress.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/bulgaria/ravadinovo-castle.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/bulgaria/tsarevets-fortress.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/croatia/barone-fortress.json": [
+   "2026-12-04",
+   "2026-10-29"
+  ],
+  "data/castles/croatia/diocletians-palace.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/croatia/dubovac-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/croatia/frankopan-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/croatia/klis-fortress.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/croatia/lovrijenac.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/croatia/medvedgrad-fortress.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/croatia/sokol-fortress.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/croatia/st-johns-fortress-sibenik.json": [
+   "2026-12-04",
+   "2026-10-29"
+  ],
+  "data/castles/croatia/st-michaels-fortress-sibenik.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/croatia/trakoscan-castle.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/croatia/veliki-tabor.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/croatia/vitturi-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/croatia/walls-of-dubrovnik.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/cyprus/kyrenia-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/cyprus/othello-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/cyprus/st-hilarion-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/czech-republic/cesky-krumlov-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/czech-republic/detenice-castle.json": [
+   "2026-11-14",
+   "2026-12-04"
+  ],
+  "data/castles/czech-republic/hluboka-castle.json": [
+   "2026-12-04",
+   "2026-10-31"
+  ],
+  "data/castles/denmark/amalienborg-palace.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/denmark/christiansborg-palace.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/denmark/egeskov-castle.json": [
+   "2026-12-04",
+   "2026-11-14"
+  ],
+  "data/castles/denmark/frederiksborg-palace.json": [
+   "2026-12-04",
+   "2026-10-29"
+  ],
+  "data/castles/denmark/koldinghus-palace.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/denmark/kronborg-castle.json": [
+   "2026-12-04",
+   "2026-10-29"
+  ],
+  "data/castles/denmark/rosenborg-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/england/apsley-house.json": [
+   "2026-12-04",
+   "2026-10-31"
+  ],
+  "data/castles/england/audley-end-house.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/england/belvoir-castle.json": [
+   "2026-12-04",
+   "2026-10-07"
+  ],
+  "data/castles/england/blenheim-palace.json": [
+   "2026-12-04",
+   "2026-10-29"
+  ],
+  "data/castles/england/bodiam-castle.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/england/bolton-castle.json": [
+   "2026-10-08",
+   "2026-12-04"
+  ],
+  "data/castles/england/buckingham-palace.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/england/carisbrooke-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/england/castle-howard.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/england/chatsworth-house.json": [
+   "2026-12-04",
+   "2026-10-29"
+  ],
+  "data/castles/england/chillingham-castle.json": [
+   "2026-12-04",
+   "2026-10-29"
+  ],
+  "data/castles/england/colchester-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/england/corfe-castle.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/england/dover-castle.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/england/eltham-palace.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/england/framlingham-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/england/hampton-court-palace.json": [
+   "2026-12-04",
+   "2026-10-31"
+  ],
+  "data/castles/england/hever-castle.json": [
+   "2026-12-04",
+   "2026-10-31"
+  ],
+  "data/castles/england/highclere-castle.json": [
+   "2026-12-04",
+   "2026-10-29"
+  ],
+  "data/castles/england/kensington-palace.json": [
+   "2026-12-04",
+   "2026-10-29"
+  ],
+  "data/castles/england/leeds-castle.json": [
+   "2026-12-04",
+   "2026-11-01"
+  ],
+  "data/castles/england/muncaster-castle.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/england/nottingham-castle.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/england/osborne.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/england/oxford-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/england/pendennis-castle.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/england/tintagel-castle.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/england/tower-of-london.json": [
+   "2026-12-04",
+   "2026-10-29"
+  ],
+  "data/castles/england/windsor-castle.json": [
+   "2026-12-04",
+   "2026-11-02"
+  ],
+  "data/castles/estonia/kuressaare-castle.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/estonia/narva-castle.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/estonia/toompea-castle.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/estonia/viljandi-castle.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/finland/olavinlinna-castle.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/finland/raasepori-castle.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/finland/suomenlinna.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/finland/turku-castle.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/france/aigues-mortes.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/france/buranlure-castle.json": [
+   "2026-12-04",
+   "2026-10-29"
+  ],
+  "data/castles/france/carcassonne.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/france/castle-of-lichtenberg.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/france/chateau-d-if.json": [
+   "2026-12-04",
+   "2026-10-29"
+  ],
+  "data/castles/france/chateau-de-coraboeuf.json": [
+   "2026-10-08",
+   "2026-12-04"
+  ],
+  "data/castles/france/chateau-de-fesles.json": [
+   "2026-10-11",
+   "2026-12-04"
+  ],
+  "data/castles/france/chateau-de-guise.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/france/chateau-de-la-greffiere.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/france/chateau-de-luc.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/france/chateau-de-meung-sur-loire.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/france/chateau-de-montsegur.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/france/chateau-de-saint-fargeau.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/france/chateau-de-salignac.json": [
+   "2026-12-04",
+   "2026-11-02"
+  ],
+  "data/castles/france/chateau-de-tavannes.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/france/chateau-de-valencay.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/france/chateau-de-villers-cotterets.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/france/chateau-de-vincennes.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/france/chateau-des-ducs-de-bretagne.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/france/chateau-des-reves.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/france/chateau-du-taillan.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/france/chateau-la-gordonne.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/france/chateau-olivier.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/france/chateau-picque-caillou.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/france/chateau-saint-ahon.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/france/fleckenstein-castle.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/france/genoese-tower.json": [
+   "2026-12-04",
+   "2026-11-02"
+  ],
+  "data/castles/france/hohlandsbourg-castle.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/france/palace-of-versailles.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/georgia/ananuri-fortress.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/georgia/azeula-fortress.json": [
+   "2026-12-04",
+   "2026-10-31"
+  ],
+  "data/castles/georgia/narikala-fortress.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/georgia/petra-fortress.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/georgia/rabati-castle.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/germany/albrechtsberg-palace.json": [
+   "2026-10-29",
+   "2026-12-04"
+  ],
+  "data/castles/germany/albrechtsburg-castle.json": [
+   "2026-10-08",
+   "2026-12-04"
+  ],
+  "data/castles/germany/altenburg-castle-bamberg.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/germany/altes-schloss-stuttgart.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/germany/bodenstein-castle.json": [
+   "2026-12-04",
+   "2026-09-19"
+  ],
+  "data/castles/germany/burghausen-castle.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/germany/cecilienhof-palace.json": [
+   "2026-12-04",
+   "2026-10-31"
+  ],
+  "data/castles/germany/charlottenburg-palace.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/germany/drachenburg-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/germany/faber-castell-castle.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/germany/goslar-imperial-palace.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/germany/harburg-castle.json": [
+   "2026-11-08",
+   "2026-12-04"
+  ],
+  "data/castles/germany/heidelberg-castle.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/germany/herrenchiemsee-palace.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/germany/hohenzollern-castle.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/germany/leuchtenburg-castle.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/germany/lichtenstein-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/germany/moritzburg-castle.json": [
+   "2026-10-08",
+   "2026-12-04"
+  ],
+  "data/castles/germany/munich-residenz.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/germany/neues-palais.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/germany/nuremberg-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/germany/nymphenburg-palace.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/germany/palace-of-kopenick.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/germany/rheinsberg-palace.json": [
+   "2026-12-04",
+   "2026-10-29"
+  ],
+  "data/castles/germany/sanssouci-palace.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/germany/schleissheim-palace.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/germany/sigmaringen-castle.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/germany/sparrenburg-castle.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/germany/stahleck-castle.json": [
+   "2026-11-08",
+   "2026-12-04"
+  ],
+  "data/castles/germany/waldburg-castle.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/germany/wartburg-castle.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/germany/weissenstein-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/germany/wesenberg-castle.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/gibraltar/moorish-castle.json": [
+   "2026-11-08",
+   "2026-12-04"
+  ],
+  "data/castles/greece/acrocorinth.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/greece/angelokastro-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/greece/chlemoutsi-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/greece/corfu-old-fortress.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/greece/koroni-castle.json": [
+   "2026-12-04",
+   "2026-10-29"
+  ],
+  "data/castles/greece/methoni-castle.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/greece/mystras.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/greece/naxos-castle.json": [
+   "2026-12-04",
+   "2026-10-29"
+  ],
+  "data/castles/greece/palace-of-the-grand-master.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/greece/palamidi-fortress.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/greece/platamon-castle.json": [
+   "2026-12-04",
+   "2026-10-31"
+  ],
+  "data/castles/greece/white-tower-thessaloniki.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/hungary/buda-castle.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/hungary/eger-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/hungary/godollo-palace.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/hungary/holloko-castle.json": [
+   "2026-12-04",
+   "2026-10-31"
+  ],
+  "data/castles/hungary/vajdahunyad-castle.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/hungary/visegrad-castle.json": [
+   "2026-12-04",
+   "2026-10-31"
+  ],
+  "data/castles/ireland/aughnanure-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/ireland/blarney-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/ireland/bunratty-castle.json": [
+   "2026-11-15",
+   "2026-12-04"
+  ],
+  "data/castles/ireland/cahir-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/ireland/glenveagh-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/ireland/kilkenny-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/ireland/mcdermotts-castle.json": [
+   "2026-11-08",
+   "2026-12-04"
+  ],
+  "data/castles/italy/alfonsino-castle.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/italy/aragonese-castle-ischia.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/italy/bianello-castle.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/italy/boncompagni-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/italy/boniface-viii-palace.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/italy/bruneck-castle.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/italy/buonconsiglio-castle.json": [
+   "2026-12-04",
+   "2026-10-29"
+  ],
+  "data/castles/italy/caccamo-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/italy/cardaneto-castle.json": [
+   "2026-11-14",
+   "2026-12-04"
+  ],
+  "data/castles/italy/carini-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/italy/castel-del-monte.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/italy/castel-dell-ovo.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/italy/castel-gandolfo.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/italy/castel-santangelo.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/italy/castel-santelmo.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/italy/castelli-di-cannero.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/italy/castello-del-gallo.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/italy/castello-di-avio.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/italy/castello-di-manta.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/italy/castello-di-rivoli.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/italy/castello-di-vezio.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/italy/castello-estense.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/italy/castello-orsini-odescalchi.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/italy/chigi-palace.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/italy/colonna-palace.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/italy/ducal-palace-of-mantua.json": [
+   "2026-12-04",
+   "2026-10-29"
+  ],
+  "data/castles/italy/govone-castle.json": [
+   "2026-11-01",
+   "2026-12-04"
+  ],
+  "data/castles/italy/julius-ii-castle.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/italy/lateran-palace.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/italy/le-castella-fortress.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/italy/melfi-castle.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/italy/milazzo-castle.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/italy/miramare-castle.json": [
+   "2026-10-08",
+   "2026-12-04"
+  ],
+  "data/castles/italy/moncalieri-castle.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/italy/monforte-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/italy/monteriggioni.json": [
+   "2026-11-08",
+   "2026-12-04"
+  ],
+  "data/castles/italy/montesarchio-castle.json": [
+   "2026-10-29",
+   "2026-12-04"
+  ],
+  "data/castles/italy/naples-royal-palace.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/italy/norman-swabian-castle-bari.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/italy/palazzina-di-caccia-di-stupinigi.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/italy/palazzo-barberini.json": [
+   "2026-12-04",
+   "2026-10-31"
+  ],
+  "data/castles/italy/palazzo-contarini-del-bovolo.json": [
+   "2026-10-10",
+   "2026-12-04"
+  ],
+  "data/castles/italy/palazzo-doria-pamphilj.json": [
+   "2026-12-04",
+   "2026-10-29"
+  ],
+  "data/castles/italy/palazzo-farnese-caprarola.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/italy/palazzo-imperiale.json": [
+   "2026-12-04",
+   "2026-10-29"
+  ],
+  "data/castles/italy/palazzo-lomellino.json": [
+   "2026-12-04",
+   "2026-10-29"
+  ],
+  "data/castles/italy/palazzo-madama.json": [
+   "2026-12-04",
+   "2026-12-03"
+  ],
+  "data/castles/italy/palazzo-pubblico-siena.json": [
+   "2026-12-02",
+   "2026-12-04"
+  ],
+  "data/castles/italy/palazzo-rosso.json": [
+   "2026-12-04",
+   "2026-10-29"
+  ],
+  "data/castles/italy/palazzo-schifanoia.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/italy/palazzo-te.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/italy/palazzo-tobia-pallavicino.json": [
+   "2026-12-04",
+   "2026-10-29"
+  ],
+  "data/castles/italy/palazzo-venezia.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/italy/reggia-di-venaria.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/italy/rivalta-castle.json": [
+   "2026-10-11",
+   "2026-12-04"
+  ],
+  "data/castles/italy/rocca-albornoz-narni.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/italy/rocca-calascio.json": [
+   "2026-12-04",
+   "2026-12-02"
+  ],
+  "data/castles/italy/rocca-di-albornoz.json": [
+   "2026-12-04",
+   "2026-10-29"
+  ],
+  "data/castles/italy/rocca-di-lonato.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/italy/rocca-imperiale-castle.json": [
+   "2026-12-04",
+   "2026-12-02"
+  ],
+  "data/castles/italy/rocca-paolina.json": [
+   "2026-11-14",
+   "2026-12-04"
+  ],
+  "data/castles/italy/rocchetta-mattei.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/italy/royal-palace-of-caserta.json": [
+   "2026-11-15",
+   "2026-12-04"
+  ],
+  "data/castles/italy/sacra-di-san-michele.json": [
+   "2026-12-04",
+   "2026-10-31"
+  ],
+  "data/castles/italy/san-leo-fortress.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/italy/sanseverino-castle.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/italy/turin-royal-palace.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/italy/villa-arconati.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/italy/villa-del-principe.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/italy/villa-della-regina.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/italy/villa-farnesina.json": [
+   "2026-12-04",
+   "2026-09-13"
+  ],
+  "data/castles/jersey/elizabeth-castle.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/kosovo/prizren-fortress.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/latvia/bauska-castle.json": [
+   "2026-12-04",
+   "2026-10-29"
+  ],
+  "data/castles/latvia/jaunpils-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/latvia/koknese-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/latvia/rundale-palace.json": [
+   "2026-12-04",
+   "2026-10-29"
+  ],
+  "data/castles/lithuania/kaunas-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/lithuania/panemune-castle.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/lithuania/raudondvaris-manor.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/lithuania/raudone-castle.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/lithuania/trakai-island-castle.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/luxembourg/grand-ducal-palace.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/luxembourg/larochette-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/luxembourg/vianden-castle.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/malta/casa-rocca-piccola.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/malta/fort-st-angelo.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/malta/mdina.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/malta/palazzo-falson.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/moldova/mimi-castle.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/moldova/soroca-fortress.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/montenegro/stari-bar.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/netherlands/castle-helmond.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/netherlands/castle-verhildersum.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/netherlands/de-haar-castle.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/netherlands/fort-st-pieter.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/netherlands/fraeylemaborg.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/netherlands/het-loo-palace.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/netherlands/hoensbroek-castle.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/netherlands/loevestein-castle.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/netherlands/muiderslot.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/netherlands/royal-palace-amsterdam.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/north-macedonia/kale-fortress.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/northern-ireland/belfast-castle.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/norway/akershus-fortress.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/norway/bergenhus-fortress.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/norway/oscarsborg-fortress.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/poland/bobolice-castle.json": [
+   "2026-12-04",
+   "2026-10-19"
+  ],
+  "data/castles/poland/czorsztyn-castle.json": [
+   "2026-12-04",
+   "2026-10-29"
+  ],
+  "data/castles/poland/kornik-castle.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/poland/ksiaz-castle.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/poland/lublin-castle.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/poland/niedzica-castle.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/poland/ogrodzieniec-castle.json": [
+   "2026-11-08",
+   "2026-12-04"
+  ],
+  "data/castles/poland/olsztyn-castle-warmia.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/poland/pieskowa-skala-castle.json": [
+   "2026-11-15",
+   "2026-12-04"
+  ],
+  "data/castles/poland/pomeranian-dukes-castle-szczecin.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/poland/poznan-imperial-castle.json": [
+   "2026-12-04",
+   "2026-10-29"
+  ],
+  "data/castles/poland/wisloujscie-fortress.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/portugal/abrantes-fortress.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/portugal/almourol-castle.json": [
+   "2026-12-04",
+   "2026-10-29"
+  ],
+  "data/castles/portugal/arnoia-castle.json": [
+   "2026-12-04",
+   "2026-10-29"
+  ],
+  "data/castles/portugal/belmonte-castle-portugal.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/portugal/biester-palace.json": [
+   "2026-10-19",
+   "2026-12-04"
+  ],
+  "data/castles/portugal/braganca-castle.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/portugal/convent-of-christ-tomar.json": [
+   "2026-11-08",
+   "2026-12-04"
+  ],
+  "data/castles/portugal/faria-castle.json": [
+   "2026-12-04",
+   "2026-10-29"
+  ],
+  "data/castles/portugal/guimaraes-castle.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/portugal/loule-castle.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/portugal/marvao-castle.json": [
+   "2026-12-04",
+   "2026-12-02"
+  ],
+  "data/castles/portugal/mateus-palace.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/portugal/monsanto-castle.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/portugal/montemor-o-velho-castle.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/portugal/palace-of-the-dukes-of-braganza.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/portugal/palacio-da-bolsa.json": [
+   "2026-12-04",
+   "2026-10-31"
+  ],
+  "data/castles/portugal/sagres-fortress.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/portugal/sortelha-castle.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/romania/alba-iulia-citadel.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/romania/bran-castle.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/romania/cantacuzino-castle.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/romania/cetatea-de-scaun-a-sucevei.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/romania/corvin-castle.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/romania/fagaras-fortress.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/romania/mogosoaia-palace.json": [
+   "2026-12-04",
+   "2026-11-01"
+  ],
+  "data/castles/romania/peles-castle.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/romania/rasnov-fortress.json": [
+   "2026-12-04",
+   "2026-10-29"
+  ],
+  "data/castles/romania/rupea-fortress.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/romania/targoviste-royal-court.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/san-marino/cesta-tower.json": [
+   "2026-10-08",
+   "2026-12-04"
+  ],
+  "data/castles/san-marino/guaita-tower.json": [
+   "2026-12-02",
+   "2026-12-04"
+  ],
+  "data/castles/san-marino/palazzo-pubblico.json": [
+   "2026-10-08",
+   "2026-12-04"
+  ],
+  "data/castles/scotland/black-watch-castle.json": [
+   "2026-12-04",
+   "2026-10-29"
+  ],
+  "data/castles/scotland/castle-fraser.json": [
+   "2026-10-31",
+   "2026-12-04"
+  ],
+  "data/castles/scotland/culzean-castle.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/scotland/dundonald-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/scotland/dunollie-castle.json": [
+   "2026-10-11",
+   "2026-12-04"
+  ],
+  "data/castles/scotland/dunvegan-castle.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/scotland/eilean-donan-castle.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/scotland/falkland-palace.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/scotland/glamis-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/scotland/inveraray-castle.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/serbia/maglic-fortress.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/serbia/manasija-monastery.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/slovakia/beckov-castle.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/slovakia/bojnice-castle.json": [
+   "2026-12-04",
+   "2026-11-02"
+  ],
+  "data/castles/slovakia/bratislava-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/slovakia/cerveny-kamen-castle.json": [
+   "2026-12-04",
+   "2026-10-29"
+  ],
+  "data/castles/slovakia/devin-castle.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/slovakia/nitra-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/slovakia/orava-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/slovakia/smolenice-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/slovakia/spis-castle.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/slovakia/trencin-castle.json": [
+   "2026-11-01",
+   "2026-12-04"
+  ],
+  "data/castles/slovenia/borl-castle.json": [
+   "2026-12-04",
+   "2026-10-29"
+  ],
+  "data/castles/slovenia/ljubljana-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/slovenia/mali-grad-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/slovenia/ormoz-castle.json": [
+   "2026-12-04",
+   "2026-10-29"
+  ],
+  "data/castles/slovenia/predjama-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/slovenia/ptuj-castle.json": [
+   "2026-12-04",
+   "2026-10-29"
+  ],
+  "data/castles/spain/alcazaba-de-almeria.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/spain/alcazaba-de-malaga.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/spain/alcazar-de-jerez.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/spain/alcazar-de-los-reyes-cristianos.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/spain/alcazar-de-toledo.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/spain/alcazar-of-segovia.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/spain/alcazar-seville.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/spain/alhambra-granada.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/spain/aljaferia-palace.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/spain/almodovar-castle.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/spain/altamira-palace.json": [
+   "2026-12-04",
+   "2026-10-29"
+  ],
+  "data/castles/spain/aranjuez-royal-palace.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/spain/belalcazar-castle.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/spain/belmez-castle.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/spain/belmonte-castle.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/spain/calahorra-tower.json": [
+   "2026-12-04",
+   "2026-10-29"
+  ],
+  "data/castles/spain/casa-de-pilatos.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/spain/castell-de-tossa-de-mar.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/spain/castillo-de-banos-de-la-encina.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/spain/castillo-de-gibralfaro.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/spain/castillo-de-javier.json": [
+   "2026-12-04",
+   "2026-10-31"
+  ],
+  "data/castles/spain/castillo-de-luna-alburquerque.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/spain/castle-of-alcaudete.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/spain/castle-of-ponferrada.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/spain/denia-castle.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/spain/el-escorial.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/spain/florejacs-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/spain/fortaleza-de-la-mota-alcala-la-real.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/spain/gandia-ducal-palace.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/spain/guadalest-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/spain/la-mola-fortress.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/spain/lachar-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/spain/las-duenas-palace.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/spain/liria-palace.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/spain/manzanares-el-real-castle.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/spain/melilla-fortress.json": [
+   "2026-12-04",
+   "2026-10-29"
+  ],
+  "data/castles/spain/montjuic-castle.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/spain/morella-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/spain/palace-of-mondragon.json": [
+   "2026-12-04",
+   "2026-10-29"
+  ],
+  "data/castles/spain/palacio-domecq.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/spain/palacio-real-de-olite.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/spain/palacio-real-madrid.json": [
+   "2026-12-04",
+   "2026-08-11"
+  ],
+  "data/castles/spain/palacio-vela-de-los-cobos.json": [
+   "2026-12-04",
+   "2026-10-31"
+  ],
+  "data/castles/spain/peniscola-castle.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/spain/royal-palace-of-la-granja.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/spain/sagunto-castle.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/spain/santa-barbara-castle.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/spain/santa-catalina-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/spain/siurana-castle.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/spain/viana-palace.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/spain/xativa-castle.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/sweden/drottningholm-palace.json": [
+   "2026-12-04",
+   "2026-11-14"
+  ],
+  "data/castles/sweden/gripsholm-castle.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/sweden/kalmar-castle.json": [
+   "2026-12-04",
+   "2026-11-14"
+  ],
+  "data/castles/sweden/lacko-castle.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/sweden/skokloster-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/sweden/solliden-royal-palace.json": [
+   "2026-12-04",
+   "2026-11-01"
+  ],
+  "data/castles/sweden/stockholm-royal-palace.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/switzerland/aigle-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/switzerland/castel-grande.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/switzerland/castello-di-montebello.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/switzerland/castello-sasso-corbaro.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/switzerland/chateau-de-chillon.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/switzerland/chateau-de-prangins.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/switzerland/gruyeres-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/switzerland/oberhofen-castle.json": [
+   "2026-12-04",
+   "2026-12-02"
+  ],
+  "data/castles/switzerland/rapperswil-castle.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/switzerland/spiez-castle.json": [
+   "2026-12-04",
+   "2026-12-02"
+  ],
+  "data/castles/switzerland/zug-castle.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/turkey/alanya-castle.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/turkey/beylerbeyi-palace.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/turkey/bodrum-castle.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/turkey/dolmabahce-palace.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/turkey/galata-tower.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/turkey/ihlamur-pavilion.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/turkey/ishak-pasha-palace.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/turkey/kucuksu-palace.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/turkey/maidens-tower.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/turkey/topkapi-palace.json": [
+   "2026-12-04",
+   "2026-11-15"
+  ],
+  "data/castles/wales/caerphilly-castle.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/castles/wales/cardiff-castle.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/castles/wales/castell-coch.json": [
+   "2026-12-04",
+   "2026-10-29"
+  ],
+  "data/castles/wales/conwy-castle.json": [
+   "2026-12-02",
+   "2026-12-04"
+  ],
+  "data/castles/wales/raglan-castle.json": [
+   "2026-11-14",
+   "2026-12-04"
+  ],
+  "data/guides/best-castles-in-france.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/guides/best-castles-in-germany.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/guides/best-castles-in-scotland.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/guides/best-castles-in-spain.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/guides/loire-valley-3-day-itinerary.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/guides/most-visited-castles-europe.json": [
+   "2026-12-04",
+   "2026-11-08"
+  ],
+  "data/tours/france/montpellier-chateaux-wine-tasting.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/tours/italy/borromean-islands-castelli-di-cannero-boat-tour.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ],
+  "data/tours/latvia/riga-rundale-bauska-private-transfer.json": [
+   "2026-12-04",
+   "2026-11-01"
+  ],
+  "data/tours/lithuania/kaunas-nemunas-river-castles-tour.json": [
+   "2026-12-04",
+   "2026-09-07"
+  ],
+  "data/tours/romania/bucharest-poenari-targoviste-dracula-tour.json": [
+   "2026-12-04",
+   "2026-09-07"
+  ],
+  "data/tours/scotland/oban-dunstaffnage-kilchurn-coffin-trail.json": [
+   "2026-12-04",
+   "2026-10-08"
+  ]
+ }
+}
