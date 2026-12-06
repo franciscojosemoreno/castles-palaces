@@ -1,0 +1,94 @@
+{
+  "id": "schadau-castle",
+  "name": "Schadau Castle",
+  "local_name": "Schloss Schadau (Thun)",
+  "type": "castle",
+  "status": "published",
+  "featured": false,
+  "priority_score": 15,
+  "country": "switzerland",
+  "region": "Bern — Thun, in the Schadau Park on the shore of Lake Thun",
+  "nearest_city": "Thun",
+  "address": "Seestrasse 45, 3600 Thun, Switzerland",
+  "lat": 46.7461,
+  "lng": 7.6374,
+  "unesco": false,
+  "built_label": "Mid-19th century (summer residence of the de Rougemont family)",
+  "architectural_style": "A 19th-century summer residence in a park on the shore of Lake Thun",
+  "price_adult": null,
+  "booking_required": false,
+  "official_tickets_url": null,
+  "best_season": "Year-round",
+  "accessibility": "Booking lists the property as wheelchair accessible; contact the hotel directly regarding specific accessibility requirements.",
+  "booking_advance_days": 1,
+  "tagline": "A mid-19th-century summer residence on the shore of Lake Thun, built for the de Rougemont family and owned by the city of Thun, now a small hotel and restaurant in the Schadau Park after its restoration in 2019",
+  "highlights": [
+    "Schloss Schadau stands in the Schadau Park on the shore of Lake Thun",
+    "It was built in the mid-19th century as a summer residence for the de Rougemont family; the hotel gives the year as 1852",
+    "The castle is a listed building owned by the city of Thun, which according to the city's own leaflet once faced a threat of demolition in the 1920s",
+    "The city restored the building, with hotel and seminar rooms on the upper floors and a restaurant on the ground floor, and it reopened in 2019",
+    "Its historic floors and interiors were kept in the restoration, according to the city's guide"
+  ],
+  "description": "Schloss Schadau stands in the Schadau Park on the shore of Lake Thun. It was built in the mid-19th century as a summer residence for the de Rougemont family; the hotel gives the year as 1852. It is a 19th-century residence, not a medieval fortress.\n\nThe castle is a listed building owned by the city of Thun, which according to the city's own leaflet once faced a threat of demolition in the 1920s. The city restored it, with hotel and seminar rooms on the upper floors and a restaurant on the ground floor, and it reopened in 2019; according to the city's guide, its historic floors and interiors were kept. The main sources are the city of Thun, the hotel's operator and Switzerland Tourism.",
+  "history": "Schloss Schadau was built in the mid-19th century as the summer residence of the de Rougemont family, in a park on the shore of Lake Thun. It later passed to the city of Thun, and in the 1920s it was at risk of demolition. After years of limited use, the city restored the listed building and reopened it in 2019 as a small hotel and restaurant.",
+  "faqs": [
+    {
+      "question": "Who built Schloss Schadau?",
+      "answer": "It was built in the mid-19th century as a summer residence for the de Rougemont family, and it now belongs to the city of Thun."
+    },
+    {
+      "question": "Can you stay overnight in Schloss Schadau?",
+      "answer": "Yes. Since its restoration in 2019, the upper floors of the castle hold a small number of hotel rooms."
+    }
+  ],
+  "hero_image": {
+    "url": "/images/castles/schadau-castle.webp",
+    "alt": "Schloss Schadau, a 19th-century château of pink and grey stone with slate-roofed turrets, seen across the lawn of the Schadau Park in Thun, Switzerland",
+    "credit": "JoachimKohler-HB / Wikimedia Commons, CC BY-SA 4.0",
+    "width": 1000,
+    "height": 750
+  },
+  "gallery": [],
+  "og_image": "/images/castles/schadau-castle.webp",
+  "instagram_tag": "#schlossschadau",
+  "meta_title": "Schloss Schadau, Thun: Small Hotel in a Lakeside Château",
+  "meta_description": "Stay at Schloss Schadau, a 19th-century summer residence on Lake Thun, restored in 2019 as a small hotel with a restaurant. From approx. €210/night.",
+  "tags": [
+    "switzerland",
+    "bern",
+    "castle-hotel",
+    "lake-thun",
+    "summer-residence"
+  ],
+  "last_updated": "2026-12-06",
+  "routes": [],
+  "nearby_castles": [
+    "thun-castle",
+    "oberhofen-castle",
+    "spiez-castle"
+  ],
+  "gyg_location_id": null,
+  "gyg_search_query": null,
+  "gyg_featured_tours": [],
+  "gyg_direct_link_override": false,
+  "hotel": {
+    "is_hotel": true,
+    "visitable_by_public": false,
+    "hotel_name": "Schloss Schadau - Swiss Historic Hotel",
+    "booking_url": "https://www.kqzyfj.com/click-101853327-15734754?sid=schloss-schadau&url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fch%2Fschloss-schadau-amp-restaurant.html%3Faid%3D304142%26label%3Dmkt123sc-9653cc03-5015-4aed-90f4-5287caec1910%26sid%3D0b0112e835f238f2582b2815fe23ffa9%26all_sr_blocks%3D492764101_165047244_2_1_0%26checkin%3D2027-01-25%26checkout%3D2027-01-27%26dest_id%3D4927641%26dest_type%3Dhotel%26dist%3D0%26group_adults%3D2%26group_children%3D0%26hapos%3D1%26highlighted_blocks%3D492764101_165047244_2_1_0%26hpos%3D1%26matching_block_id%3D492764101_165047244_2_1_0%26no_rooms%3D1%26req_adults%3D2%26req_children%3D0%26room1%3DA%252CA%26sb_price_type%3Dtotal%26sr_order%3Dpopularity%26sr_pri_blocks%3D492764101_165047244_2_1_0__38600%26srepoch%3D1796587399%26srpvid%3D9899e9be64724bd3066ec63d3934d3fc%26type%3Dtotal%26ucfs%3D1%26",
+    "price_from_night": 210,
+    "currency": "EUR",
+    "star_category": 3,
+    "source": "user-provided",
+    "sourced_date": "2026-12-06",
+    "room_location": "castle",
+    "room_location_note": "The hotel rooms are on the upper floors of the castle; ask the hotel which room and view you will have",
+    "amenities": [
+      "parking",
+      "wifi",
+      "restaurant",
+      "gardens"
+    ],
+    "how_to_stay": "**Getting there:** The castle stands at Seestrasse 45 in the Schadau Park on the shore of Lake Thun, a walk from the centre of Thun. Booking lists valet parking with electric car charging.\n\n**Rooms & rates:** From approx. €210/night for an 18 m² Small Double Room for two, breakfast included, based on a two-night stay of about €419 plus €20 in taxes and fees. That rate was non-refundable; a rate with free cancellation cost a little more.\n\n**On-site:** A restaurant serving French, Mediterranean and local dishes, a lounge, a lift, free Wi-Fi and the Schadau Park on the lakeshore. Booking lists rooms with garden, landmark and lake views.\n\n**Good to know:** Rates were seen for a two-night stay in late January 2027, so check your own dates on Booking. It is a small hotel with only a few rooms, so it pays to book early. Booking lists the property as wheelchair accessible.\n\n**Combine with:** [Thun Castle](/castles/switzerland/thun-castle), in the old town, and [Oberhofen Castle](/castles/switzerland/oberhofen-castle) on the same lake; both are less than 5 km away in a straight line."
+  }
+}

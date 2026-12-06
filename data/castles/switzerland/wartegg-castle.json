@@ -1,0 +1,96 @@
+{
+  "id": "wartegg-castle",
+  "name": "Wartegg Castle",
+  "local_name": "Schloss Wartegg (Rorschacherberg)",
+  "type": "castle",
+  "status": "published",
+  "featured": false,
+  "priority_score": 15,
+  "country": "switzerland",
+  "region": "St. Gallen — Rorschacherberg, above the southern shore of Lake Constance",
+  "nearest_city": "Rorschach",
+  "address": "Von Blarer Weg 1, 9404 Rorschacherberg, Switzerland",
+  "lat": 47.4785,
+  "lng": 9.53,
+  "unesco": false,
+  "built_label": "1557",
+  "architectural_style": "A castle of 1557 set in an English landscape park above the southern shore of Lake Constance",
+  "price_adult": null,
+  "booking_required": false,
+  "official_tickets_url": null,
+  "best_season": "Year-round",
+  "accessibility": "A castle hotel in a landscape park; contact the hotel directly regarding specific accessibility requirements.",
+  "booking_advance_days": 1,
+  "tagline": "A castle of 1557 above the southern shore of Lake Constance, built by Kaspar Blarer von Wartensee, once a refuge of the exiled Empress Zita and restored from 1994 as an organic hotel in an English landscape park",
+  "highlights": [
+    "In 1557 Kaspar Blarer von Wartensee, bailiff of Arbon in the service of the diocese of Constance, built Schloss Wartegg on a former estate above Lake Constance",
+    "The castle stayed in his family until 1823",
+    "Over the centuries it repeatedly served as a refuge, including for the exiled Empress Zita, according to the hotel and Switzerland Tourism",
+    "After 1950 the castle fell into decay",
+    "In 1994 the Mijnssen family bought the castle and most of its English landscape park and restored it as a hotel with an organic restaurant",
+    "The castle garden grows old crop varieties, and the park is described by Switzerland Tourism as a park of national importance"
+  ],
+  "description": "In 1557 Kaspar Blarer von Wartensee, bailiff of Arbon in the service of the diocese of Constance, built Schloss Wartegg on a former estate above Lake Constance, at Rorschacherberg on the southern shore. The castle stayed in his family until 1823.\n\nOver the centuries it repeatedly served as a refuge, including for the exiled Empress Zita, according to the hotel and Switzerland Tourism. After 1950 the castle fell into decay.\n\nIn 1994 the Mijnssen family bought the castle and most of its English landscape park and restored it as a hotel with an organic restaurant. The castle garden grows old crop varieties, and Switzerland Tourism describes the park as a park of national importance. The hotel and Switzerland Tourism are the main sources.",
+  "history": "Schloss Wartegg was built in 1557 by Kaspar Blarer von Wartensee, bailiff of Arbon, on an estate above the southern shore of Lake Constance, and stayed in his family until 1823. In later centuries it served several times as a refuge, among others for the exiled Empress Zita. It declined after 1950, and in 1994 the Mijnssen family bought it and restored it as a hotel set in an English landscape park.",
+  "faqs": [
+    {
+      "question": "How old is Schloss Wartegg?",
+      "answer": "It was built in 1557 by Kaspar Blarer von Wartensee, bailiff of Arbon."
+    },
+    {
+      "question": "Who lived at Schloss Wartegg?",
+      "answer": "The Blarer family owned it until 1823. Later it served several times as a refuge, among others for the exiled Empress Zita."
+    }
+  ],
+  "hero_image": {
+    "url": "/images/castles/wartegg-castle.webp",
+    "alt": "Schloss Wartegg, a white castle with a brown-tiled roof and a round tower, seen from its courtyard with a large old tree trunk in front, Rorschacherberg, Switzerland",
+    "credit": "Asurnipal / Wikimedia Commons, CC BY-SA 4.0",
+    "width": 1000,
+    "height": 750
+  },
+  "gallery": [],
+  "og_image": "/images/castles/wartegg-castle.webp",
+  "instagram_tag": "#schlosswartegg",
+  "meta_title": "Schloss Wartegg, Lake Constance: 1557 Castle Hotel",
+  "meta_description": "Stay at Schloss Wartegg, a castle of 1557 above Lake Constance in an English landscape park, now a hotel with an organic restaurant. From approx. €261/night.",
+  "tags": [
+    "switzerland",
+    "st-gallen",
+    "castle-hotel",
+    "lake-constance",
+    "spa"
+  ],
+  "last_updated": "2026-12-06",
+  "routes": [],
+  "nearby_castles": [
+    "waldburg-castle",
+    "mainau-island-castle",
+    "rapperswil-castle"
+  ],
+  "gyg_location_id": null,
+  "gyg_search_query": null,
+  "gyg_featured_tours": [],
+  "gyg_direct_link_override": false,
+  "hotel": {
+    "is_hotel": true,
+    "visitable_by_public": false,
+    "hotel_name": "Schloss Wartegg",
+    "booking_url": "https://www.anrdoezrs.net/click-101853327-15734754?sid=schloss-wartegg&url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fch%2Fschloss-wartegg.html%3Faid%3D304142%26label%3Dmkt123sc-9653cc03-5015-4aed-90f4-5287caec1910%26sid%3D0b0112e835f238f2582b2815fe23ffa9%26checkin%3D2027-01-25%26checkout%3D2027-01-27%26dest_id%3D321599%26dest_type%3Dhotel%26dist%3D0%26group_adults%3D2%26group_children%3D0%26hapos%3D1%26hpos%3D1%26no_rooms%3D1%26req_adults%3D2%26req_children%3D0%26room1%3DA%252CA%26sb_price_type%3Dtotal%26soh%3D1%26sr_order%3Dpopularity%26srepoch%3D1796587502%26srpvid%3Dadfedfe4680bdb57b750d34492a538e1%26type%3Dtotal%26ucfs%3D1%26%23no_availability_msg",
+    "price_from_night": 261,
+    "currency": "EUR",
+    "star_category": 4,
+    "source": "user-provided",
+    "sourced_date": "2026-12-06",
+    "room_location": "castle",
+    "room_location_note": "Rooms are in the castle building; ask the hotel which floor and view your room has",
+    "amenities": [
+      "parking",
+      "wifi",
+      "restaurant",
+      "gardens",
+      "spa"
+    ],
+    "how_to_stay": "**Getting there:** The castle stands at Von Blarer Weg 1 in Rorschacherberg, above the southern shore of Lake Constance near Rorschach. Booking lists free private parking with electric car charging.\n\n**Rooms & rates:** From approx. €261/night for a 21 m² Schlosspark Double Room with garden view for two, breakfast included, plus about €4 in taxes and fees. That rate was non-refundable; a rate with free cancellation and payment at the property cost a little more.\n\n**On-site:** An organic restaurant, a wellness area with sauna, hot tub and massages, and the historic Turquoise Bath of 1928, which guests reserve for private use together with the sauna between 10 am and 9 pm. Guided walks through the park are offered at weekends.\n\n**Good to know:** Rates were seen for one late-February 2027 night, so check your own dates on Booking; Booking showed no availability for late January. The Turquoise Bath must be reserved, so book it early. The castle hosts weddings and seminars. Pets are allowed, and fees may apply.\n\n**Combine with:** [Mainau Island Teutonic Castle](/castles/germany/mainau-island-castle) and [Waldburg Castle](/castles/germany/waldburg-castle), both in Germany and about 35 km away in a straight line, or [More castle hotels in Switzerland](/castle-hotels/switzerland)."
+  }
+}
