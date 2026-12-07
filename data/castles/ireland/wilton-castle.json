@@ -40,10 +40,6 @@
     {
       "question": "What happened to Wilton Castle in 1923?",
       "answer": "During the Irish Civil War in 1923, armed men doused the ground floor of Wilton Castle with petrol and set it alight, part of a wider pattern of attacks on Anglo-Irish estates during this period. The fire left the castle a ruin for more than 80 years, until restoration began in 2003."
-    },
-    {
-      "question": "Why do Wilton Castle and Killiane Castle share a Booking.com dest_id?",
-      "answer": "This is a documented administrative anomaly within Booking.com's own listing system — the two are separate, unrelated County Wexford properties. Each castle's actual booking destination is determined by its own distinct URL path, not by this shared numeric parameter, so the anomaly has no effect on booking accuracy for either property."
     }
   ],
   "hero_image": {
