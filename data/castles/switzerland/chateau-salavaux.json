@@ -1,0 +1,100 @@
+{
+  "id": "chateau-salavaux",
+  "name": "Château Salavaux",
+  "local_name": "Romantik Château Salavaux (Vully)",
+  "type": "castle",
+  "status": "published",
+  "featured": false,
+  "priority_score": 15,
+  "country": "switzerland",
+  "region": "Vaud — Salavaux, at the foot of Mont Vully near Lake Murten",
+  "nearest_city": "Avenches",
+  "address": "Route de Villars-le-Grand 16, 1585 Salavaux, Switzerland",
+  "lat": 46.9179,
+  "lng": 7.0182,
+  "unesco": false,
+  "year_built": 1592,
+  "architectural_style": "A Bernese patrician manor of 1592 with a tower, at the foot of Mont Vully near Lake Murten",
+  "price_adult": null,
+  "booking_required": false,
+  "official_tickets_url": null,
+  "best_season": "Year-round",
+  "accessibility": "A château hotel; contact the hotel directly regarding specific accessibility requirements.",
+  "booking_advance_days": 1,
+  "tagline": "A Bernese patrician manor of 1592 at the foot of Mont Vully near Lake Murten, later a working farm and now a hotel and restaurant among the vineyards of the Three Lakes region",
+  "highlights": [
+    "The hotel dates the château to 1592, when two Bernese patrician families built it as a country residence",
+    "It stands at the foot of Mont Vully, near Lake Murten, among the vineyards of the Three Lakes region",
+    "From 1810 Frédéric Bessard ran the estate as a farm, with a cellar, stables, wine presses and a distillery",
+    "In the 20th century a later owner, Paul Burri, turned the château into a hotel and restaurant",
+    "For a time it housed a carillon of 59 bells, since dismantled",
+    "The hotel says its tower survives from an older 13th-century building",
+    "Neïla and Flavio Benedetto bought the château in 2020 and reopened it in May 2021",
+    "Its vaulted wine cellar has its own private dining room"
+  ],
+  "description": "Château Salavaux stands in the village of Salavaux, at the foot of Mont Vully and close to the shore of Lake Murten, in the vineyard country of the Three Lakes region where the cantons of Vaud and Fribourg meet. The village grew at a crossroads on the old road from Avenches to Neuchâtel, and the Roman town of Avenches lies only a few kilometres away. The château is a manor house rather than a fortress: according to the hotel, two Bernese patrician families, among them the von Wattenwyl, built it in 1592 as a country residence, at a time when the Vaud was ruled from Bern.\n\nThe house later came down in the world. From 1810 Frédéric Bessard ran the estate as a farm, and its outbuildings then included a vaulted cellar, a barn, two stables, a shed with two wine presses and a distillery, some traces of which survive. In the 20th century a later owner, Paul Burri, carried out the work that turned the château into a hotel and restaurant. For a time it also housed a carillon of 59 bells, which has since been dismantled and now travels as the 'carillon ambulant de Paltz'. The hotel says that its tower survives from an older building of the 13th century.\n\nIn 2020 the château was bought by Neïla and Flavio Benedetto, who had met at hotel school in Glion and came back to Switzerland from Hong Kong to take it on, and they reopened it in May 2021. Today the château has a restaurant serving seasonal dishes made with local produce, a vaulted wine cellar with its own dining room and an event hall used for seminars and weddings. On summer evenings the kitchen cooks outdoors on a fire ring in the courtyard, with menus paired with wines from the Vully, and the hotel also offers private guided tours of the house.",
+  "history": "Salavaux grew up at a crossroads at the foot of Mont Vully, on the old road from Avenches to Neuchâtel, and its château began as the country house of Bern's ruling class. According to the hotel, two Bernese patrician families, among them the von Wattenwyl, built it in 1592, when the Vaud was governed from Bern, and the hotel holds that its tower survives from an older building of the 13th century. Over the following centuries the manor came down in the world. From 1810 Frédéric Bessard ran the estate as a farm, and its outbuildings then included a vaulted cellar, a barn, two stables, a shed with two wine presses and a distillery, some traces of which can still be seen. It was a later owner, Paul Burri, who in the 20th century turned the château into a hotel and restaurant, and for a time it even housed a carillon of 59 bells, since dismantled. In 2020 Neïla and Flavio Benedetto, who had met at hotel school in Glion, bought the château, and they reopened it in May 2021 after taking it over.",
+  "faqs": [
+    {
+      "question": "When was Château Salavaux built?",
+      "answer": "According to the hotel, two Bernese patrician families built it in 1592. Its tower is said to survive from an older 13th-century building."
+    },
+    {
+      "question": "Where is Château Salavaux?",
+      "answer": "In the village of Salavaux, at the foot of Mont Vully near Lake Murten, in the Three Lakes region on the border between the cantons of Vaud and Fribourg."
+    },
+    {
+      "question": "Does Château Salavaux have a restaurant?",
+      "answer": "Yes. Its restaurant serves seasonal dishes made with local produce, and the vaulted wine cellar has its own private dining room."
+    }
+  ],
+  "hero_image": {
+    "url": "/images/castles/chateau-salavaux.webp",
+    "alt": "Château Salavaux, a white manor house with a round tower under a pointed roof, among trees at Salavaux near Lake Murten, Switzerland",
+    "credit": "Leemburg-CH / Wikimedia Commons, CC BY-SA 4.0",
+    "width": 1000,
+    "height": 750
+  },
+  "gallery": [],
+  "og_image": "/images/castles/chateau-salavaux.webp",
+  "instagram_tag": "#chateausalavaux",
+  "meta_title": "Château Salavaux, Vully: Manor Hotel of 1592 near Lake Murten",
+  "meta_description": "Stay at Château Salavaux, a Bernese patrician manor of 1592 at the foot of Mont Vully near Lake Murten, now a hotel and restaurant. From approx. €253/night.",
+  "tags": [
+    "switzerland",
+    "vaud",
+    "castle-hotel",
+    "lake-murten",
+    "vully"
+  ],
+  "last_updated": "2026-12-09",
+  "routes": [],
+  "nearby_castles": [
+    "ueberstorf-castle",
+    "gruyeres-castle",
+    "chateau-de-mathod"
+  ],
+  "gyg_location_id": null,
+  "gyg_search_query": null,
+  "gyg_featured_tours": [],
+  "gyg_direct_link_override": false,
+  "hotel": {
+    "is_hotel": true,
+    "visitable_by_public": false,
+    "hotel_name": "Romantik Château Salavaux",
+    "booking_url": "https://www.tkqlhce.com/click-101853327-15734754?sid=chateau-salavaux&url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fch%2Fromantikhotel-salavaux.html%3Faid%3D304142%26label%3Dmkt123sc-9653cc03-5015-4aed-90f4-5287caec1910%26sid%3D0b0112e835f238f2582b2815fe23ffa9%26checkin%3D2027-01-25%26checkout%3D2027-01-27%26dest_id%3D390843%26dest_type%3Dhotel%26dist%3D0%26group_adults%3D2%26group_children%3D0%26hapos%3D1%26hpos%3D1%26no_rooms%3D1%26req_adults%3D2%26req_children%3D0%26room1%3DA%252CA%26sb_price_type%3Dtotal%26soh%3D1%26sr_order%3Dpopularity%26srepoch%3D1796588608%26srpvid%3Df1e4f685de9e032d7d4bfc3d5adcd701%26type%3Dtotal%26ucfs%3D1%26%23no_availability_msg",
+    "price_from_night": 253,
+    "currency": "EUR",
+    "source": "user-provided",
+    "sourced_date": "2026-12-09",
+    "room_location": "castle",
+    "room_location_note": "Rooms are in the château; ask the hotel which room and view you will have",
+    "amenities": [
+      "parking",
+      "wifi",
+      "restaurant",
+      "gardens"
+    ],
+    "how_to_stay": "**Getting there:** The château stands at Route de Villars-le-Grand 16 in Salavaux, between Avenches and Lake Murten. Booking lists free private parking with electric car charging.\n\n**Rooms & rates:** From approx. €253/night for a 21 m² Superior Double Room for two, room only, plus about €5 in taxes and fees. Breakfast cost about €27 extra; the same room with breakfast was about €298. Both rates had free cancellation.\n\n**On-site:** A restaurant with a terrace, a bar, a vaulted wine cellar with a private dining room, a garden and free Wi-Fi.\n\n**Good to know:** Rates were seen for one late-March 2027 night, so check your own dates on Booking. Breakfast is not included in every rate. The château often hosts weddings and private events. Pets are allowed, and fees may apply.\n\n**Combine with:** [Ueberstorf Castle](/castles/switzerland/ueberstorf-castle), about 25 km away, and [Gruyères Castle](/castles/switzerland/gruyeres-castle), about 35 km away, in a straight line."
+  }
+}

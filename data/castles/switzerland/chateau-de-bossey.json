@@ -1,0 +1,100 @@
+{
+  "id": "chateau-de-bossey",
+  "name": "Château de Bossey",
+  "local_name": "Château de Bossey (Bogis-Bossey)",
+  "type": "castle",
+  "status": "published",
+  "featured": false,
+  "priority_score": 15,
+  "country": "switzerland",
+  "region": "Vaud — Bogis-Bossey, between Geneva and Nyon above Lake Geneva",
+  "nearest_city": "Nyon",
+  "address": "Chemin Chenevière 2, 1279 Bogis-Bossey, Switzerland",
+  "lat": 46.3476,
+  "lng": 6.1857,
+  "unesco": false,
+  "year_built": 1722,
+  "architectural_style": "An 18th-century country house of 1722 in a park above Lake Geneva",
+  "price_adult": null,
+  "booking_required": false,
+  "official_tickets_url": null,
+  "best_season": "Year-round",
+  "accessibility": "Booking lists a lift; rooms are in the château and in annexes, so contact the hotel directly regarding specific accessibility requirements.",
+  "booking_advance_days": 1,
+  "tagline": "A country house built in 1722 by the Geneva family of Turrettini, briefly owned by Madame de Staël and home since 1946 to the Ecumenical Institute of the World Council of Churches, now also a hotel above Lake Geneva",
+  "highlights": [
+    "The fief of Bossey was given to the abbey of Bonmont in 1125 and stayed with it until the Reformation",
+    "Older accounts date a tower in the main building to the 12th century",
+    "The Geneva family of Turrettini built the present house in 1722 and held Bossey for three generations",
+    "Madame de Staël bought the estate in 1809 for her son Auguste, who sold it two years later",
+    "The ground-floor salon keeps carved woodwork attributed to Jean Jaquet",
+    "The Ecumenical Institute of the World Council of Churches opened here in 1946",
+    "The World Council of Churches bought the estate in 1950 and added new annexes",
+    "A straight avenue nearly two kilometres long leads to the estate"
+  ],
+  "description": "The Château de Bossey stands in the hamlet of Bossey, between the villages of Bogis and Céligny in the canton of Vaud, on gently rising ground between Geneva and Nyon with views over Lake Geneva to the Alps. The estate is reached by a straight avenue nearly two kilometres long. Its history is closely tied to the church: the fief of Bossey is first recorded in 1125, when Humbert de Grammont, bishop of Geneva, gave it to the Cistercian abbey of Bonmont, which held it until the Reformation. Older accounts date a tower in the main building to the 12th century.\n\nThe château itself is an 18th-century country house, not a fortress. The Geneva family of Turrettini, who were lords of Bossey for three generations, built it in 1722, and under Bernese rule Bossey was a noble fief within the bailiwick of Bonmont. The ground-floor salon keeps carved woodwork attributed to Jean Jaquet. In the 19th century the estate changed hands several times; Madame de Staël acquired the estate in 1809 for her son Auguste, who kept it for only two years. In the 1930s the château and Petit-Bossey, the smaller house on the estate, were used by private schools.\n\nIn 1946 the Ecumenical Institute of the World Council of Churches opened at the château, as a place of study and encounter for students and clergy from churches around the world, and in 1950 the Council bought the estate. Over the following two years two outbuildings were demolished and new annexes were built, the château lost one of its towers, and about thirty rooms were fitted out on its upper floors. The institute, attached to the University of Geneva, is still based here.\n\nSince 2002 Bossey has also been open to outside guests as a hotel and conference centre. Today the estate has about 90 rooms in four buildings, ten meeting rooms, a restaurant with a terrace and a large park, and it includes an orangery, a chapel and Petit-Bossey alongside the château.",
+  "history": "For much of its history Bossey has belonged to churchmen. The fief is first recorded in 1125, when Humbert de Grammont, bishop of Geneva, gave it to the abbey of Bonmont, which held it until the Reformation, and older accounts date a tower in the main building to the 12th century. The château itself is an 18th-century country house: the Geneva family of Turrettini, lords of Bossey for three generations, built it in 1722. In the 19th century the estate changed hands several times. Madame de Staël bought it in 1809 for her son Auguste, who sold it two years later. In the 1930s the house and its neighbour, Petit-Bossey, were used by private schools. A new chapter opened in 1946, when the Ecumenical Institute of the World Council of Churches made the château its home. The Council bought the estate in 1950 and, over the next two years, demolished two outbuildings, built new annexes and fitted out guest rooms on the upper floors of the château. Since 2002 Bossey has also welcomed outside groups and travellers as a hotel and conference centre.",
+  "faqs": [
+    {
+      "question": "Who owns the Château de Bossey?",
+      "answer": "The World Council of Churches, which bought the estate in 1950. Its Ecumenical Institute has been based there since 1946."
+    },
+    {
+      "question": "Can anyone stay at the Château de Bossey?",
+      "answer": "Yes. Alongside the Ecumenical Institute, the estate has operated since 2002 as a hotel and conference centre open to outside guests."
+    },
+    {
+      "question": "Are all rooms at the Château de Bossey in the château?",
+      "answer": "No. The estate has four buildings, and many rooms are in annexes built after 1950. The cheapest rooms on Booking are in an annex and share a bathroom."
+    }
+  ],
+  "hero_image": {
+    "url": "/images/castles/chateau-de-bossey.webp",
+    "alt": "The Château de Bossey, a white country house with a central pointed tower and grey shutters, seen across its lawn at Bogis-Bossey, Switzerland",
+    "credit": "Gerlinde-37 / Wikimedia Commons, CC BY-SA 4.0",
+    "width": 1000,
+    "height": 750
+  },
+  "gallery": [],
+  "og_image": "/images/castles/chateau-de-bossey.webp",
+  "instagram_tag": "#chateaudebossey",
+  "meta_title": "Château de Bossey: Country House of 1722 above Lake Geneva",
+  "meta_description": "Stay at the Château de Bossey between Geneva and Nyon, a country house of 1722 that hosts the Ecumenical Institute and a hotel. From approx. €126/night.",
+  "tags": [
+    "switzerland",
+    "vaud",
+    "castle-hotel",
+    "lake-geneva",
+    "nyon"
+  ],
+  "last_updated": "2026-12-09",
+  "routes": [],
+  "nearby_castles": [
+    "chateau-de-bonmont",
+    "chateau-de-prangins",
+    "chateau-d-ouchy"
+  ],
+  "gyg_location_id": null,
+  "gyg_search_query": null,
+  "gyg_featured_tours": [],
+  "gyg_direct_link_override": false,
+  "hotel": {
+    "is_hotel": true,
+    "visitable_by_public": false,
+    "hotel_name": "Château de Bossey",
+    "booking_url": "https://www.kqzyfj.com/click-101853327-15734754?sid=chateau-de-bossey&url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fch%2Fchac-teau-de-bossey.html%3Faid%3D304142%26label%3Dmkt123sc-9653cc03-5015-4aed-90f4-5287caec1910%26sid%3D0b0112e835f238f2582b2815fe23ffa9%26all_sr_blocks%3D58981014_92119608_0_41_0%26checkin%3D2027-01-25%26checkout%3D2027-01-27%26dest_id%3D589810%26dest_type%3Dhotel%26dist%3D0%26group_adults%3D2%26group_children%3D0%26hapos%3D1%26highlighted_blocks%3D58981014_92119608_0_41_0%26hpos%3D1%26matching_block_id%3D58981014_92119608_0_41_0%26no_rooms%3D1%26req_adults%3D2%26req_children%3D0%26room1%3DA%252CA%26sb_price_type%3Dtotal%26sr_order%3Dpopularity%26sr_pri_blocks%3D58981014_92119608_0_41_0__23400%26srepoch%3D1796589041%26srpvid%3D3fa58bb7fd3e8e6497a8cd8fcce19e18%26type%3Dtotal%26ucfs%3D1%26",
+    "price_from_night": 126,
+    "currency": "EUR",
+    "source": "user-provided",
+    "sourced_date": "2026-12-09",
+    "room_location": "mixed",
+    "room_location_note": "Rooms are in the château and in annexes on the estate; the room name on Booking says if a room is in the annex or shares a bathroom",
+    "amenities": [
+      "parking",
+      "wifi",
+      "restaurant",
+      "gardens"
+    ],
+    "how_to_stay": "**Getting there:** The château stands at Chemin Chenevière 2 in Bogis-Bossey, between Geneva and Nyon, about 17 km from Geneva Airport. The Céligny village bus stop is about a 25-minute walk away, and Coppet and Nyon stations are about 10 minutes by car. Booking lists free parking on site.\n\n**Rooms & rates:** From approx. €126/night for a 15 m² Economy Twin Room with shared bathroom in the annex, breakfast included, based on a two-night stay of about €252 plus €19 in taxes and fees. That rate was non-refundable; a rate with free cancellation and payment at the property was about €280 for two nights.\n\n**On-site:** A restaurant with a terrace, a large park with views of Lake Geneva and the Alps, a lift, ten meeting rooms and free Wi-Fi.\n\n**Good to know:** Rates were seen for a two-night stay in late January 2027, so check your own dates on Booking. Some rooms have their own bathroom and others share facilities, and many rooms are in annexes rather than the château. The estate is also home to the Ecumenical Institute and hosts many seminars and groups.\n\n**Combine with:** [Château de Bonmont](/castles/switzerland/chateau-de-bonmont), about 5 km away, and [Château de Prangins](/castles/switzerland/chateau-de-prangins), about 10 km away, in a straight line."
+  }
+}

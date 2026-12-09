@@ -1,0 +1,101 @@
+{
+  "id": "palazzo-salis",
+  "name": "Palazzo Salis",
+  "local_name": "Hotel Palazzo Salis (Soglio)",
+  "type": "palace",
+  "status": "published",
+  "featured": false,
+  "priority_score": 15,
+  "country": "switzerland",
+  "region": "Graubünden — Soglio, on a sunny terrace above the Val Bregaglia",
+  "nearest_city": "Chiavenna",
+  "address": "Plazza 2, 7610 Soglio, Switzerland",
+  "lat": 46.3422,
+  "lng": 9.5396,
+  "unesco": false,
+  "year_built": 1630,
+  "built_label": "c. 1630, enlarged 1701",
+  "architectural_style": "A 17th-century patrician palazzo, enlarged in 1701 and remodelled in 1792, with a Baroque garden of box hedges",
+  "price_adult": null,
+  "booking_required": false,
+  "official_tickets_url": null,
+  "best_season": "Late spring to early autumn",
+  "accessibility": "A historic palazzo in a mountain village, where many rooms share a bathroom; contact the hotel directly regarding specific accessibility requirements.",
+  "booking_advance_days": 1,
+  "tagline": "A 17th-century patrician palazzo of the von Salis family in the mountain village of Soglio, enlarged in 1701, a guest house since 1876 and host to Rilke and Segantini",
+  "highlights": [
+    "The palazzo was built around 1630 for Baptista von Salis on the walls of an older medieval house",
+    "In 1701 the commissioner Baptist von Salis enlarged it to its present size",
+    "In 1792 Friedrich von Salis gave it a new rendered façade and new interiors",
+    "The façade carries the von Salis arms above the portal and between two balustraded balconies",
+    "It has been a guest house since 1876",
+    "Rainer Maria Rilke, Giovanni Segantini and Hermann Burger all stayed here",
+    "A restoration between 1984 and 1996 kept as much of the historic fabric as possible",
+    "Behind the house lies a Baroque garden with box hedges and two giant sequoias"
+  ],
+  "description": "Soglio sits on a sunny terrace high above the Val Bregaglia, the Bergell valley that runs from the Maloja Pass down to Chiavenna in Italy, and the Palazzo Salis stands in the heart of the village. The von Salis were among the leading families of the valley and built several houses in Soglio. This one, known as the Casa Battista, is a 17th-century patrician palazzo rather than a castle, and for almost 150 years it has been a hotel.\n\nIts walls are older than its name. Around 1630 a residence for Baptista von Salis was built on the walls of an earlier medieval building, and in 1701 the commissioner Baptist von Salis brought it to its present size. In 1792 Friedrich von Salis gave it a new rendered façade and new interiors. The front still shows that ambition: a portal framed by pilasters under a segmental pediment with the von Salis arms, paired central windows, two balustraded balconies on the second floor with another coat of arms above them, and a low mezzanine under the eaves.\n\nThe palazzo has received guests since 1876. Successive generations of the family left their mark on it with furniture, paintings and frescoes, and travellers found their way up the valley to stay there, among them the poet Rainer Maria Rilke, the writer Hermann Burger and the painter Giovanni Segantini, who is said to have called Soglio 'the gateway to paradise'. A restoration between 1984 and 1996 was carried out with the greatest possible respect for the historic fabric, in a reversible and restrained contemporary style.\n\nBehind the house lies the garden: Baroque box hedges, two giant sequoias and beds of summer flowers, looked after by the family that runs the hotel today. Meals are served in the historic restaurant and, in summer, in the garden or on the terrace, which looks across the valley to the granite peaks of the Sciora range.",
+  "history": "The Palazzo Salis grew out of a much older house. Around 1630 the von Salis, one of the leading families of the Bregaglia, raised a residence for Baptista von Salis on the walls of a medieval building in the heart of Soglio, and in 1701 the commissioner Baptist von Salis enlarged it to its present size. A further campaign in 1792, for Friedrich von Salis, gave the palazzo its rendered façade and new interiors, and over the generations the family filled it with furniture, paintings and wall paintings. Behind the house they kept a formal garden of box hedges, now shaded by two giant sequoias. In 1876 the palazzo began to take in travellers as a guest house, and over the following decades the poet Rainer Maria Rilke, the painter Giovanni Segantini and the writer Hermann Burger all stayed under its roof. Between 1984 and 1996 the building was restored with as little intervention as possible in its historic fabric, and the work was kept reversible. It remains the centrepiece of Soglio's well-preserved village core and is still run as a hotel.",
+  "faqs": [
+    {
+      "question": "Is the Palazzo Salis a castle?",
+      "answer": "No. It is a 17th-century patrician palazzo of the von Salis family, enlarged in 1701 and remodelled in 1792, which has been a hotel since 1876."
+    },
+    {
+      "question": "Who stayed at the Palazzo Salis?",
+      "answer": "The poet Rainer Maria Rilke, the painter Giovanni Segantini and the writer Hermann Burger all stayed at the palazzo."
+    },
+    {
+      "question": "Is Hotel Palazzo Salis open in winter?",
+      "answer": "The hotel has traditionally opened from spring to autumn. Check its opening dates before planning a winter visit."
+    }
+  ],
+  "hero_image": {
+    "url": "/images/castles/palazzo-salis.webp",
+    "alt": "The front of the Hotel Palazzo Salis in Soglio, a white patrician palazzo with grey shutters, a carved portal and balustraded balconies, Switzerland",
+    "credit": "Sven Eppert / Wikimedia Commons, CC BY-SA 2.0",
+    "width": 1000,
+    "height": 750
+  },
+  "gallery": [],
+  "og_image": "/images/castles/palazzo-salis.webp",
+  "instagram_tag": "#palazzosalis",
+  "meta_title": "Hotel Palazzo Salis, Soglio: 17th-Century Palazzo in Bregaglia",
+  "meta_description": "Stay at the Palazzo Salis in Soglio, a 17th-century von Salis palazzo above the Val Bregaglia and a guest house since 1876. From approx. €192/night.",
+  "tags": [
+    "switzerland",
+    "graubunden",
+    "castle-hotel",
+    "soglio",
+    "bregaglia",
+    "palazzo"
+  ],
+  "last_updated": "2026-12-09",
+  "routes": [],
+  "nearby_castles": [
+    "castello-di-vezio",
+    "castello-sasso-corbaro",
+    "castello-di-montebello"
+  ],
+  "gyg_location_id": null,
+  "gyg_search_query": null,
+  "gyg_featured_tours": [],
+  "gyg_direct_link_override": false,
+  "hotel": {
+    "is_hotel": true,
+    "visitable_by_public": false,
+    "hotel_name": "Hotel Palazzo Salis",
+    "booking_url": "https://www.tkqlhce.com/click-101853327-15734754?sid=palazzo-salis&url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fch%2Fpalazzo-salis-bregaglia.html%3Faid%3D304142%26label%3Dmkt123sc-9653cc03-5015-4aed-90f4-5287caec1910%26sid%3D0b0112e835f238f2582b2815fe23ffa9%26checkin%3D2027-01-25%26checkout%3D2027-01-27%26dest_id%3D6426316%26dest_type%3Dhotel%26dist%3D0%26group_adults%3D2%26group_children%3D0%26hapos%3D1%26hpos%3D1%26no_rooms%3D1%26req_adults%3D2%26req_children%3D0%26room1%3DA%252CA%26sb_price_type%3Dtotal%26soh%3D1%26sr_order%3Dpopularity%26srepoch%3D1796588919%26srpvid%3D80432a1c7a8ce5bda5287abab3ff8482%26type%3Dtotal%26ucfs%3D1%26%23no_availability_msg",
+    "price_from_night": 192,
+    "currency": "EUR",
+    "source": "user-provided",
+    "sourced_date": "2026-12-09",
+    "room_location": "castle",
+    "room_location_note": "Rooms are in the palazzo; many of them share a bathroom, so check the room description before you book",
+    "amenities": [
+      "wifi",
+      "restaurant",
+      "gardens"
+    ],
+    "how_to_stay": "**Getting there:** The palazzo stands at Plazza 2 in the village of Soglio, high above the Val Bregaglia on the road between St. Moritz and Chiavenna. PostBuses climb to Soglio from Promontogno in the valley below.\n\n**Rooms & rates:** From approx. €192/night for a 21 m² Small Double or Twin Room with shared bathroom for two, breakfast included, based on a two-night stay of about €384 plus €15 in taxes and fees. That rate was non-refundable; a rate with free cancellation was about €401 for two nights.\n\n**On-site:** Two restaurants, including the historic dining room, a bar, a terrace with views of the Sciora range and, in good summer weather, a garden café. Massages can be booked, and Booking lists free Wi-Fi.\n\n**Good to know:** Rates were seen for a two-night stay in late April 2027, so check your own dates on Booking. Many rooms share a bathroom, so read the room description. The hotel has traditionally been seasonal, so check its opening dates. Pets are welcome.\n\n**Combine with:** [More castle hotels in Switzerland](/castle-hotels/switzerland)."
+  }
+}

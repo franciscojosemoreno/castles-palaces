@@ -1,0 +1,100 @@
+{
+  "id": "ueberstorf-castle",
+  "name": "Ueberstorf Castle",
+  "local_name": "Schloss Ueberstorf (Ueberstorf)",
+  "type": "castle",
+  "status": "published",
+  "featured": false,
+  "priority_score": 15,
+  "country": "switzerland",
+  "region": "Fribourg — Ueberstorf, in the Sense district near the border with the canton of Bern",
+  "nearest_city": "Fribourg",
+  "address": "Schlossstrasse 14, 3182 Ueberstorf, Switzerland",
+  "lat": 46.8658,
+  "lng": 7.3112,
+  "unesco": false,
+  "year_built": 1505,
+  "architectural_style": "A country seat of 1505 in a style between late Gothic and Renaissance, with a stair tower, in a protected park",
+  "price_adult": null,
+  "booking_required": false,
+  "official_tickets_url": null,
+  "best_season": "Year-round",
+  "accessibility": "A castle hotel in a park; contact the hotel directly regarding specific accessibility requirements.",
+  "booking_advance_days": 1,
+  "tagline": "A Renaissance country seat built in 1505 by Dietrich von Englisberg in the Fribourg countryside near Bern, later a convent boarding school and now a hotel and restaurant set in a protected park",
+  "highlights": [
+    "Dietrich von Englisberg built the castle in 1505; the date is carved above the entrance to the stair tower",
+    "The Historical Dictionary of Switzerland describes it as the oldest surviving castle in the canton of Fribourg",
+    "It was built on open meadowland as a country seat, not as a fortress, in a style between late Gothic and Renaissance",
+    "The Sisters of Ingenbohl ran a girls' boarding school here from 1881 to 1910 and later used the house as a convalescent home",
+    "The chapel beside the castle was consecrated in 1887 and used for worship until 1998",
+    "The artist Paul Talman bought the castle in 1973 and gave it the name Schloss Ueberstorf",
+    "A foundation acquired it in 1991 and had it carefully renovated as a place for seminars, culture and dining",
+    "The park, with a Jugendstil prayer pavilion, is protected as part of the listed monument"
+  ],
+  "description": "Schloss Ueberstorf stands in the village of Ueberstorf in the German-speaking Sense district of the canton of Fribourg, close to the border with the canton of Bern and about 20 minutes by car from the Swiss capital. It is a country house rather than a fortress: Dietrich von Englisberg built it in 1505 on an open meadow, with an evenly windowed main façade facing south and a stair tower set to one side. The Historical Dictionary of Switzerland describes it as the oldest surviving castle in the canton. The Englisberg family, originally from the village of Englisberg near Bern, had become burghers of Fribourg soon after the city was founded and were among its most influential families until they died out in the 18th century; the lion in the commune's coat of arms recalls them.\n\nAfter the Englisbergs the house passed through the Studer, Zimmermann and Ratzé families and was later divided by inheritance among several Fribourg patrician houses. No patricians lived there in the 19th century, and the estate changed owners several times until the Sisters of Ingenbohl acquired it in 1881. They opened a boarding school for girls, which grew from ten pupils to about fifty before it closed in 1910; an institute for deaf children also used the building from 1884 to 1889, and afterwards the castle served as a convalescent home. Beside it the sisters built the Chapel of the Visitation, consecrated in 1887. The last sisters left in 1971.\n\nIn 1973 the artist Paul Talman, who belonged to the circle of Jean Tinguely and Bernhard Luginbühl, bought the house and named it Schloss Ueberstorf; he held weekly services and weddings in the chapel until his death in 1987. In 1991 a foundation acquired the castle as a place for seminars, culture and meetings, and the architect Valentin Jaquet carried out a careful renovation that kept the character of the old house.\n\nToday the castle is a listed monument with a protected park, a Jugendstil prayer pavilion and the former chapel, and it is run as a hotel and restaurant with 14 individually decorated rooms. On one wall, about three metres up, a faded cross can still be made out; according to local legend, travellers painted such crosses to mark a house that offered hospitality.",
+  "history": "Schloss Ueberstorf was never meant to withstand a siege. Dietrich von Englisberg built it in 1505 on open meadowland as a country seat, in a style poised between late Gothic and Renaissance, and the year is still carved above the entrance to its stair tower. His family, burghers of Fribourg since shortly after the city's foundation, eventually died out, and the house passed to the Studer, Zimmermann and Ratzé families before inheritance divided it among several Fribourg patrician houses. In the 19th century it changed hands repeatedly, until the Sisters of Ingenbohl acquired it in 1881. They ran a girls' boarding school there until 1910, gave room to an institute for deaf children between 1884 and 1889, and later used the house as a convalescent home; the chapel they built beside it was consecrated in 1887. When the last sisters left in 1971, the castle entered a very different chapter. The artist Paul Talman bought it in 1973 and gave it its present name, and in 1991 a foundation acquired it and had it gently renovated as a place for seminars, culture and dining, the role it still plays today.",
+  "faqs": [
+    {
+      "question": "How old is Schloss Ueberstorf?",
+      "answer": "It was built in 1505 by Dietrich von Englisberg; the date is carved above the entrance to its stair tower."
+    },
+    {
+      "question": "Is Schloss Ueberstorf a real castle?",
+      "answer": "It is a country house built as the seat of a noble family, not a fortress. It has no defensive walls, but it keeps its 1505 stair tower and its historic park."
+    },
+    {
+      "question": "How do you get to Schloss Ueberstorf by public transport?",
+      "answer": "Take a train from Bern or Fribourg to Flamatt, which runs every half hour, then a PostBus to Ueberstorf. The Dorfstrasse and Albligenstrasse stops are about 300 metres from the castle."
+    }
+  ],
+  "hero_image": {
+    "url": "/images/castles/ueberstorf-castle.webp",
+    "alt": "Schloss Ueberstorf, a pale country house with a steep red-tiled roof and green shutters, in its park at Ueberstorf, canton of Fribourg, Switzerland",
+    "credit": "Dietrich Michael Weidmann / Wikimedia Commons, CC BY-SA 3.0",
+    "width": 1000,
+    "height": 750
+  },
+  "gallery": [],
+  "og_image": "/images/castles/ueberstorf-castle.webp",
+  "instagram_tag": "#schlossueberstorf",
+  "meta_title": "Schloss Ueberstorf, Fribourg: Castle Hotel of 1505 near Bern",
+  "meta_description": "Stay at Schloss Ueberstorf, a country seat of 1505 near Bern, later a convent school, now a hotel and restaurant in a protected park. From approx. €237/night.",
+  "tags": [
+    "switzerland",
+    "fribourg",
+    "castle-hotel",
+    "ueberstorf",
+    "renaissance"
+  ],
+  "last_updated": "2026-12-09",
+  "routes": [],
+  "nearby_castles": [
+    "chateau-salavaux",
+    "hunigen-castle",
+    "thun-castle"
+  ],
+  "gyg_location_id": null,
+  "gyg_search_query": null,
+  "gyg_featured_tours": [],
+  "gyg_direct_link_override": false,
+  "hotel": {
+    "is_hotel": true,
+    "visitable_by_public": false,
+    "hotel_name": "Schloss Ueberstorf",
+    "booking_url": "https://www.anrdoezrs.net/click-101853327-15734754?sid=schloss-uberstorf&url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fch%2Fschloss-uberstorf.html%3Faid%3D304142%26label%3Dmkt123sc-9653cc03-5015-4aed-90f4-5287caec1910%26sid%3D0b0112e835f238f2582b2815fe23ffa9%26checkin%3D2027-01-25%26checkout%3D2027-01-27%26dest_id%3D263230%26dest_type%3Dhotel%26dist%3D0%26group_adults%3D2%26group_children%3D0%26hapos%3D1%26hpos%3D1%26no_rooms%3D1%26req_adults%3D2%26req_children%3D0%26room1%3DA%252CA%26sb_price_type%3Dtotal%26soh%3D1%26sr_order%3Dpopularity%26srepoch%3D1796588233%26srpvid%3D26b6c899540c88068c858a2983a29d0f%26type%3Dtotal%26ucfs%3D1%26%23no_availability_msg",
+    "price_from_night": 237,
+    "currency": "EUR",
+    "source": "user-provided",
+    "sourced_date": "2026-12-09",
+    "room_location": "castle",
+    "room_location_note": "Rooms are in the historic castle; ask the hotel which room and view you will have",
+    "amenities": [
+      "parking",
+      "wifi",
+      "restaurant",
+      "gardens"
+    ],
+    "how_to_stay": "**Getting there:** The castle stands at Schlossstrasse 14 in Ueberstorf, about 20 minutes by car from Bern. By public transport, take a train to Flamatt, which runs every half hour from Bern and Fribourg, then a PostBus to the Dorfstrasse or Albligenstrasse stop, about 300 metres away. There are 15 to 20 parking spaces at the castle and more at the village car park opposite the church.\n\n**Rooms & rates:** From approx. €237/night for a 20 m² Double or Twin Room for two, plus about €6 in taxes and fees. That rate had free cancellation and payment at the property; breakfast cost about €19 extra.\n\n**On-site:** The Schloss restaurant and the Bistro du Moment, serving seasonal dishes made with regional and organic produce, a bar, a sun terrace, the castle garden and free Wi-Fi.\n\n**Good to know:** Rates were seen for one late-January 2027 night, so check your own dates on Booking. Breakfast is not included in every rate. The castle also hosts seminars, weddings and cultural events such as concerts. Pets are allowed, and fees may apply.\n\n**Combine with:** [Burgdorf Castle](/castles/switzerland/burgdorf-castle), about 30 km away, and [Gruyères Castle](/castles/switzerland/gruyeres-castle), about 35 km away, in a straight line."
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "id": "chateau-de-bonmont",
+  "name": "Château de Bonmont",
+  "local_name": "Château de Bonmont (Chéserex)",
+  "type": "castle",
+  "status": "published",
+  "featured": false,
+  "priority_score": 15,
+  "country": "switzerland",
+  "region": "Vaud — Chéserex, at the foot of the Jura above Nyon",
+  "nearest_city": "Nyon",
+  "address": "Route de Bonmont 31, 1275 Chéserex, Switzerland",
+  "lat": 46.4025,
+  "lng": 6.1494,
+  "unesco": false,
+  "year_built": 1736,
+  "architectural_style": "An 18th-century bailiff's residence of 1736, built beside the 12th-century church of a Cistercian abbey",
+  "price_adult": null,
+  "booking_required": false,
+  "official_tickets_url": null,
+  "best_season": "Year-round",
+  "accessibility": "Rooms are in the château and its annexes; contact the hotel directly regarding specific accessibility requirements.",
+  "booking_advance_days": 1,
+  "tagline": "The 1736 residence of the Bernese bailiffs of Bonmont, built on the site of a Cistercian abbey hospital beside the 12th-century abbey church, now a hotel at the heart of a golf estate above Lake Geneva",
+  "highlights": [
+    "Cistercian monks founded the abbey of Bonmont between 1110 and 1120 as a daughter house of Clairvaux",
+    "The abbey was dissolved in 1536, but its hospital sheltered twelve poor people until 1672",
+    "Bern made Bonmont the seat of a small bailiwick of its own in 1711",
+    "The present château was built in 1736 on the site of the abbey hospital to house the Bernese bailiff",
+    "The abbey church was listed as a historic monument in 1942 and restored by the canton of Vaud by 1995",
+    "The church windows were made in 1991 by the glass artists Anne and Guy Le Chevallier",
+    "The château and the estate stayed in private hands and are now home to a golf and country club",
+    "From the château terrace the view stretches over Lake Geneva to the Alps"
+  ],
+  "description": "The Château de Bonmont stands at the foot of the Jura above Nyon, in a wooded park that looks out over Lake Geneva towards Mont Blanc. Its history begins with the monks next door. The abbey of Bonmont was founded between 1110 and 1120 and joined the Cistercian order as a daughter house of Clairvaux. Under the protection of the House of Savoy it prospered, and its lands and revenues came to stretch from the foot of the Jura to the vineyards of La Côte, and from Nyon to Aubonne.\n\nThe abbey was dissolved in 1536, when Bern conquered the Vaud, but its hospital kept its original purpose for more than a century, sheltering twelve poor people until 1672. In 1711 Bern detached Bonmont from the bailiwick of Nyon and made it the seat of a small bailiwick of its own, which included Gingins, Chéserex, La Rippe and the noble fief of Bogis-Bossey. In 1736 the present château was built on the site of the old hospital to house the Bernese bailiff. It is an 18th-century residence, not a medieval castle; the medieval building on the estate is the abbey church.\n\nThat church survived next door. It was listed as a historic monument in 1942, passed to the canton of Vaud in 1982 and was restored with great care by 1995; its windows were made in 1991 by the glass artists Anne and Guy Le Chevallier. A foundation manages the church, which is closed from the end of October until Easter and hosts guided tours and concerts in summer. The château and the estate, by contrast, stayed in private hands.\n\nToday the château and its annexes are the hotel and clubhouse of the Golf & Country Club de Bonmont, whose 18-hole course, laid out by the Harradine family, runs through the park and around the old abbey. Guests can use the fitness and wellness areas, and the south-facing terrace looks across the course to the lake and the Alps.",
+  "history": "The Château de Bonmont stands where Cistercian monks once cared for the poor. The abbey of Bonmont was founded between 1110 and 1120 at the foot of the Jura above Nyon, joined the order as a daughter house of Clairvaux and built up estates that reached from the Jura to the vineyards of La Côte. It was dissolved in 1536, the year Bern conquered the Vaud, but its hospital kept its old purpose for a while longer, sheltering twelve poor people until 1672. In 1711 Bern made Bonmont the seat of a small bailiwick of its own, and in 1736 the present château was built on the site of the old hospital to house the bailiff. The abbey church survived beside it through all these changes. It was listed as a historic monument in 1942, passed to the canton of Vaud in 1982 and was carefully restored by 1995, while the château and the estate stayed in private hands. Today the château serves as the hotel and clubhouse of a golf and country club whose course winds through the park around the old abbey.",
+  "faqs": [
+    {
+      "question": "How old is the Château de Bonmont?",
+      "answer": "The château was built in 1736 for the Bernese bailiff, on the site of the hospital of the Cistercian abbey of Bonmont, which was founded in the early 12th century."
+    },
+    {
+      "question": "Can you visit Bonmont Abbey?",
+      "answer": "Yes. The abbey church belongs to the canton of Vaud and is managed by a foundation. It is closed from the end of October until Easter and hosts guided tours and concerts in summer."
+    },
+    {
+      "question": "Is the Château de Bonmont part of a golf club?",
+      "answer": "Yes. The château and its annexes are the hotel and clubhouse of the Golf & Country Club de Bonmont, whose 18-hole course runs through the estate."
+    }
+  ],
+  "hero_image": {
+    "url": "/images/castles/chateau-de-bonmont.webp",
+    "alt": "The Château de Bonmont, an 18th-century château with a hipped roof, beside the tower of Bonmont Abbey church and its gardens, near Nyon, Switzerland",
+    "credit": "Castles & Palaces",
+    "width": 1000,
+    "height": 750
+  },
+  "gallery": [],
+  "og_image": "/images/castles/chateau-de-bonmont.webp",
+  "instagram_tag": "#chateaudebonmont",
+  "meta_title": "Château de Bonmont, Nyon: Bailiff's Château of 1736",
+  "meta_description": "Stay at the Château de Bonmont above Nyon, a bailiff's residence of 1736 beside a 12th-century abbey church, now a golf hotel. From approx. €286/night.",
+  "tags": [
+    "switzerland",
+    "vaud",
+    "castle-hotel",
+    "nyon",
+    "abbey",
+    "golf"
+  ],
+  "last_updated": "2026-12-09",
+  "routes": [],
+  "nearby_castles": [
+    "chateau-de-bossey",
+    "chateau-de-prangins",
+    "chateau-d-ouchy"
+  ],
+  "gyg_location_id": null,
+  "gyg_search_query": null,
+  "gyg_featured_tours": [],
+  "gyg_direct_link_override": false,
+  "hotel": {
+    "is_hotel": true,
+    "visitable_by_public": false,
+    "hotel_name": "Château de Bonmont",
+    "booking_url": "https://www.jdoqocy.com/click-101853327-15734754?sid=chateau-de-bonmont&url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fch%2Fchateau-de-bonmont.html%3Faid%3D304142%26label%3Dmkt123sc-9653cc03-5015-4aed-90f4-5287caec1910%26sid%3D0b0112e835f238f2582b2815fe23ffa9%26checkin%3D2027-01-25%26checkout%3D2027-01-27%26dest_id%3D557314%26dest_type%3Dhotel%26dist%3D0%26group_adults%3D2%26group_children%3D0%26hapos%3D1%26hpos%3D1%26no_rooms%3D1%26req_adults%3D2%26req_children%3D0%26room1%3DA%252CA%26sb_price_type%3Dtotal%26soh%3D1%26sr_order%3Dpopularity%26srepoch%3D1796588991%26srpvid%3D3d591140794081900dcfec0648748207%26type%3Dtotal%26ucfs%3D1%26%23no_availability_msg",
+    "price_from_night": 286,
+    "currency": "EUR",
+    "source": "user-provided",
+    "sourced_date": "2026-12-09",
+    "room_location": "mixed",
+    "room_location_note": "Rooms are in the 18th-century château and its annexes; ask the hotel which building your room is in",
+    "amenities": [
+      "parking",
+      "wifi",
+      "restaurant",
+      "gardens",
+      "spa"
+    ],
+    "how_to_stay": "**Getting there:** The château stands at Route de Bonmont 31 in Chéserex, at the foot of the Jura about 8 km north-west of Nyon. Booking lists free private parking with electric car charging.\n\n**Rooms & rates:** From approx. €286/night for a Double Room for two, room only, plus about €10 in taxes and fees; both the 20 m² Standard and the 30 m² Superior Double Room with garden view were offered at that price. That rate was non-refundable; breakfast cost about €27 extra, and a rate with free cancellation was about €312.\n\n**On-site:** A restaurant, a bar, a south-facing terrace, a spa and wellness area with sauna and fitness room, gardens and free Wi-Fi, with the golf course around the château. Some rooms have kitchen facilities.\n\n**Good to know:** Rates were seen for one late-February 2027 night, so check your own dates on Booking. Rooms are in the château and its annexes. The abbey church next door is closed from the end of October until Easter.\n\n**Combine with:** [Château de Bossey](/castles/switzerland/chateau-de-bossey), about 5 km away, and [Château de Prangins](/castles/switzerland/chateau-de-prangins), about 10 km away, in a straight line."
+  }
+}

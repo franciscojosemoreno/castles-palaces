@@ -1,0 +1,104 @@
+{
+  "id": "ragaz-castle",
+  "name": "Ragaz Castle",
+  "local_name": "Hotel Schloss Ragaz (Bad Ragaz)",
+  "type": "castle",
+  "status": "published",
+  "featured": false,
+  "priority_score": 15,
+  "country": "switzerland",
+  "region": "St. Gallen — Bad Ragaz, on the edge of the spa town in the Rhine valley",
+  "nearest_city": "Bad Ragaz",
+  "address": "Schloss-Strasse 1, 7310 Bad Ragaz, Switzerland",
+  "lat": 46.9974,
+  "lng": 9.5085,
+  "unesco": false,
+  "year_built": 1890,
+  "built_label": "c. 1890",
+  "architectural_style": "A castle-style summer residence of around 1890 with a corner tower, in a park of old trees on the edge of Bad Ragaz",
+  "price_adult": null,
+  "booking_required": false,
+  "official_tickets_url": null,
+  "best_season": "Year-round",
+  "accessibility": "Rooms are in the castle, the Residenz Sonderegger and garden pavilions; contact the hotel directly regarding specific accessibility requirements.",
+  "booking_advance_days": 1,
+  "tagline": "A castle-style summer residence built around 1890 for 'Panama-Sonderegger', an engineer on the Panama Canal, now a hotel in a park of old trees on the edge of the spa town of Bad Ragaz",
+  "highlights": [
+    "Conrad Sonderegger, an engineer on the Panama Canal known as 'Panama-Sonderegger', had the castle built around 1890 as a summer residence",
+    "It is a late 19th-century house in castle style, not a medieval fortress",
+    "Sonderegger discovered Bad Ragaz on a spa stay, and his family later settled in the town",
+    "Bad Ragaz grew into a spa resort after warm water from the Tamina gorge was piped down to it in 1840",
+    "The Touring Club Schweiz owned the property for more than sixty years before selling it at the end of 2019",
+    "Patrick Zettel, whose parents ran the Schloss before him, has directed the hotel since 1997",
+    "Rooms are spread over the castle, the Residenz Sonderegger and pavilions in the park",
+    "The Tamina Therme is about 200 metres from the hotel, according to Booking"
+  ],
+  "description": "Hotel Schloss Ragaz stands in a large park of old trees on the edge of Bad Ragaz, the spa town in the Rhine valley of the canton of St. Gallen, with the forest behind it and the wine villages of the Bündner Herrschaft close by. Despite the name, it is not a medieval castle. The house was built around 1890 as a summer residence in the castle style of the time, and its tower and steep roofs belong to the spa age rather than the Middle Ages. Bad Ragaz owed that age to the Tamina gorge: after the abbey of Pfäfers was dissolved in 1838, a road was built through the gorge, and in 1840 the warm spring water was piped down to Ragaz, which grew into a resort for wealthy guests.\n\nOne of them was Conrad Sonderegger. Born in Heiden in 1858, he worked as an engineer on the Panama Canal and became known as 'Panama-Sonderegger'. He discovered Bad Ragaz on a spa stay and had the castle built as a summer home; his family spent the summer months there before settling in Ragaz for good. The hotel still tells the colourful legends that grew up around how he made his fortune in Panama, and it presents them as stories rather than history.\n\nIn the 20th century the Touring Club Schweiz acquired the property and kept it for more than sixty years, and for much of that time the Zettel family ran it as a hotel. Patrick Zettel, whose parents managed the Schloss for over thirty years, has directed it since 1997. At the end of 2019 the club sold the estate, and a new company has operated the hotel since 2020.\n\nToday the original house holds traditionally furnished castle rooms, while further rooms are in the Residenz Sonderegger nearby and in pavilions in the park, alongside a small glamping area. A spa pavilion and a seasonal outdoor pool are on site, and the Tamina Therme and the Tamina gorge are within walking distance.",
+  "history": "Despite its name, Schloss Ragaz is not a medieval castle but a late 19th-century summer house, and its story leads back to Panama. Conrad Sonderegger, born in Heiden in 1858, worked as an engineer on the Panama Canal and came home known as 'Panama-Sonderegger'. On a spa stay he discovered Bad Ragaz, then a fashionable resort that had grown up after warm water from the Tamina gorge was piped down to the town in 1840, and around 1890 he had this castle-style residence built for his family's summers. The Sondereggers spent the warm months here before settling in Ragaz for good. In the 20th century the Touring Club Schweiz acquired the estate and kept it for more than sixty years, and for much of that time it was run as a hotel by the Zettel family; Patrick Zettel, whose parents managed the Schloss before him, has directed it since 1997. The club sold the property at the end of 2019, and a new company has run the hotel since 2020, with guests now staying in the old house, the Residenz Sonderegger and pavilions scattered through the park.",
+  "faqs": [
+    {
+      "question": "Is Schloss Ragaz a medieval castle?",
+      "answer": "No. It was built around 1890 as a summer residence in castle style for Conrad Sonderegger, an engineer on the Panama Canal."
+    },
+    {
+      "question": "Are all rooms at Hotel Schloss Ragaz in the castle?",
+      "answer": "No. Rooms are spread over the historic castle, the Residenz Sonderegger and garden pavilions in the park. The cheapest rooms on Booking are often in the pavilions, so check the room name before you book."
+    },
+    {
+      "question": "How far is Schloss Ragaz from the Tamina Therme?",
+      "answer": "Booking puts the thermal baths about 200 metres from the hotel, and guests can buy reduced entry tickets at reception."
+    }
+  ],
+  "hero_image": {
+    "url": "/images/castles/ragaz-castle.webp",
+    "alt": "Hotel Schloss Ragaz, a white castle-style house with a pointed corner tower, in its park on the edge of Bad Ragaz, Switzerland",
+    "credit": "Castles & Palaces",
+    "width": 1000,
+    "height": 750
+  },
+  "gallery": [],
+  "og_image": "/images/castles/ragaz-castle.webp",
+  "instagram_tag": "#schlossragaz",
+  "meta_title": "Hotel Schloss Ragaz, Bad Ragaz: Castle-Style Hotel of c. 1890",
+  "meta_description": "Stay at Hotel Schloss Ragaz, a castle-style summer residence of around 1890 in a park on the edge of the spa town of Bad Ragaz. From approx. €199/night.",
+  "tags": [
+    "switzerland",
+    "st-gallen",
+    "castle-hotel",
+    "bad-ragaz",
+    "spa"
+  ],
+  "last_updated": "2026-12-09",
+  "routes": [],
+  "nearby_castles": [
+    "wartegg-castle",
+    "rapperswil-castle",
+    "palazzo-salis"
+  ],
+  "gyg_location_id": null,
+  "gyg_search_query": null,
+  "gyg_featured_tours": [],
+  "gyg_direct_link_override": false,
+  "hotel": {
+    "is_hotel": true,
+    "visitable_by_public": false,
+    "hotel_name": "Hotel Schloss Ragaz",
+    "booking_url": "https://www.tkqlhce.com/click-101853327-15734754?sid=schloss-ragaz&url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fch%2Fschloss-ragaz.html%3Faid%3D304142%26label%3Dmkt123sc-9653cc03-5015-4aed-90f4-5287caec1910%26sid%3D0b0112e835f238f2582b2815fe23ffa9%26checkin%3D2027-01-25%26checkout%3D2027-01-27%26dest_id%3D72710%26dest_type%3Dhotel%26dist%3D0%26group_adults%3D2%26group_children%3D0%26hapos%3D1%26hpos%3D1%26no_rooms%3D1%26req_adults%3D2%26req_children%3D0%26room1%3DA%252CA%26sb_price_type%3Dtotal%26soh%3D1%26sr_order%3Dpopularity%26srepoch%3D1796588293%26srpvid%3Dfdbb61bd169241630229718934da9c42%26type%3Dtotal%26ucfs%3D1%26%23no_availability_msg",
+    "price_from_night": 199,
+    "currency": "EUR",
+    "star_category": 3,
+    "source": "user-provided",
+    "sourced_date": "2026-12-09",
+    "room_location": "mixed",
+    "room_location_note": "Rooms are in the historic castle, the Residenz Sonderegger and garden pavilions in the park; the room name on Booking tells you which",
+    "amenities": [
+      "parking",
+      "wifi",
+      "restaurant",
+      "gardens",
+      "spa",
+      "pool"
+    ],
+    "how_to_stay": "**Getting there:** The hotel stands at Schloss-Strasse 1 on the edge of Bad Ragaz, about 1 km from the town centre and close to the Tamina Therme and the golf courses. Booking lists free parking at the hotel.\n\n**Rooms & rates:** From approx. €199/night for a 35 m² Double Room in the Garden Pavilion for two, with balcony, garden view, unlimited spa access and one parking space included, plus about €10 in taxes and fees. That rate had free cancellation; breakfast cost about €31 extra. This room is in a pavilion in the park, not in the castle.\n\n**On-site:** A restaurant, a bar and terrace, a spa pavilion with sauna, steam bath and hot tub, a seasonal outdoor pool open from May to September, a park with old trees and free Wi-Fi.\n\n**Good to know:** Rates were seen for one mid-March 2027 night, so check your own dates on Booking. Rooms are in three kinds of buildings, and the room name on Booking tells you which. Guests can buy reduced tickets for the Tamina Therme at reception. Pets are allowed, and fees may apply.\n\n**Combine with:** [More castle hotels in Switzerland](/castle-hotels/switzerland)."
+  }
+}
