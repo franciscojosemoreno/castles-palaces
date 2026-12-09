@@ -211,6 +211,15 @@ const ERROR_RULES = [
     },
   },
   {
+    // hotel.non_guest_access_note is shown in HotelBookingCard and must read
+    // as visitor guidance, not as research notes ("No confirmed independent
+    // day-visit product was found…", "verify before publishing", "see
+    // Highlights above"). Scoped to that field only.
+    name: 'access-note-jargon',
+    fields: ['hotel.non_guest_access_note'],
+    pattern: /product was found|in research|\bevidence\b|verify before|before publishing|before promoting|this collection|see Highlights above/gi,
+  },
+  {
     name: 'grammar',
     // \bby\s*\)|covered by\s*[.)]|\band\s*\)|\bwith\s*\)|\bin\s*\) catch a
     // dangling reference left behind when a product id or other token was
@@ -250,6 +259,7 @@ function scanField(rel, field, rawText, countsErr, countsWarn, errors, warnings,
 
   for (const rule of ERROR_RULES) {
     if (!rule.pattern) continue;
+    if (rule.fields && !rule.fields.includes(field)) continue;
     for (const m of masked.matchAll(rule.pattern)) {
       const fpCheck = rule.filter ? rule.filter(m, masked, m.index) : true;
       if (fpCheck === false) {

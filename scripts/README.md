@@ -46,6 +46,12 @@ promoted from a warning once Fase 3b brought the site-wide baseline to 0).
 prose) and `confirmed included` (an internal-verification phrase —
 promoted from a warning once Fase 3c's cleanup pass brought its baseline
 to 0, the same pattern used for `bare-gyg`).
+`access-note-jargon` applies only to `hotel.non_guest_access_note` (shown in
+`HotelBookingCard`) and catches research voice there: "product was found",
+"in research", "evidence", "verify before", "before publishing", "before
+promoting", "this collection", "see Highlights above". Write the note as
+visitor guidance; with no day visits, use "No public day visits are
+advertised; the castle is mainly for hotel guests."
 Warning rules (reported, never fail the build): `warning-icon` (⚠️),
 `meta-over-160`, `stale-price-near-gyg`.
 

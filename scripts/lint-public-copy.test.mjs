@@ -55,6 +55,18 @@ assertPasses('the full brand name is never flagged', 'bare-gyg',
 assertPasses('"GYG" only inside a markdown link target, never in rendered text', 'bare-gyg',
   'See [this tour](https://www.getyourguide.com/GYG-promo-code) for details.');
 
+// --- access-note-jargon (hotel.non_guest_access_note only) ---
+assertFails('research voice in an access note', 'access-note-jargon',
+  'No confirmed independent day-visit product was found; access is primarily for hotel guests.');
+assertFails('"verify before promoting" in an access note', 'access-note-jargon',
+  'Verify directly with the property before promoting day-visit access.');
+assertFails('"see Highlights above" in an access note', 'access-note-jargon',
+  'Daily afternoon tea open to non-residents — see Highlights above');
+assertPasses('visitor-voice access note', 'access-note-jargon',
+  'No public day visits are advertised; the castle is mainly for hotel guests.');
+assertPasses('"see Highlights" without "above"', 'access-note-jargon',
+  'Non-members can play golf on weekdays; see Highlights.');
+
 // --- usd ---
 assertFails('dollar sign before a digit', 'usd',
   'The private tour costs $90 per person.');
