@@ -80,7 +80,7 @@
     "villa",
     "art"
   ],
-  "last_updated": "2026-09-13",
+  "last_updated": "2026-12-12",
   "routes": [],
   "nearby_castles": [
     "castel-santangelo",
@@ -105,7 +105,7 @@
       "covers_castles": [
         "villa-farnesina"
       ],
-      "note": "Rating/review count could not be verified via automated fetch (GetYourGuide returns 403 to non-browser requests) — confirm current rating directly on the GYG dashboard before relying on it. Captured link from Francisco's screenshot lacked the partner_id/utm_medium affiliate parameters; regenerated here in the standard format used across this project — verify the resulting link resolves correctly before publishing. €26 per person (discounted from €27), entry only, no guide included."
+      "note": "Rating/review count could not be verified via automated fetch (GetYourGuide returns 403 to non-browser requests) — confirm current rating directly on the GYG dashboard before relying on it. €26 per person (discounted from €27), entry only, no guide included."
     }
   ],
   "gyg_direct_link_override": true

@@ -14,7 +14,7 @@
   "lng": 20.4295,
   "unesco": false,
   "built_label": "Begun c. 1370",
-  "architectural_style": "A Brick Gothic Teutonic Order castle; Wikipedia dates the start of construction to around 1370, while a 2022 study argues the surviving castle was built in 1399–1409. Bombarded by the Soviet army in 1945 and rebuilt between 1961 and 1965",
+  "architectural_style": "A Brick Gothic Teutonic Order castle; Older accounts date the start of construction to around 1370, while a 2022 study argues the surviving castle was built in 1399–1409. Bombarded by the Soviet army in 1945 and rebuilt between 1961 and 1965",
   "price_adult": null,
   "booking_required": false,
   "official_tickets_url": null,
@@ -23,22 +23,22 @@
   "booking_advance_days": 1,
   "tagline": "A Brick Gothic Teutonic castle begun in the late 14th century, rebuilt after 1945 and today a museum with rooms for overnight guests in Warmia-Masuria",
   "highlights": [
-    "A Brick Gothic castle of the Teutonic Order, begun around 1370 according to Wikipedia; a 2022 study argues that the surviving castle was built in 1399–1409",
+    "A Brick Gothic castle of the Teutonic Order, begun around 1370 according to older accounts; a 2022 study argues that the surviving castle was built in 1399–1409",
     "The Teutonic pfleger made it his residence in 1409, and Polish forces captured the undefended castle on 12 July 1410",
     "Besieged and taken by Polish knights in 1414 during the Hunger War, and taken in 1455 by Czech troops under Jan Kolda ze Zampachu",
     "A fire in 1784 and the French army in 1812 damaged it; in 1828–1830 it was rebuilt as a court and a prison",
     "Bombarded by the Soviet army in 1945 and rebuilt between 1961 and 1965; it now houses a museum and accommodation"
   ],
-  "description": "Nidzica Castle is a Brick Gothic castle of the Teutonic Order in Warmia-Masuria. Wikipedia dates the start of construction to around 1370, while a 2022 study argues that the surviving brick castle was actually built later, in 1399–1409 — the exact date remains genuinely uncertain. What is clear is that the Teutonic pfleger made the castle his residence in 1409, shortly before Polish forces captured it, undefended, on 12 July 1410.\n\nThe castle changed hands more than once in the turbulent decades that followed: Polish knights besieged and took it again in 1414, during the Hunger War, and in 1455 Czech troops under Jan Kolda ze Zampachu captured it. Centuries later, a fire in 1784 consumed part of the inner ward, and the French army devastated the castle further in 1812. A rebuilding between 1828 and 1830 repurposed the structure as a court and a prison.\n\nThe Soviet army bombarded Nidzica in 1945, leaving it largely in ruins, and reconstruction took place between 1961 and 1965. The castle today houses the Muzeum Ziemi Nidzickiej (Museum of the Nidzica Region) and offers overnight accommodation — a reconstructed castle rather than an untouched medieval survivor.",
+  "description": "Nidzica Castle is a Brick Gothic castle of the Teutonic Order in Warmia-Masuria. Older accounts date the start of construction to around 1370, while a 2022 study argues that the surviving brick castle was actually built later, in 1399–1409 — the exact date remains genuinely uncertain. What is clear is that the Teutonic pfleger made the castle his residence in 1409, shortly before Polish forces captured it, undefended, on 12 July 1410.\n\nThe castle changed hands more than once in the turbulent decades that followed: Polish knights besieged and took it again in 1414, during the Hunger War, and in 1455 Czech troops under Jan Kolda ze Zampachu captured it. Centuries later, a fire in 1784 consumed part of the inner ward, and the French army devastated the castle further in 1812. A rebuilding between 1828 and 1830 repurposed the structure as a court and a prison.\n\nThe Soviet army bombarded Nidzica in 1945, leaving it largely in ruins, and reconstruction took place between 1961 and 1965. The castle today houses the Muzeum Ziemi Nidzickiej (Museum of the Nidzica Region) and offers overnight accommodation — a reconstructed castle rather than an untouched medieval survivor.",
   "history": "Sieges, fires and rebuildings run through the history of Nidzica, a Brick Gothic castle of the Teutonic Order in Warmia-Masuria. Its date is uncertain: older accounts place the start of construction around 1370, while a 2022 study argues that the surviving brick castle was built in 1399–1409. The Teutonic pfleger made it his residence in 1409, but on 12 July 1410 Polish forces captured the castle, undefended. Polish knights besieged and took it again in 1414, during the Hunger War, and in 1455 Czech troops under Jan Kolda ze Zampachu captured it. Centuries later, in 1784, a fire consumed part of the inner ward, and in 1812 the French army devastated the castle further. Between 1828 and 1830 it was rebuilt as a court and a prison. The Soviet army bombarded Nidzica in 1945, leaving it largely in ruins, until reconstruction between 1961 and 1965 restored it. The castle now houses the Muzeum Ziemi Nidzickiej, the Museum of the Nidzica Region, and offers overnight accommodation.",
   "faqs": [
     {
       "question": "Is Nidzica the same as Niedzica Castle?",
-      "answer": "No. Nidzica Castle is a Teutonic castle in Warmia-Masuria; Niedzica Castle is a different castle on Lake Czorsztyn in Lesser Poland, and has its own page on this site."
+      "answer": "No. Nidzica Castle is a Teutonic castle in Warmia-Masuria; Niedzica Castle is a different castle on Lake Czorsztyn in Lesser Poland."
     },
     {
       "question": "How old is Nidzica Castle?",
-      "answer": "Wikipedia dates the start of construction to around 1370, while a 2022 study argues for 1399–1409; sources differ."
+      "answer": "Older accounts date the start of construction to around 1370, while a 2022 study argues for 1399–1409; sources differ."
     }
   ],
   "hero_image": {
@@ -61,7 +61,7 @@
     "museum",
     "brick-gothic"
   ],
-  "last_updated": "2026-10-21",
+  "last_updated": "2026-12-12",
   "routes": [],
   "nearby_castles": [
     "olsztyn-castle-warmia",

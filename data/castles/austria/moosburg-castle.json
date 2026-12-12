@@ -23,7 +23,7 @@
   "booking_advance_days": 1,
   "tagline": "A late Gothic castle on a hill above the ponds of Moosburg in Carinthia, built in the early 16th century by the Ernau family and owned by the Counts of Goëss since 1708, now a castle guest house with a restaurant in its Gothic hall and a private bathing area on the pond",
   "highlights": [
-    "The castle stands on a hill west of the village of Moosburg, east of the old Arnulfsfeste, according to German Wikipedia",
+    "The castle stands on a hill west of the village of Moosburg, east of the old Arnulfsfeste",
     "In the 15th century Moosburg belonged to the lords of Graben; from the early 16th century it was owned by the Ernau family, and the late Gothic castle was probably built under Georg von Ernau, who died in 1541",
     "Ulrich II of Ernau and his son Hektor remodelled and extended it; the stone portal of 1616 carries the arms of Hektor of Ernau and his wife, born Keutschach",
     "The Protestant Ernau family had to leave Carinthia during the Counter-Reformation, and Hektor of Ernau sold the castle in 1630",
@@ -31,7 +31,7 @@
     "The castle has two tall four-storey blocks under steep roofs, a round tower and an arcaded passage, and its chapel has a painted coffered wooden ceiling and gallery",
     "The interior was restored in 1994, and since 1995 a restaurant has occupied the late Gothic hall"
   ],
-  "description": "The castle stands on a hill west of the village of Moosburg, east of the old Arnulfsfeste, according to German Wikipedia, the main source for this chronology. In the 15th century Moosburg belonged to the lords of Graben; from the early 16th century it was owned by the Ernau family, and the late Gothic castle was probably built under Georg von Ernau, who died in 1541. Ulrich II of Ernau and his son Hektor remodelled and extended it.\n\nThe stone portal of 1616 carries the arms of Hektor of Ernau and his wife, born Keutschach. The Protestant Ernau family had to leave Carinthia during the Counter-Reformation, and Hektor of Ernau sold the castle in 1630. From the second quarter of the 17th century it belonged to the barons of Kronegg, whose double coat of arms dated 1688 is above the portal, and since 1708 to the Counts of Goëss. The castle has two tall four-storey blocks under steep roofs, a round tower and an arcaded passage, and its chapel has a painted coffered wooden ceiling and gallery.\n\nThe interior was restored in 1994, and since 1995 a restaurant has occupied the late Gothic hall. Today the castle operates as a guest house, with a private bathing area on the Moosburg pond.",
+  "description": "The castle stands on a hill west of the village of Moosburg, east of the old Arnulfsfeste. In the 15th century Moosburg belonged to the lords of Graben; from the early 16th century it was owned by the Ernau family, and the late Gothic castle was probably built under Georg von Ernau, who died in 1541. Ulrich II of Ernau and his son Hektor remodelled and extended it.\n\nThe stone portal of 1616 carries the arms of Hektor of Ernau and his wife, born Keutschach. The Protestant Ernau family had to leave Carinthia during the Counter-Reformation, and Hektor of Ernau sold the castle in 1630. From the second quarter of the 17th century it belonged to the barons of Kronegg, whose double coat of arms dated 1688 is above the portal, and since 1708 to the Counts of Goëss. The castle has two tall four-storey blocks under steep roofs, a round tower and an arcaded passage, and its chapel has a painted coffered wooden ceiling and gallery.\n\nThe interior was restored in 1994, and since 1995 a restaurant has occupied the late Gothic hall. Today the castle operates as a guest house, with a private bathing area on the Moosburg pond.",
   "history": "Schloss Moosburg, on a hill west of the village of Moosburg in Carinthia, east of the old Arnulfsfeste, is a late Gothic castle whose portal carries the arms of two of its owning families. Moosburg belonged to the lords of Graben in the 15th century, until it passed to the Ernau family in the early 16th century; the late Gothic castle was probably built under Georg von Ernau, who died in 1541. Ulrich II of Ernau and his son Hektor remodelled and extended it, and the stone portal of 1616 carries the arms of Hektor and his wife, born Keutschach. As Protestants, though, the Ernaus had to leave Carinthia during the Counter-Reformation, and Hektor sold the castle in 1630. From the second quarter of the 17th century it belonged to the barons of Kronegg, whose double coat of arms dated 1688 is also above the portal, and since 1708 it has belonged to the Counts of Goëss. The castle has two tall four-storey blocks under steep roofs, a round tower and an arcaded passage. Its interior was restored in 1994, and the castle now operates as a guest house.",
   "faqs": [
     {
@@ -40,7 +40,7 @@
     },
     {
       "question": "Who owns Schloss Moosburg?",
-      "answer": "Since 1708 it has belonged to the Counts of Goëss, according to German Wikipedia."
+      "answer": "Since 1708 it has belonged to the Counts of Goëss."
     }
   ],
   "hero_image": {
@@ -63,7 +63,7 @@
     "moosburg",
     "pond"
   ],
-  "last_updated": "2026-11-07",
+  "last_updated": "2026-12-12",
   "routes": [],
   "nearby_castles": [
     "hochosterwitz-castle",
