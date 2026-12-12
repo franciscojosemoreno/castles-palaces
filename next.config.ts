@@ -99,6 +99,18 @@ const nextConfig: NextConfig = {
         destination: `/castles/${hub}`,
         statusCode: 301,
       })),
+      // Castle hotels withdrawn from the site (status "draft"): closed or sold, no longer bookable.
+      // They go to their country's castle-hotels hub.
+      ...(
+        [
+          // Château de Nieuil: hotel sold in November 2022, now private and closed (12-dic-2026).
+          ['france/chateau-de-nieuil', 'france'],
+        ] as const
+      ).map(([from, hub]) => ({
+        source: `/castles/${from}`,
+        destination: `/castle-hotels/${hub}`,
+        statusCode: 301,
+      })),
     ];
   },
 };

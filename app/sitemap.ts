@@ -29,7 +29,9 @@ const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.castles-palace
 const withDate = (date: string | null) => (date ? { lastModified: date } : {});
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const castleParams = getAllCastleParams();
+  // Only published castles: a withdrawn one ("draft") 301-redirects (see next.config.ts).
+  const publishedCastles = new Set(getPublishedCastles().map((c) => `${c.country}/${c.id}`));
+  const castleParams = getAllCastleParams().filter(({ country, castle }) => publishedCastles.has(`${country}/${castle}`));
   // A country folder without an entry in data/countries.json has no hub page (e.g. jersey: its
   // castles are listed in /castles), so its /castles/<country> URL is not part of the sitemap.
   const castleCountrySlugs = getAllCountrySlugs().filter((slug) => getCountryBySlug(slug));

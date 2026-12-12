@@ -9,31 +9,31 @@
   "country": "france",
   "region": "Anjou — Saint-Georges-sur-Loire, Pays de la Loire",
   "nearest_city": "Angers",
-  "address": "Route de Saint-Georges-sur-Loire, 49170 Saint-Georges-sur-Loire, France",
+  "address": "Lieu-dit l'Épinay, 49170 Saint-Georges-sur-Loire, France",
   "lat": 47.4,
   "lng": -0.7167,
   "unesco": false,
-  "year_built": 1750,
+  "year_built": 1650,
   "architectural_style": "Long-settled site tied to a former priory; major renovation into a hotel began in 2004 after the estate's acquisition by the Montuoro family; the spa occupies a converted 15th-century bread oven",
   "price_adult": null,
   "booking_required": false,
   "official_tickets_url": null,
   "visit_duration": "Overnight stay only",
   "best_season": "Year-round",
-  "accessibility": "27 rooms and suites are split between the 18th-century main building and renovated outbuildings in the 25-hectare park; contact the hotel directly regarding specific accessibility requirements.",
+  "accessibility": "27 rooms and suites are split between the 15th- and 17th-century main building and renovated outbuildings in the 23-hectare park; contact the hotel directly regarding specific accessibility requirements.",
   "booking_advance_days": 1,
-  "tagline": "An 18th-century Anjou estate with a spa in a surviving 15th-century bread oven — once tied to Racine's own priory benefice",
+  "tagline": "A 15th- and 17th-century Anjou estate with a spa in a surviving 15th-century bread oven — tied, according to local tradition, to Racine's priory benefice",
   "highlights": [
-    "The site's history includes a priory benefice once granted to the playwright Racine, lost after a lawsuit he did not win",
+    "According to local tradition, the playwright Racine once held the site's priory as a benefice, lost after a lawsuit he did not win",
     "A government minister, Arthur de Cumont, died at the estate in 1902",
     "Major renovation into a hotel began in 2004 after acquisition by the Montuoro family; the spa occupies a converted 15th-century bread oven"
   ],
-  "description": "The site of Château de l'Epinay has a long history: the playwright Racine received the priory as a benefice, but a lawsuit he lost cost him the position, and a minister of public instruction, Arthur de Cumont, died at the estate in 1902. Major renovation work to transform the château into a hotel began in 2004, following the estate's acquisition by the Montuoro family. After several rounds of renovation, the château opened as a bed-and-breakfast.\n\nToday its 27 rooms and suites — including a Suite Castle/Luxe in the main building and Charm/Pool Annexe rooms in the pool wing — are split between the 18th-century château and renovated outbuildings across the 25-hectare park.\n\nThe estate's documented tie to Racine's priory benefice, later lost through litigation, gives l'Epinay a specific literary footnote predating the current 18th-century building by roughly a century.\n\nThe spa's placement inside a converted 15th-century bread oven gives the estate a genuinely rare surviving structure, distinct from the main château building by several centuries.\n\nThe 2004 acquisition by the Montuoro family and the multi-stage renovation that followed reflect a relatively recent transformation of the estate from private residence to bed-and-breakfast hotel.\n\nThe château's position 20 km southwest of Angers, in Saint-Georges-sur-Loire, gives guests staying at l'Epinay easy access to both Angers and the neighboring Château le Fresne.",
-  "history": "The site of Château de l'Epinay has a long history tied to a former priory once granted to Racine as a benefice, later lost through litigation; a government minister died at the estate in 1902. Major renovation into a hotel began in 2004 after the Montuoro family acquired the estate, and the property now operates as a bed-and-breakfast. Its 27 rooms and suites are split between the 18th-century main building and renovated outbuildings across the 25-hectare park, with a spa in a converted 15th-century bread oven.",
+  "description": "The site of Château de l'Epinay has a long history: according to local tradition, the playwright Racine received the priory as a benefice, but a lawsuit he lost cost him the position, and a minister of public instruction, Arthur de Cumont, died at the estate in 1902. Major renovation work to transform the château into a hotel began in 2004, following the estate's acquisition by the Montuoro family. After several rounds of renovation, the château opened as a hotel with a restaurant and spa in 2015.\n\nToday its 27 rooms and suites — including a Suite Castle/Luxe in the main building and Charm/Pool Annexe rooms in the pool wing — are split between the 15th- and 17th-century château and renovated outbuildings across the 23-hectare park.\n\nLocal tradition ties the estate to Racine's priory benefice, later lost through litigation, giving l'Epinay a literary footnote from the 17th century.\n\nThe spa's placement inside a converted 15th-century bread oven gives the estate a genuinely rare surviving structure, distinct from the main château building by several centuries.\n\nThe 2004 acquisition by the Montuoro family and the multi-stage renovation that followed reflect a relatively recent transformation of the estate from private residence to hotel.\n\nThe château's position 20 km southwest of Angers, in Saint-Georges-sur-Loire, gives guests staying at l'Epinay easy access to both Angers and the neighboring Château le Fresne.",
+  "history": "L'Épinay, near Saint-Georges-sur-Loire in Anjou, was a fief held by prominent families from the 12th century. The estate keeps a tower dating from the 12th century and a square tower from the 15th, and the main house was built in the 15th and 17th centuries. In 2004 the Montuoro family acquired the château, and after several phases of renovation it opened as a hotel with a restaurant and spa in 2015.",
   "faqs": [
     {
       "question": "Are all the rooms at Château de l'Epinay within the historic building?",
-      "answer": "No — only some of the 27 rooms and suites are in the 18th-century main building; others are in renovated outbuildings, including the \"Pool Annexe\" category. Guests wanting the château itself should check the room category when booking."
+      "answer": "No — only some of the 27 rooms and suites are in the 15th- and 17th-century main building; others are in renovated outbuildings, including the \"Pool Annexe\" category. Guests wanting the château itself should check the room category when booking."
     },
     {
       "question": "What is the spa at Château de l'Epinay housed in?",
@@ -41,12 +41,12 @@
     },
     {
       "question": "What was the site's connection to Racine?",
-      "answer": "The playwright Racine once received the estate's priory as a benefice, but a lawsuit he lost cost him the position."
+      "answer": "According to local tradition, the playwright Racine once received the estate's priory as a benefice, but a lawsuit he lost cost him the position."
     }
   ],
   "hero_image": {
     "url": "/images/castles/chateau-de-l-epinay.webp",
-    "alt": "Château de l'Epinay, an 18th-century Anjou estate with a spa in a converted 15th-century bread oven, near Angers, France",
+    "alt": "Château de l'Epinay, a 15th- and 17th-century Anjou estate with a spa in a converted 15th-century bread oven, near Angers, France",
     "credit": "Castles & Palaces",
     "width": 1600,
     "height": 1067
@@ -55,7 +55,7 @@
   "og_image": "/images/castles/chateau-de-l-epinay.webp",
   "instagram_tag": "#chateaudelepinay",
   "meta_title": "Château de l'Epinay — An Anjou Estate Near Angers",
-  "meta_description": "Stay at Château de l'Epinay near Angers — an 18th-century Anjou estate with rooms in the main château and renovated outbuildings, and a spa in a 15th-century bread oven.",
+  "meta_description": "Stay at Château de l'Epinay near Angers — a 15th- and 17th-century Anjou estate with rooms in the main château and renovated outbuildings, and a spa in a 15th-century bread oven.",
   "tags": [
     "france",
     "anjou",
@@ -63,7 +63,7 @@
     "angers",
     "spa"
   ],
-  "last_updated": "2026-09-29",
+  "last_updated": "2026-12-12",
   "routes": [],
   "nearby_castles": [
     "chateau-le-fresne",
@@ -89,7 +89,7 @@
       "gardens"
     ],
     "non_guest_access_note": "No public day visits are advertised; the castle is mainly for hotel guests.",
-    "how_to_stay": "**Getting there:** 20 km southwest of Angers, in Saint-Georges-sur-Loire; easy access from the N23.\n\n**Rooms & rates:** 27 rooms and suites split between the 18th-century château and renovated outbuildings in the 25-hectare park, from about €185 per night.\n\n**On-site:** Pool, spa in a converted 15th-century bread oven, cinema room, billiards, L'Orangerie restaurant using permaculture produce from the estate's own garden.\n\n**Good to know:** Only a portion of the 27 rooms are in the original château — others are in renovated outbuildings, including the \"Pool Annexe\" category; guests wanting to sleep specifically in the historic building should confirm the room category when booking.\n\n**Combine with:** Château le Fresne (25 min), Angers (20 min).",
+    "how_to_stay": "**Getting there:** 20 km southwest of Angers, in Saint-Georges-sur-Loire; easy access from the N23.\n\n**Rooms & rates:** 27 rooms and suites split between the 15th- and 17th-century château and renovated outbuildings in the 23-hectare park, from about €185 per night.\n\n**On-site:** Pool, spa in a converted 15th-century bread oven, cinema room, billiards, L'Orangerie restaurant using permaculture produce from the estate's own garden.\n\n**Good to know:** Only a portion of the 27 rooms are in the original château — others are in renovated outbuildings, including the \"Pool Annexe\" category; guests wanting to sleep specifically in the historic building should confirm the room category when booking.\n\n**Combine with:** Château le Fresne (25 min), Angers (20 min).",
     "source": "user-provided",
     "sourced_date": "2026-09-29",
     "star_category": 4

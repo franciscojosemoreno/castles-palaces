@@ -7,14 +7,14 @@
   "featured": false,
   "priority_score": 24,
   "country": "france",
-  "region": "Saint-Paterne, Orne (edge of Normandy/Pays de la Loire)",
+  "region": "Saint-Paterne, Sarthe (edge of Normandy/Pays de la Loire)",
   "nearest_city": "Alençon",
-  "address": "Rue de la Mairie, 61250 Saint-Paterne, France",
+  "address": "4 Rue de la Gaieté, 72610 Saint-Paterne, France",
   "lat": 48.45,
   "lng": 0.0667,
   "unesco": false,
   "year_built": 1450,
-  "architectural_style": "A 15th-century château, long abandoned before its revival 25 years ago under Charles-Henry and Ségolène de Valbray; King Henri IV of France once spent a night here",
+  "architectural_style": "A 15th-century château, long abandoned before its revival 25 years ago under Charles-Henry and Ségolène de Valbray; according to local legend, King Henri IV of France once spent a night here",
   "price_adult": null,
   "booking_required": false,
   "official_tickets_url": null,
@@ -25,11 +25,11 @@
   "tagline": "A 15th-century château revived over three decades by the family that inherited it as an abandoned shell — with a standalone luxury cabin suite in the park",
   "highlights": [
     "A 15th-century château that had long stood abandoned before coming back to life 25 years ago",
-    "King Henri IV of France is said to have spent a night here in the 16th century; the château was once home to one of the king's mistresses",
+    "According to local legend, King Henri IV of France spent a night here, and the château was home to one of his mistresses",
     "Charles-Henry de Valbray inherited the abandoned shell in 1989, and he and his wife have spent three decades restoring it with authentic period touches and eclectic charm"
   ],
-  "description": "Château de Saint Paterne is a 15th-century château that had long stood abandoned before coming back to life 25 years ago, driven by Charles-Henry and Ségolène de Valbray. In the 16th century, King Henri IV of France is said to have spent a night here — the château was once home to one of the king's mistresses. Since Charles-Henry de Valbray inherited it in 1989, as a long-abandoned shell, he and his wife have spent three decades restoring it with authentic period touches and eclectic charm.\n\nToday its 11 rooms and suites sit within the château itself, with a chic, relaxed atmosphere, alongside \"La Datcha,\" an independent luxury suite in a larch-wood cabin in the park, with a private sauna and rooftop jacuzzi.\n\nThe château's documented abandonment before its 1989 inheritance, followed by three decades of restoration by the same family, gives Saint Paterne a specific modern revival story distinct from estates that passed continuously through inhabited ownership.\n\nThe tradition of Henri IV's overnight visit, and the château's said association with one of his mistresses, ties the property to 16th-century French royal history predating its current restored form by centuries.\n\nThe presence of \"La Datcha,\" a genuinely separate luxury cabin in the park, means one unit on the property sits entirely outside the château building, even though the large majority of rooms remain within the historic structure.\n\nThe château's position on the outskirts of Alençon, at the boundary of Normandy and Pays de la Loire, gives guests staying at Saint Paterne convenient access to both regions and the wider Loire Valley château route.",
-  "history": "Château de Saint Paterne is a 15th-century château that stood abandoned for a long time before its revival 25 years ago under Charles-Henry and Ségolène de Valbray, who inherited it in 1989. King Henri IV is said to have spent a night here in the 16th century. Its 11 rooms and suites are within the château itself, alongside \"La Datcha,\" an independent luxury suite in a wooden cabin in the park.",
+  "description": "Château de Saint Paterne is a 15th-century château that had long stood abandoned before coming back to life 25 years ago, driven by Charles-Henry and Ségolène de Valbray. According to local legend, King Henri IV of France spent a night here, and the château was home to one of his mistresses. Since Charles-Henry de Valbray inherited it in 1989, as a long-abandoned shell, he and his wife have spent three decades restoring it with authentic period touches and eclectic charm.\n\nToday its 11 rooms and suites sit within the château itself, with a chic, relaxed atmosphere, alongside \"La Datcha,\" an independent luxury suite in a larch-wood cabin in the park, with a private sauna and rooftop jacuzzi.\n\nThe château's documented abandonment before its 1989 inheritance, followed by three decades of restoration by the same family, gives Saint Paterne a specific modern revival story distinct from estates that passed continuously through inhabited ownership.\n\nThe local legend of Henri IV's overnight visit, and of the château's association with one of his mistresses, ties the property to 16th-century French royal history predating its current restored form by centuries.\n\nThe presence of \"La Datcha,\" a genuinely separate luxury cabin in the park, means one unit on the property sits entirely outside the château building, even though the large majority of rooms remain within the historic structure.\n\nThe château's position on the outskirts of Alençon, at the boundary of Normandy and Pays de la Loire, gives guests staying at Saint Paterne convenient access to both regions and the wider Loire Valley château route.",
+  "history": "Château de Saint-Paterne, near Alençon, combines Renaissance architecture with 18th-century additions. Local legend links its stones to the secret love affairs of Henri IV. The château has remained a family house: in 1989 a descendant came from his native Provence to take over the family château and give it new life, and it now receives guests.",
   "faqs": [
     {
       "question": "Are all the rooms at Château de Saint Paterne within the château?",
@@ -37,7 +37,7 @@
     },
     {
       "question": "What royal history is tied to Château de Saint Paterne?",
-      "answer": "King Henri IV of France is said to have spent a night here in the 16th century, and the château was once home to one of his mistresses."
+      "answer": "According to local legend, King Henri IV of France spent a night here, and the château was home to one of his mistresses."
     },
     {
       "question": "How long has the current family restored Château de Saint Paterne?",
@@ -63,7 +63,7 @@
     "alencon",
     "family-owned"
   ],
-  "last_updated": "2026-10-02",
+  "last_updated": "2026-12-12",
   "routes": [],
   "nearby_castles": [],
   "gyg_location_id": null,

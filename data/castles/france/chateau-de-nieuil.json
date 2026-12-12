@@ -3,7 +3,7 @@
   "name": "Château de Nieuil",
   "local_name": "Château de Nieuil",
   "type": "castle",
-  "status": "published",
+  "status": "draft",
   "featured": false,
   "priority_score": 24,
   "country": "france",
@@ -13,27 +13,27 @@
   "lat": 45.9,
   "lng": 0.5,
   "unesco": false,
-  "year_built": 1883,
-  "architectural_style": "Built on the site of an older medieval fortress on the estate of François I, of which only a tower survives; the present château was rebuilt in 1883 and has remained in the same family for generations",
+  "year_built": 1893,
+  "architectural_style": "Built on the site of an older medieval fortress on the estate of François I, of which only a tower survives; the present château was rebuilt between 1884 and 1893",
   "price_adult": null,
   "booking_required": false,
   "official_tickets_url": null,
   "visit_duration": "Overnight stay only",
   "best_season": "Year-round",
-  "accessibility": "All 10 rooms and suites are within the rebuilt 1883 château; contact the hotel directly regarding specific accessibility requirements.",
+  "accessibility": "All 10 rooms and suites are within the rebuilt late-19th-century château; contact the hotel directly regarding specific accessibility requirements.",
   "booking_advance_days": 1,
   "tagline": "A 19th-century rebuild on the site of a medieval fortress from the estate of François I — only a tower survives from the original castle",
   "highlights": [
     "Built on the site of an older medieval fortress, of which only a tower survives today, on the estate of François I",
-    "The present château was rebuilt in 1883 and has remained in the same family for generations",
-    "Operates today as a hotel with its own vegetable garden supplying the restaurant"
+    "The present château was rebuilt between 1884 and 1893 by the architect Alexandre Mignon",
+    "Operated as a hotel from 1937 until the château was sold in 2022"
   ],
-  "description": "Château de Nieuil was built on the site of an older medieval fortress on the estate of François I, of which only a tower survives today. The present château was rebuilt in 1883 and has remained in the same family for generations, now operating as a hotel with its own vegetable garden supplying the restaurant.\n\nToday its 7 rooms plus 3 suites (10 total) are individually decorated, some with garden-view balconies, all within the rebuilt 1883 château.\n\nThe survival of only a single tower from the original medieval fortress means the château guests see and stay in today is substantially an 1883 reconstruction, rather than the original castle from the era of François I.\n\nThe estate's documented royal association with François I ties Nieuil to 16th-century French royal history, even though most of the visible building dates to the much later 19th-century rebuild.\n\nThe château's continuous ownership by the same family for generations, alongside its own vegetable garden supplying the restaurant, gives Nieuil a genuinely working estate character rather than a purely commercial hotel operation.\n\nOn Booking.com the property may appear under a different name; check the address before you book.\n\nThe château's position in Nieuil, Charente, gives guests staying here access to Angoulême and the wider Charente countryside.",
-  "history": "Château de Nieuil was built on the site of an older medieval fortress on the estate of François I, of which only a tower survives. The present château was rebuilt in 1883 and has remained in the same family for generations, now operating as a hotel with 7 rooms and 3 suites, all within the rebuilt château, and its own vegetable garden supplying the restaurant.",
+  "description": "Château de Nieuil was built on the site of an older medieval fortress on the estate of François I, of which only a tower survives today. The present château was rebuilt between 1884 and 1893; it became a hotel in 1937 and was sold in 2022.\n\nToday its 7 rooms plus 3 suites (10 total) are individually decorated, some with garden-view balconies, all within the rebuilt late-19th-century château.\n\nThe survival of only a single tower from the original medieval fortress means the château guests see and stay in today is substantially a late-19th-century reconstruction, rather than the original castle from the era of François I.\n\nThe estate's documented royal association with François I ties Nieuil to 16th-century French royal history, even though most of the visible building dates to the much later 19th-century rebuild.\n\nOn Booking.com the property may appear under a different name; check the address before you book.\n\nThe château's position in Nieuil, Charente, gives guests staying here access to Angoulême and the wider Charente countryside.",
+  "history": "Château de Nieuil, in the Charente, grew from a medieval castle, and in the 16th century it served as a hunting lodge for Francis I, who counted it among his favourite hunting grounds. At the end of the 19th century Count Guillaume-Guy de Dampierre had it almost entirely rebuilt: the major works, led by the architect Alexandre Mignon, ran from 1884 to 1893 in an eclectic style between Gothic and Renaissance, and a single tower survives from the medieval château. The château became a hotel in 1937. In 2014 the main house, the tower, the façades and roofs of two stables, the kennel, the fountain, the two courtyards with their gardens, the balustrade and the moat were listed as a Historic Monument. The château was sold in 2022 and is now a private property closed to visitors.",
   "faqs": [
     {
       "question": "Is the château guests stay in today the original medieval castle?",
-      "answer": "No — only a tower survives from the original medieval fortress on the estate of François I. The present château dates to an 1883 rebuild."
+      "answer": "No — only a tower survives from the original medieval fortress on the estate of François I. The present château dates to a late-19th-century rebuild."
     },
     {
       "question": "Why does Château de Nieuil's Booking.com listing show a different name?",
@@ -41,12 +41,12 @@
     },
     {
       "question": "Are all the rooms at Château de Nieuil within the château?",
-      "answer": "Yes — all 7 rooms and 3 suites are within the rebuilt 1883 château."
+      "answer": "Yes — all 7 rooms and 3 suites are within the rebuilt late-19th-century château."
     }
   ],
   "hero_image": {
     "url": "/images/castles/chateau-de-nieuil.webp",
-    "alt": "Château de Nieuil, an 1883 rebuild on the site of a medieval fortress from the estate of François I, Nieuil, Charente, France",
+    "alt": "Château de Nieuil, a late-19th-century rebuild on the site of a medieval fortress from the estate of François I, Nieuil, Charente, France",
     "credit": "Castles & Palaces",
     "width": 1600,
     "height": 1067
@@ -55,7 +55,7 @@
   "og_image": "/images/castles/chateau-de-nieuil.webp",
   "instagram_tag": "#chateaudenieuil",
   "meta_title": "Château de Nieuil — A Family-Owned Hotel in Charente",
-  "meta_description": "Stay at Château de Nieuil in Charente — an 1883 rebuild on the site of a medieval fortress from the estate of François I, with a working vegetable garden restaurant.",
+  "meta_description": "Stay at Château de Nieuil in Charente — a late-19th-century rebuild on the site of a medieval fortress from the estate of François I, with a working vegetable garden restaurant.",
   "tags": [
     "france",
     "charente",
@@ -63,7 +63,7 @@
     "nouvelle-aquitaine",
     "family-owned"
   ],
-  "last_updated": "2026-10-04",
+  "last_updated": "2026-12-12",
   "routes": [],
   "nearby_castles": [],
   "gyg_location_id": null,
@@ -85,7 +85,7 @@
       "gardens"
     ],
     "non_guest_access_note": "No public day visits are advertised; the castle is mainly for hotel guests.",
-    "how_to_stay": "**Getting there:** In Nieuil, Charente, Nouvelle-Aquitaine.\n\n**Rooms & rates:** 7 rooms + 3 suites, all within the rebuilt 1883 château; from about €100 per night.\n\n**On-site:** Outdoor pool, restaurant sourced from the property's own vegetable garden, gardens.\n\n**Good to know:** The medieval castle that originally stood here was largely lost; only a tower survives, and the château guests see and stay in today dates to an 1883 rebuild. On Booking.com the property may appear under a different name; check the address before you book.\n\n**Combine with:** Angoulême and the Charente countryside, within driving distance.",
+    "how_to_stay": "**Getting there:** In Nieuil, Charente, Nouvelle-Aquitaine.\n\n**Rooms & rates:** 7 rooms + 3 suites, all within the rebuilt late-19th-century château; from about €100 per night.\n\n**On-site:** Outdoor pool, restaurant sourced from the property's own vegetable garden, gardens.\n\n**Good to know:** The medieval castle that originally stood here was largely lost; only a tower survives, and the château guests see and stay in today dates to a late-19th-century rebuild. On Booking.com the property may appear under a different name; check the address before you book.\n\n**Combine with:** Angoulême and the Charente countryside, within driving distance.",
     "source": "user-provided",
     "sourced_date": "2026-10-04",
     "star_category": 4
