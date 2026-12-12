@@ -1,0 +1,158 @@
+country,slug,words_available,missing
+france,chateau-d-hodebert,54,"Only listing dates (park 1944, château 2009) and 17th/18th-century construction; no builders, owners or events"
+france,chateau-d-island-vezelay,60,"Only 15th-century date and architectural transition; no builders, owners or events; rest is name clarification and seasonal operation"
+france,chateau-de-beaulieu,51,Only 18th-century construction and the 1976 purchase by the Lozay family; no builders or earlier owners
+france,chateau-de-beauvois,89,"FUENTES AGOTADAS (fase 2 Francia 1, 2026-12-12): only dating (15th vs 16th-17th c.), Louis XIII hunting and Younan 2016; no builders or owners; official site unreachable"
+france,chateau-de-belet,71,"Only 15th-century date and surviving defensive features (battlements, towers, cellars, bishop's hiding place); no builders, owners or events"
+france,chateau-de-chailly,81,"FUENTES AGOTADAS (fase 2 Francia 2, 2026-12-12): only 12th-century residence, 16th-century Renaissance transformation, 1930 classification and 1987 sale; official site down (DNS); no builders or owners"
+france,chateau-de-chambiers,61,Only 18th-century construction and the 2001 guest-house opening; no builders or owners
+france,chateau-de-damigny,60,"Only a 19th-century château and a 15th-century baker's oven; no builders, owners or events; rest is present-day B&B description"
+france,chateau-de-hommes,58,"Only 12th-century ruin and 15th-century tithe barn; no builders, owners or events; rest is estate and room description"
+france,chateau-de-la-rozelle,40,"Only an 1830 construction date and later expansion; no builders, owners or events"
+france,chateau-de-la-venerie,40,"Only that it is a former hunting lodge owned by the same family for generations; no dates, names or events"
+france,chateau-de-labro,78,"Only 16th-century (or 15th) construction, a 16th-century peak and the 2001 Rouquet purchase; no builders or earlier owners"
+france,chateau-de-lalande,58,"Only 18th/19th-century construction and the Staebell restoration; no builders, earlier owners or events"
+france,chateau-de-launay,60,"Only an 1850 building on an older moated feudal castle and a recent B&B renovation; no builders, owners or events"
+france,chateau-de-mon-pere,51,"Only a 13th-century date and an ongoing owner-led restoration; no builders, owners or events"
+france,chateau-de-noirieux,114,"FUENTES AGOTADAS (fase 2 Francia 2, 2026-12-12): only 13th-century origin, 15th-17th-century buildings, 1653 chapel altarpiece (Tréton/Gohin) and 2026 reopening; no owners or hotel opening year"
+france,chateau-de-vaugrignon,48,"Only that it is a small château south of Tours in an area of minor noble residences; no dates, builders, owners or events"
+france,chateau-des-charmes,68,Only an 1850 residence built by ironmasters on the site of a farm of the Simond convent destroyed in the Revolution; no named builders or events
+france,chateau-des-forges,60,Only a 19th-century build by Germain Bouyonnet-Belize and a later restoration by an antique dealer; no dates or events
+france,chateau-du-breuil-touraine,66,Only a c.1850 construction and a long abandonment before the current owners restored it; no builders or earlier owners
+france,chateau-la-thuiliere,46,"Only a 19th-century Tudor-style manor and a two-year transformation reopening in 2008; no builders, owners or events"
+france,chateau-le-fresne,54,"Only a 19th-century date and opening to the public in 2022; no builders, owners or events"
+france,domaine-des-thomeaux,57,"Only an 18th-century manor on the site of the medieval ""Le Grand Hôtel de Mosnes""; no builders, owners or events"
+france,ferme-du-chateau-anthenay,60,"Farm outbuilding of a château estate, with no historical facts at all; only conversion to guest rooms"
+france,les-sources-de-cheverny,80,"FUENTES AGOTADAS (fase 2 Francia 1, 2026-12-12): no reliable source found for the Château du Breuil (builders, owners, hotel opening year); official site unreachable"
+france,chateau-de-chissay,94,"Only construction for Pierre Bérard under Charles VII, stays of Charles VII and Louis XI, Renaissance courtyard and 1986 hotel conversion; no later owners or events"
+france,chateau-de-l-epinay,124,"Only Racine's benefice, the 1902 death of Arthur de Cumont and the 2004 Montuoro purchase; no builders of the 18th-century château or earlier owners"
+france,chateau-de-la-caze,114,"Without filler: 1490 build by François Alamand, vanity castle, 1936 listing and 1988 inventory; no owners after 1490 or events"
+france,chateau-de-montvillargenne,69,"FUENTES AGOTADAS (fase 2 Francia 2, 2026-12-12): Rothschild Archive and hotel site unreachable (TLS/DNS), read only via search extracts; construction date uncertain (1900 vs 1911-1913); architect Chatenay only on Wikipedia"
+france,chateau-de-nieuil,94,"Only a medieval fortress on François I's estate, one surviving tower and the 1883 rebuild; no owners' names or events"
+france,chateau-de-saint-paterne,111,"Without relative time and filler: 15th-century château, Henri IV tradition, abandonment and 1989 inheritance; no builders or earlier owners"
+france,chateau-de-vault-de-lugny,95,"FUENTES AGOTADAS (fase 2 Francia 1, 2026-12-12): Mérimée gives 14th/16th/17th c. and 1971 classement of the keep; no reliable source for owners (Toucy, Jaucourt), Louis XI razing or 1967 purchase"
+france,chateau-de-villiers-le-mahieu,114,"FUENTES AGOTADAS (fase 2 Francia 1, 2026-12-12): Mérimée gives 13th/17th c. and 1964 listing; Buffet until 1979; no reliable source for 1642 builder (Attilly), Rohan-Chabot or the hotel conversion"
+france,chateau-du-nessay,104,"FUENTES AGOTADAS (fase 2 Francia 2, 2026-12-12): only the 1880 land purchase, 1881-1882 build for Goislard de Villebresme and 2018 hotel; inventory PDF unreachable (read via search extract); no owners between 1913 and 2018; medieval-fortress claim unconfirmed"
+france,chateau-d-artigny,127,"FUENTES AGOTADAS (fase 2 Francia 1, 2026-12-12): only Coty build (1912/1919-1928), Traversac 1959, hotel 1961; no source for the earlier castle, Coty's purchase or later owners; official history page not available"
+france,chateau-de-briancon,117,"Without room types: 11th-century family, 1941 sale to La Résidence Sociale, uses, 2013 hotel; no owners between the 11th century and 1941"
+france,chateau-de-massillan,65,"FUENTES AGOTADAS (fase 2 Francia 2, 2026-12-12): only 16th-century build, Henry II/Diane de Poitiers link (1555) and 21st-century restoration; 12th/18th-century phases and 1965 hotel without source"
+france,chateau-de-pray,64,"FUENTES AGOTADAS (fase 2 Francia 2, 2026-12-12): only 13th-century stronghold, Renaissance remodelling, towers, pavilion and 16th-century glass; Geoffroy de Pray, 1244, 6th-century site and 1955 hotel without reliable source; no owners"
+france,chateau-de-villersexel,125,"Without services: three successive buildings, 1871 fire, 1882-1887 build by Danjoy; no owners' names after the Grammont family"
+france,chateau-saint-martin,120,"Without pool/tennis/spa: Roman site, Saint Martin, 1095 grant, 1150 Templars, 1935-1936 build; no owners after the Templars or after 1936"
+germany,althornitz-castle,72,Only construction by Christian von Hartig (no exact date) and the alchemists' porcelain research; no later owners or events
+germany,basthorst-castle,86,Only the 1823 build by the Schack family and the later Turmhaus; no later owners or events before the hotel
+germany,bensberg-castle,74,"Without superlatives and awards: early-18th-century hunting lodge, boarding school 1840-1997, 1997 restoration; no builder or owners"
+germany,blumenthal-castle,86,Only 13th-century documentation and the 2006 community purchase; no owners or events between the 13th century and 2006
+germany,burg-schlitz-castle,125,1824 build by Count Hans von Schlitz and the park with its follies; no owners or events after the count
+germany,colmberg-castle,125,"Teutonic Order stronghold from 1318, private hands 1880, Unbehauen 1964; no events between 1318 and 1880"
+germany,eberstein-castle,71,"Without the Michelin restaurant: 1272 founding by Otto I, Margraves of Baden from the 17th century to 2000; no events"
+germany,eckberg-castle,83,"Only membership of the three Loschwitz Elbschlösser and a mid-19th-century date; no builder, owners or events"
+germany,eyba-castle,111,"Only the 1553 build by the von Könitz brothers, survival of the Thirty Years' War and the 1997 conversion; no owners between 1553 and 1997"
+germany,gamehl-castle,64,"No date, builder or owners for the 19th-century manor; only the 2000-2008 restoration by Dagmar von Stralendorff"
+germany,gehrden-castle,79,"Only a former Benedictine convent ""over 850 years"" old and the 2008 conversion; no dates, founders or events"
+germany,grobitz-castle,77,"Only that it was a Rittergut and the current owners' restoration; no dates, builders or owners"
+germany,hugenpoet-castle,84,"Only a 17th-century moated castle on earlier fortified sites and the 1955 hotel conversion; no builders, owners or events"
+germany,klink-castle,75,Only the 1898 Loire-style build and the later Orangerie; no builder or owners
+germany,lieser-castle,100,Without the hotel-group membership: 1885-1906 build and the von Schorlemer Art Nouveau wing; no builder named and no events
+germany,mellenthin-castle,125,"1575-1580 build for Rüdiger von Nienkerken, post-war expropriation and communal use, 2001 privatisation; no named owners between 1580 and 1945"
+germany,neustadt-glewe-palace,73,"Only the 1619-1717 build and its stucco work; no builders, owners or events"
+germany,neuweier-castle,58,"No construction date, builders, owners or events documented"
+germany,podelwitz-castle,124,1487/1570/1945/1990 only; without the dining-and-events rooms it reaches ~124 words; owners between 1570 and 1945 missing
+germany,rabenstein-castle,82,"Only first documentation in 1188 and its rock setting; no builders, owners or events"
+germany,rabenstein-palace,55,"Only the 1776 build and a 2011 renovation; no builders, owners or events"
+germany,schloss-bad-neustadt,80,"Only 1767 build date, 2006/2019/2020 renovations and room split; no builder, owners or events"
+germany,schwarzenstein-castle,120,1873 Mumm build and 2004 hotel restoration only; no owners or events for 1873-2004 (~120 words max without Relais & Châteaux)
+germany,schweinsburg-castle,70,No dates at all; 'cradle of Crimmitschau' unexplained; owners and building history missing
+germany,steinburg-castle,115,"13th-c fortress, ruin, late-19th-c rebuild, 1930s, 1950s hotel; no builders or owners (~115 words)"
+germany,waldenstein-castle,50,Founding date unknown; no historical facts
+germany,weilburg-castle,75,"Only 'early 18th century' Prinzessinnenbau; no builder, owners or events for the hotel wing"
+germany,westerburg-castle,60,"Only '800 years'; no dates, builders or owners for the Harz castle"
+germany,wilkinghege-castle,95,"1550 build and 2013 remodel only; noble owners unnamed, hotel conversion date missing"
+germany,zingst-castle-nebra,70,1665 build and 2023-24 renovation only; builder and owners missing
+germany,bodenstein-castle,101,"1098, von Wintzingerode family mid-15th c to 1945, post-Thirty Years War rebuild, 1991-94 renovation; no named owners or events; 129 words without the generic district-role clause"
+italy,baccaresca-castle,70,"Only '12th century' and preserved towers/park; no builder, owners or events"
+italy,calatabiano-castle,110,1689 build for Prince Gravina Cruyllas and 18th-c castellization; no later owners or events
+italy,castel-di-luco,110,"1052 bull, Mattafellone descendants, 1133 donation; no owners or events after 1133"
+italy,castel-fragsburg,100,"1624 lodge, 14th-c ruin, Ortner family 1955; owners between 1624 and 1955 unnamed"
+italy,castel-pietraio,115,"10th/11th-c tower and 17th-18th-c farm buildings; no builders, owners or events"
+italy,castello-del-nero,110,"12th-c Del Nero, Torrigiani (Carlo and Anna Frey), early-2000s Trotta; no dates between the 12th century and the 2000s; rest is COMO, Michelin and room types"
+italy,castello-di-semivicoli,120,17th-18th-c Perticone palace and 2004/2009 Masciarelli; no events or owners in between
+italy,castello-di-spaltenna,40,Only '10th-century monastery later a castle'; rest is Michelin restaurant and services
+italy,castello-di-spessa,110,"13th-c core, Neo-Gothic restoration, Casanova 1773, Da Ponte; no owners or builders"
+italy,castello-di-velona,70,Only '12th-century records' and regional context; no owners or events
+italy,castello-di-vicarello,84,"1100, 1979 purchase, 18-year restoration, 2003 hotel; nothing between 1100 and 1979"
+italy,fosdinovo-castle,120,"1124 Erberia fief, 1317 Malaspina, seat move; nothing after the 14th century; source gives both 1124 and 'second half of the 12th century'"
+italy,giomici-castle,40,Only '11th century'; rest is restoration and room features
+italy,granarola-castle,60,"13th-c castle, Roman grain store, Morosini restoration; no dates, owners or events"
+italy,modanella-castle,40,Only 1753; rest is apartments and services
+italy,monferrato-castle,40,No dated facts or named owners; description is regional and UNESCO context
+italy,montalbano-castle,45,"Only 'roughly 1,500 years old' and convent cells; no dates, owners or events"
+italy,monterado-castle,90,"1267, Urbino, Della Rovere, 1742 Jesuits, 2005 hotel; Beauharnais sentence is wrong in the ficha (see notes), so it can't be used"
+italy,potentino-castle,120,"Bishop of Chiusi, Sienese families, 2000 Greene purchase; no dates before 2000"
+italy,proceno-castle,100,Only 1644 Cecchini ownership and the 12th-13th-c tower; no builders or events
+italy,razzano-castle,50,Only 1968 purchase from the Caligaris; no build date or events
+italy,rocca-grimalda-castle,115,"Malaspina tower, Monferrato fief to 1431, Grimaldi 250 years, 18th-c facade; no named people or events"
+italy,san-fabiano-castle,90,"867 church, 12th-c tower, 1950 Fiorentini restoration; nothing in between"
+italy,san-gaudenzio-castle,25,Only '15th century'; rest is services and decoration
+italy,san-ruffino-castle,25,"Only '17th century, 500 years'; rest is rooms and services"
+italy,schloss-korb,120,"1236, 1834 Putzer, 1877 Tessmann, 1918 Dellago; no events; ~120 words without the gourmet restaurant"
+italy,serragiumenta-castle,80,"Sangineto to 1381, Sanseverino, 16th-c residence, 1947 farm; no builders or events"
+italy,tabiano-castle,60,"Pallavicino 11th-c fortress and generic medieval conflicts; no dates, people or events"
+italy,titignano-castle,100,937 founding and 16th-17th-c palace; no owners or events after the founding
+italy,torre-della-botonta,40,Only '14th century' and the name; no owners or events
+italy,valenzano-castle,60,"Lombard watchtower, Arezzo, Ubertini 13th c; nothing after"
+italy,vigoleno-castle,115,"10th-11th-c fortress, Pallavicino/Visconti/Farnese/Scotti; no dated events; Borghi più belli is a label"
+italy,zumelle-castle,80,No dated events or named owners; text is regional context
+spain,alvarado-palace,30,"No dates, builders or owners; only location and guest reviews"
+spain,anon-de-moncayo-castle,20,No historical facts at all; only location and owners' tours
+spain,buen-amor-castle,100,"11th/15th c, 1931 listing, 1478 Fonseca legend; no owners or events after 1478"
+spain,bulbuente-castle,20,No historical facts; only owner and restoration praise
+spain,cap-rocat,20,"Only '19th-century military fortress'; rest is SLH, certification and rooms"
+spain,casa-mur-de-alujan,25,"Only '500 years' and monument listing; no builders, owners or events"
+spain,castellar-castle,115,"12th-15th-c Muslim fortress, 1434 conquest, 1963 listing, 1970s Castellar Nuevo; no owners or events after 1434"
+spain,gorraiz-castle,20,"Only '16th-century castle'; rest is hotel, golf, spa and weddings"
+spain,granadella-castle,20,"No dates, builders or owners; only location and reviews"
+spain,jarandilla-de-la-vera-castle,115,"15th-c Count of Oropesa, 1556 Charles V, 1808 French, 1966 parador; no events between 1556 and 1808"
+spain,la-torre-del-visco,15,No historical facts; Relais & Châteaux and restaurant only
+spain,llaes-castle,10,No historical facts; rental terms only
+spain,monte-la-reina-castle,10,No historical facts; wine estate only
+spain,monterrei-castle,70,"Three enclosures and list of uses; no dates, builders or owners; 2015 parador only"
+spain,son-claret-castle,20,Only '19th-century manor'; rest is Leading Hotels and grounds
+spain,son-vida-castle,70,"13th-c possessió, 16th-c name, 1961 hotel, famous guests; no owners or events"
+spain,torre-fuerte-castle,20,Only '13th-century tower'; no owners or events
+spain,valdes-salas-castle,15,No dates or owners at all
+spain,zafra-castle,126,"1241, Suárez de Figueroa, 1437-1443 build, 1441 licence, 1968 parador; no events after the build; 126 words without repeating the Feria titles"
+poland,borynia-castle,115,"18th-c build under von Schlutterbach, owner families, legend; no dates or events; rest is architecture and hotel"
+poland,brunow-castle,80,"c.1740-50 build (disputed builder), 19th-c enlargement, c.1900 remodel; no owners or events"
+poland,dobroszyce-castle,115,"Late-16th-c von Heugel, Dukes of Oleśnica, 1676 rebuild, 1745; nothing between 1745 and the post-war school"
+poland,gizycko-castle,115,"1340, Teutonic use, hunting residence, Boyen HQ, 2011 hotel; no owners or dated events between"
+poland,golub-castle,100,"1300-1311 Teutonic build, 1466, Anna Vasa 1611-1625; nothing after 1625"
+poland,karnity-castle,50,Only the 1855/1856 build and a disputed builder
+poland,karpniki-castle,115,"18th-c lodge, 1822 Prince Wilhelm, Hohenzollern retreat (hotel's own account); no later owners or events"
+poland,kliczkow-castle,90,13th-c Bolko I stronghold and owner families; no dates or events after the founding
+poland,lubliniec-castle,70,1397 record and 1638 royal visit only
+poland,staniszow-castle,60,Late-18th-c date from a hotel listing and mid-19th-c wings; no builders or owners
+poland,wasowo-castle,77,"Only 1870-72 villa by Erdmann for Hardt, Sczaniecki palace, c.1900 rebuild; nothing after 1900"
+poland,zamek-na-skale-castle,48,"Only '16th-c Renaissance residence, reshaped later'; owners and dates undocumented"
+scotland,broomhall-castle,115,"Only the 1874 build (architects, Johnstone & Drummond, Elmbank Mill) and Baronial style; nothing on later owners or when it became a hotel"
+scotland,buittle-castle,101,"Medieval outline only (Roman use, c.1170, Lords of Galloway, Balliols); nothing between the Balliols and today's owners"
+scotland,cringletie-house,125,"Only the 1666 charter, ruin by mid-19th c and Bryce's 1863 mansion; nothing between 1863 and the hotel"
+scotland,glencruitten-house,118,Only the 1897 build for Boutein and later Lorimer work; no owners after 1897 and no date for the hotel opening
+scotland,glengorm-castle,100,"Only the 1860 build (Forsyth, Kinnear & Peddie), Category B listing and recent B&B/sale news; no owners between 1860 and today"
+scotland,mansfield-castle,95,"Only an 18th-c estate, George Murray's renaming, a late-1870s mansion and the 1982 listing; no builder, architect or later owners"
+austria,kapfenstein-castle,110,"Only an 11th-c first record and the Winkler-Hermaden ownership (1918, or 1898/1916) and 1940s rebuild; nothing between"
+austria,lerchenhof-castle,70,Only the mid-19th-c Wodley wedding story and Steinwender ownership since 1880
+austria,raffelsberger-hof,60,Only the 1574 shipmaster's house and its listing; no owners or later history
+austria,seefels-castle,75,Only the 1860 build by Emanuel Herrmann and the 2001 reopening; nothing between
+austria,thalheim-castle,115,"17th-c build, wings and Prandtauer's chapel and wedding; no builders, owners or date of the hotel conversion"
+england,cave-castle,72,"only: earlier house in the 18th c., present building 1875, hotel in the 1950s; no builders, owners or who made the conversion (rest is golf/spa)"
+czech-republic,liblice-castle,120,"only builder/architect/patron (1699-1706), post-war Academy of Sciences use from 1952 and the 2007 reconstruction; no later owners before 1945, no events in the château's history"
+czech-republic,luzec-castle,97,"unconfirmed Charles IV lodge, 1919 rebuild by Brendl for Weinkauf, sanatorium, 2010-2014 hotel conversion; no dates or owners between, nothing on the sanatorium years"
+czech-republic,monty-castle,63,"builder, original use and even construction date (1901 vs 1886) unknown; only a spa-hotel description"
+czech-republic,rubezahl-marienbad-castle,109,"built 1903, owners 1920-1991, closed, 2008 purchase, 2015 reopening; no builder, architect or first owner, nothing on the owners"
+portugal,guincho-fortress,62,"only '17th-century coastal fort, hotel in the late 1990s'; no builder, date, garrison history or owners (rest is Relais/Michelin)"
+portugal,obidos-castle,75,"capture 1148, keep 1195, queens' tradition from 1282, 1755 earthquake, pousada 1951; nothing on builders, the queens, later uses or the conversion"
+portugal,ourem-castle,69,"only Count Afonso's 15th-century remodelling and palace, National Monument 1910, pousada in the hamlet; no origins, later history or conversion date"
+portugal,palmela-castle,58,"taken from the Moors in the 12th c., Order of Santiago convent, 1834 dissolution, pousada 1969-1979; no dates or builders for castle/convent, no events"
+bulgaria,ravadinovo-castle,123,"FUENTES AGOTADAS (fase 2 piloto 2026-12-12): modern build (1996-); official site gives only builder, start, stone and plan; no dated later stages or opening year"
+france,chateau-de-trigance,126,"FUENTES AGOTADAS (fase 2 Francia 1, 2026-12-12): tourism offices give 10th-c. Saint-Victor origin, 14th-15th-c. vaults, Revolution, quarry, 1960s-70s restoration; no reliable source for lords, Counts of Provence, Templars or dated mentions (1037/1056/1108)"
