@@ -1,6 +1,6 @@
 {
   "id": "calatabiano-castle",
-  "name": "Calatabiano Castle",
+  "name": "Castello di San Marco",
   "local_name": "Castello di San Marco Resort",
   "type": "castle",
   "status": "published",
@@ -9,7 +9,7 @@
   "country": "italy",
   "region": "Sicily — Calatabiano, Catania Province",
   "nearest_city": "Taormina",
-  "address": "Via Castello San Marco, 95011 Calatabiano CT, Italy",
+  "address": "Via San Marco 40, 95011 Calatabiano CT, Italy",
   "lat": 37.8667,
   "lng": 15.2167,
   "unesco": false,
@@ -28,34 +28,34 @@
     "An ideal base for Taormina without paying the resort town's peak-season prices",
     "18th-century \"castellized\" architecture, a Sicilian example of the Romantic taste for the medieval"
   ],
-  "description": "Today's Castello di San Marco was built from 1689 for Prince Ignazio Sebastiano Gravina Cruyllas, at a time when the Sicilian aristocracy was building leisure residences away from urban centers, taking advantage of Calatabiano's strategic position between Mount Etna and the Ionian Sea. The original construction responded more to a residential and agricultural logic — overseeing the surrounding wine-growing land — than to a strictly military one.\n\nIn the 18th century the property was remodeled to take on the medieval-fortress appearance it retains today: towers, battlements and a defensive profile added over the original residential structure, an architectural phenomenon called \"castellization\" that was common across 18th- and 19th-century Sicily and mainland Italy, when Romanticism gave the medieval a new aesthetic value. The estate's former winemakers' residence, today converted into luxury accommodation within the hotel complex, is a testament to the property's historical function as both a wine-producing estate and a noble residence.\n\nThe \"castellization\" of an originally residential building reflects a broader 18th- and 19th-century European fashion for retrofitting older, non-defensive structures with medieval-style towers and battlements purely for romantic aesthetic effect — meaning Calatabiano's fortress-like silhouette is a deliberate later addition rather than surviving medieval military architecture.\n\nThe estate's dual identity as both a noble residence and a working wine estate, evidenced by the former winemakers' house now converted to guest suites, gives the property an agricultural history alongside its aristocratic one.\n\nThe estate's position between Etna and the Ionian coast, plus its proximity to Taormina, gives guests an alternative base for exploring one of Sicily's most visited areas without the premium pricing of the resort town itself.",
-  "history": "Castello di San Marco was built from 1689 for Prince Ignazio Sebastiano Gravina Cruyllas as a residential and agricultural estate near Calatabiano. In the 18th century it was remodeled in a \"castellized\" style, adding towers and battlements to the originally residential structure — a Romantic-era architectural trend common across Sicily. The estate's former winemakers' house is today converted into luxury suites, and the property functions as a resort hotel between Mount Etna and the Ionian coast.",
+  "description": "Today's Castello di San Marco was built from 1689 for Prince Ignazio Sebastiano Gravina Cruyllas, at a time when the Sicilian aristocracy was building leisure residences away from urban centers, taking advantage of Calatabiano's strategic position between Mount Etna and the Ionian Sea. The original construction responded more to a residential and agricultural logic — overseeing the surrounding wine-growing land — than to a strictly military one.\n\nIn the 18th century the property was remodeled to take on the medieval-fortress appearance it retains today: towers, battlements and a defensive profile added over the original residential structure, an architectural phenomenon called \"castellization\" that was common across 18th- and 19th-century Sicily and mainland Italy, when Romanticism gave the medieval a new aesthetic value. The estate's former winemakers' residence, today converted into luxury accommodation within the hotel complex, is a testament to the property's historical function as both a wine-producing estate and a noble residence.\n\nThe \"castellization\" of an originally residential building reflects a broader 18th- and 19th-century European fashion for retrofitting older, non-defensive structures with medieval-style towers and battlements purely for romantic aesthetic effect — meaning Castello di San Marco's fortress-like silhouette is a deliberate later addition rather than surviving medieval military architecture.\n\nThe estate's dual identity as both a noble residence and a working wine estate, evidenced by the former winemakers' house now converted to guest suites, gives the property an agricultural history alongside its aristocratic one.\n\nThe estate's position between Etna and the Ionian coast, plus its proximity to Taormina, gives guests an alternative base for exploring one of Sicily's most visited areas without the premium pricing of the resort town itself.",
+  "history": "Castello San Marco was built from 1689 as a princely residence for Prince Gravina Cruyllas, Prince of Palagonia, near the Ionian coast at Calatabiano. It is a Baroque noble residence of the late 17th century rather than a fortress.",
   "faqs": [
     {
-      "question": "Are all the rooms at Calatabiano Castle within the castle tower itself?",
+      "question": "Are all the rooms at Castello di San Marco within the castle tower itself?",
       "answer": "No — the De Luxe Suites are in a historic building adjacent to the castle, the estate's former winemakers' residence, not within the castle structure itself. Other room categories are within the castle and its park."
     },
     {
-      "question": "Why is this castle called \"Calatabiano Castle\" instead of \"San Marco Castle\"?",
-      "answer": "\"San Marco\" is one of Italy's most repeated place and saint names — dozens of towns, churches and castles share it. \"Calatabiano Castle\" anchors the page to the unique Sicilian municipality where the property is located; \"Castello di San Marco\" is the hotel's own commercial name."
+      "question": "Is Castello di San Marco the medieval castle of Calatabiano?",
+      "answer": "No — Castello di San Marco is a Baroque noble residence built from 1689 near the coast at Calatabiano and now a hotel. The medieval Castello di Calatabiano is a different building, on the hill above the town."
     },
     {
-      "question": "How far is Calatabiano Castle from Taormina?",
+      "question": "How far is Castello di San Marco from Taormina?",
       "answer": "About 15 minutes by car, making it a quieter and more affordable alternative base for visiting Taormina and Mount Etna."
     }
   ],
   "hero_image": {
     "url": "/images/castles/calatabiano-castle.webp",
-    "alt": "Calatabiano Castle (Castello di San Marco), an 18th-century castellized estate between Mount Etna and the Ionian coast, Sicily, Italy",
+    "alt": "Castello di San Marco at Calatabiano, a Baroque residence of 1689 between Mount Etna and the Ionian coast, Sicily, Italy",
     "credit": "Castles & Palaces",
     "width": 1600,
     "height": 1067
   },
   "gallery": [],
   "og_image": "/images/castles/calatabiano-castle.webp",
-  "instagram_tag": "#calatabianocastle",
-  "meta_title": "Calatabiano Castle — Between Etna and the Ionian Coast",
-  "meta_description": "Stay at Calatabiano Castle near Taormina — an 18th-century castellized estate with views of Mount Etna and the Ionian Sea.",
+  "instagram_tag": "#castellosanmarco",
+  "meta_title": "Castello di San Marco — Between Etna and the Ionian Coast",
+  "meta_description": "Stay at Castello di San Marco near Taormina — a Baroque residence built in 1689, with views of Mount Etna and the Ionian Sea.",
   "tags": [
     "italy",
     "sicily",
@@ -64,7 +64,7 @@
     "etna",
     "resort"
   ],
-  "last_updated": "2026-09-21",
+  "last_updated": "2026-12-12",
   "routes": [],
   "nearby_castles": [
     "taormina-castle"

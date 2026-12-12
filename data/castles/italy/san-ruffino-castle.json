@@ -9,7 +9,7 @@
   "country": "italy",
   "region": "Tuscany — Lari, Pisa Province",
   "nearest_city": "Pisa",
-  "address": "Loc. San Ruffino, 56035 Lari PI, Italy",
+  "address": "Via San Lorenzo 6, 56035 San Ruffino, Lari PI, Italy",
   "lat": 43.5667,
   "lng": 10.5667,
   "unesco": false,
@@ -29,7 +29,7 @@
     "Outdoor pool and garden with views over the estate's park"
   ],
   "description": "Il Castello di San Ruffino is a 17th-century castle and farmhouse near Lari, with more than 500 years of history in a typically Tuscan setting. The property combines the castle building with a historic farmhouse within the same estate, offering 22 spacious, light-filled rooms and suites with views of the old manor house and the park.\n\nThe rooms are spacious and carefully decorated, some with distinctive features such as frescoed ceilings, jacuzzis, or independent sitting areas. The estate has an outdoor pool and garden.\n\nIt's worth noting that this property is distinct from \"Casa San Ruffino,\" an unrelated and smaller property in the Marche region that shares a similar name — this page refers specifically to the castle and resort in Lari, Pisa province, confirmed by its Booking.com listing (\"San Ruffino Resort\").\n\nThe estate's split between the castle building and the historic farmhouse reflects the common pattern of Tuscan agricultural estates that grew around a central fortified or noble residence, with working farm buildings added over subsequent centuries.\n\nThe surrounding Lari area and the nearby thermal spa town of Casciana Terme give guests staying at San Ruffino access to both a quiet Tuscan countryside setting and a historic wellness destination, with Pisa itself under an hour away.",
-  "history": "Il Castello di San Ruffino is a 17th-century castle and farmhouse near Lari, with more than 500 years of documented history on the site. Today it operates as a resort with 22 rooms and suites split between the castle building and the estate's historic farmhouse, some with frescoed ceilings or private jacuzzis, alongside an outdoor pool and garden.",
+  "history": "Il Castello di San Ruffino is an old castle in the hamlet of San Ruffino, in the countryside of Lari in the province of Pisa, set within a centuries-old park.",
   "faqs": [
     {
       "question": "Is this the same property as \"Casa San Ruffino\" in the Marche?",
@@ -61,10 +61,9 @@
     "tuscany",
     "castle-hotel",
     "pisa",
-    "lari",
-    "disambiguation"
+    "lari"
   ],
-  "last_updated": "2026-09-24",
+  "last_updated": "2026-12-12",
   "routes": [],
   "nearby_castles": [],
   "gyg_location_id": null,
