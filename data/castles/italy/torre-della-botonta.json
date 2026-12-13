@@ -61,7 +61,7 @@
     "albergo-diffuso",
     "sustainability"
   ],
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-13",
   "routes": [],
   "nearby_castles": [
     "cardaneto-castle"
@@ -73,7 +73,7 @@
   "hotel": {
     "is_hotel": true,
     "visitable_by_public": false,
-    "hotel_name": "Torre della Botonta di Baliani Fortunato",
+    "hotel_name": "Torre della Botonta",
     "booking_url": "https://www.kqzyfj.com/click-101853327-15734754?sid=torre-della-botonta&url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fit%2Ftorre-della-botonta-di-baliani-fortunato.html%3Faid%3D304142%26label%3Dgen173nr-10CAQoggJCDXNlYXJjaF9ldXJvcGVIM1gEaAyIAQGYATO4AQfIAQzYAQPoAQH4AQGIAgGoAgG4Atb6gtMGwAIB0gIkMTYzOGExMDYtZDFhZi00OWFiLThlYjctODUxMDQ0M2Q0MTM22AIB4AIB%26sid%3D0b0112e835f238f2582b2815fe23ffa9%26dest_id%3D1282443%26dest_type%3Dhotel%26dist%3D0%26group_adults%3D2%26group_children%3D0%26hapos%3D1%26hpos%3D1%26no_rooms%3D1%26req_adults%3D2%26req_children%3D0%26room1%3DA%252CA%26sb_price_type%3Dtotal%26sr_order%3Dpopularity%26srepoch%3D1784818113%26srpvid%3D4072681d4f270092%26type%3Dtotal%26ucfs%3D1%26",
     "price_from_night": 75,
     "currency": "EUR",
