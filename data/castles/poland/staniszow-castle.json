@@ -14,7 +14,7 @@
   "lng": 15.7417,
   "unesco": false,
   "built_label": "End of the 18th century",
-  "architectural_style": "A late-Baroque, two-storey palace of rectangular plan, dated by a hotel listing to the end of the 18th century, with two wings added in the middle of the 19th century",
+  "architectural_style": "A late-Baroque, two-storey palace of rectangular plan, dated by the heritage register to the end of the 18th century, with two wings added in the middle of the 19th century",
   "price_adult": null,
   "booking_required": false,
   "official_tickets_url": null,
@@ -23,14 +23,14 @@
   "booking_advance_days": 1,
   "tagline": "A late-Baroque palace from the end of the 18th century in the Jelenia Góra Valley, part of a palace-and-park complex recognised as a Polish Monument of History — now a hotel with an indoor pool and spa access",
   "highlights": [
-    "A late-Baroque, two-storey palace of rectangular plan, dated by a hotel listing to the end of the 18th century",
+    "A late-Baroque, two-storey palace of rectangular plan, dated by the heritage register to the end of the 18th century",
     "Two wings were added to the main building in the middle of the 19th century",
     "The palace-and-park complex at Staniszów Górny 100 is on the list of the Palaces and landscape parks of the Jelenia Góra Valley recognised as a Polish Monument of History",
     "Today a hotel with an indoor swimming pool, with unlimited spa access and a parking spot included on the rate seen",
     "Set in parkland in the Jelenia Góra Valley, with free on-site parking and electric charging"
   ],
-  "description": "Staniszów Palace is a late-Baroque, two-storey building of rectangular plan, dated by a hotel listing to the end of the 18th century. Two wings were added to the main building in the middle of the 19th century.\n\nThe palace-and-park complex at Staniszów Górny 100 is on the list of the Palaces and landscape parks of the Jelenia Góra Valley recognised as a Polish Monument of History.\n\nThe palace now operates as a hotel, with an indoor swimming pool and spa access included on the rate seen, set in parkland in the Jelenia Góra Valley.",
-  "history": "Staniszów Palace is a late-Baroque, two-storey building of rectangular plan, dated by a hotel listing to the end of the 18th century; two wings were added to the main building in the middle of the 19th century. The palace-and-park complex at Staniszów Górny 100 is on the list of the Palaces and landscape parks of the Jelenia Góra Valley recognised as a Polish Monument of History. It now operates as a hotel.",
+  "description": "Staniszów Palace is a late-Baroque, two-storey building of rectangular plan, dated by the heritage register to the end of the 18th century. Two wings were added to the main building in the middle of the 19th century.\n\nThe palace-and-park complex at Staniszów Górny 100 is on the list of the Palaces and landscape parks of the Jelenia Góra Valley recognised as a Polish Monument of History.\n\nThe palace now operates as a hotel, with an indoor swimming pool and spa access included on the rate seen, set in parkland in the Jelenia Góra Valley.",
+  "history": "Staniszów is first mentioned as a knights' village in 1395. According to the hotel's own history, the first residence here was a Renaissance manor house of the second half of the 16th century, rebuilt as a Baroque residence in 1787 on the initiative of Prince Heinrich XXXVIII Reuss; the heritage register dates the present palace to the end of the 18th century. An orangery was added in 1818, and the palace was extended with wings later in the 19th century. At the turn of the 18th and 19th centuries a landscape park was laid out around it, and in the 19th century artificial ruins were built on the nearby Grodno hill. The village, the palace and the inn belonged to the Reuss family's estate, and the palace at Staniszów Górny remained the family's seat until the end of the Second World War. After the war the family was expropriated, and the building housed in turn a children's sanatorium, a state emergency childcare service and a fire brigade training centre; post-war renovations painted over or partly destroyed Baroque panelling, floors and parquet. The palace stood empty from 1991 to 2001, when part of the palace-and-park complex was bought from the county authorities and restoration began, including the park's paths, sight lines and ponds. It opened as a hotel in 2002. The palace is in the register of monuments, and Staniszów Górny is one of the complexes of the Jelenia Góra Valley palaces and landscape parks, a Polish Monument of History.",
   "faqs": [
     {
       "question": "Is Staniszów Palace a heritage monument?",
@@ -38,7 +38,7 @@
     },
     {
       "question": "When was Staniszów Palace built?",
-      "answer": "A hotel listing dates the late-Baroque palace to the end of the 18th century, with two wings added in the middle of the 19th century."
+      "answer": "The heritage register dates the late-Baroque palace to the end of the 18th century; according to the hotel's own history it took its Baroque form in 1787, and two wings were added in the 19th century."
     }
   ],
   "hero_image": {
@@ -61,7 +61,7 @@
     "baroque",
     "monument-of-history"
   ],
-  "last_updated": "2026-10-21",
+  "last_updated": "2026-12-14",
   "routes": [],
   "nearby_castles": [
     "karpniki-castle"
