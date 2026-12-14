@@ -9,9 +9,9 @@
   "country": "france",
   "region": "Denicé, Rhône (Beaujolais, Auvergne-Rhône-Alpes)",
   "nearest_city": "Lyon",
-  "address": "Route de la Venerie, 69430 Denicé, France",
-  "lat": 46.15,
-  "lng": 4.6167,
+  "address": "Route de la Venerie, 69640 Denicé, France",
+  "lat": 46.0010,
+  "lng": 4.6713,
   "unesco": false,
   "architectural_style": "A beautifully preserved and restored former hunting lodge (\"vénerie\" refers to hunting with hounds), owned by the same family for generations",
   "price_adult": null,
@@ -28,7 +28,7 @@
     "About 40 km north of Lyon, in Beaujolais wine country"
   ],
   "description": "Château de la Venerie is a beautifully preserved and restored former hunting lodge — \"vénerie\" refers to hunting with hounds — owned by the same family for generations.\n\nToday its rooms, with private bathrooms, walk-in showers, stone fireplaces, and garden views, are all within the restored hunting lodge building, furnished with antique pieces and equipped with satellite TV and free internet.\n\nThe property's identity as a former hunting lodge, rather than a grand aristocratic château, gives la Venerie a more intimate, rustic character distinct from the larger estates found elsewhere in the region.\n\nThe family's generational ownership reflects a continuous, personal stewardship of the property rather than a recent commercial acquisition.\n\nThe château's position in Denicé, within Beaujolais wine country about 40 km north of Lyon, gives guests staying here convenient access to both the city and the region's celebrated vineyards.",
-  "history": "Château de la Venerie is a beautifully preserved and restored former hunting lodge, owned by the same family for generations, in Denicé, Beaujolais wine country. Its rooms, with stone fireplaces and antique furnishings, are all within the restored lodge building.",
+  "history": "Château de la Venerie stands in the commune of Denicé, in the Beaujolais part of the Rhône. Its name comes from vénerie, the French word for hunting with hounds. The house now operates as a bed and breakfast, with its guest rooms inside the main building.",
   "faqs": [
     {
       "question": "What does \"vénerie\" mean in Château de la Venerie's name?",
@@ -62,9 +62,14 @@
     "rhone",
     "family-owned"
   ],
-  "last_updated": "2026-10-06",
+  "last_updated": "2026-12-14",
   "routes": [],
-  "nearby_castles": [],
+  "nearby_castles": [
+    "chateau-de-la-chaize",
+    "chateau-de-pizay",
+    "chateau-des-charmes",
+    "chateau-du-moulin-a-vent"
+  ],
   "gyg_location_id": null,
   "gyg_search_query": null,
   "gyg_featured_tours": [],

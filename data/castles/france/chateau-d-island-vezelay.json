@@ -7,11 +7,11 @@
   "featured": false,
   "priority_score": 22,
   "country": "france",
-  "region": "Bourgogne-Franche-Comté — Island, Pontaubert, Yonne, between Avallon and Vézelay",
+  "region": "Bourgogne-Franche-Comté — Island, Yonne, between Avallon and Vézelay",
   "nearest_city": "Avallon",
-  "address": "1 Rue du Château, 89200 Pontaubert, France",
-  "lat": 47.53,
-  "lng": 3.87,
+  "address": "7 Rue du Château, 89200 Island, France",
+  "lat": 47.4731,
+  "lng": 3.8519,
   "unesco": false,
   "year_built": 1450,
   "architectural_style": "An authentic 15th-century château at the transition from late-medieval to early-Renaissance architecture, set in the Morvan Regional Natural Park",
@@ -28,12 +28,12 @@
     "Set within the Morvan Regional Natural Park, between Avallon and Vézelay",
     "Notable historic interior features include its great salon and ceiling"
   ],
-  "description": "Château d'Island is an authentic 15th-century château at the transition from late-medieval to early-Renaissance architecture, set in the Morvan Regional Natural Park between Avallon and Vézelay. Notable historic interior features include its great salon and ceiling.\n\nIt's worth clarifying the name: \"Island\" here refers to the French commune of Island (part of Pontaubert), not the English word for a landmass surrounded by water. Today the property offers a mix of standard doubles/twins, superior doubles, and an \"Apartment with Terrace\" in the Maison du Cocher (coachman's house) — a separate building from the main château. Rooms feature garden views and soundproofing. It is a seasonal property, typically open from May through early November.\n\nThe château's position at the architectural transition between late-medieval and early-Renaissance styles gives it a genuinely layered character, reflecting the broader shift underway across French castle-building during the 15th century.\n\nThe coincidental placename \"Island\" — a French commune name unrelated to the English word — is worth stating plainly so prospective guests understand this is a landlocked Burgundy property, not a coastal or island destination.\n\nThe château's seasonal operating schedule, closing over the winter months, distinguishes it from the many château-hotels that operate year-round.\n\nThe nearby Basilica of Vézelay, a UNESCO World Heritage Site, gives guests staying at Château d'Island easy access to one of Burgundy's most significant pilgrimage and architectural landmarks.",
-  "history": "Château d'Island is an authentic 15th-century château marking the transition from late-medieval to early-Renaissance architecture, set in Burgundy's Morvan Regional Natural Park between Avallon and Vézelay. The name refers to the French commune of Island, not the English word. Today it offers rooms in the main château and a separate coachman's house apartment, operating seasonally from May through early November.",
+  "description": "Château d'Island is an authentic 15th-century château at the transition from late-medieval to early-Renaissance architecture, set in the Morvan Regional Natural Park between Avallon and Vézelay. Notable historic interior features include its great salon and ceiling.\n\nIt's worth clarifying the name: \"Island\" here refers to the French commune of Island, not the English word for a landmass surrounded by water. Today the property offers a mix of standard doubles/twins, superior doubles, and an \"Apartment with Terrace\" in the Maison du Cocher (coachman's house) — a separate building from the main château. Rooms feature garden views and soundproofing. It is a seasonal property, typically open from May through early November.\n\nThe château's position at the architectural transition between late-medieval and early-Renaissance styles gives it a genuinely layered character, reflecting the broader shift underway across French castle-building during the 15th century.\n\nThe coincidental placename \"Island\" — a French commune name unrelated to the English word — is worth stating plainly so prospective guests understand this is a landlocked Burgundy property, not a coastal or island destination.\n\nThe château's seasonal operating schedule, closing over the winter months, distinguishes it from the many château-hotels that operate year-round.\n\nThe nearby Basilica of Vézelay, a UNESCO World Heritage Site, gives guests staying at Château d'Island easy access to one of Burgundy's most significant pilgrimage and architectural landmarks.",
+  "history": "Known in earlier centuries as the château des Chaumes, the house at Island was begun in 1448 by Guillaume de Ferrières, lord of Island and of La Chaume. In 1460 his son Jean sold woodland to the people of Pontaubert and freed his tenants at Island from mortmain in return for 500 livres and a yearly due of 5 sous per household. In 1510 his grandson Philippe de Ferrières paid homage for the estate to Philippe de Chastellux, overlord of Island. The Ferrières sold the château in 1581 to Étienne Fitzjean and his brother Georges, from a family of Avallon magistrates. A marriage then brought it to the Longueville lords of Domecy, and later to the Thomas family, with Étienne Thomas becoming lord of Island in 1695. In the late 18th century Marie Pierrette Thomas inherited the property; in 1798 she married her steward and tenant farmer, Hilaire Dorneau, who inherited it on her death and oversaw a new wing of the late 18th century, joined to the southern end of the first building and running east to west. One of his descendants, Mme Amelin, born Dorneau, left 140,000 francs to the commune and church of Island in 1892, and the Amelin family kept the château until February 1977, when it was sold to owners who restored it as a home.",
   "faqs": [
     {
       "question": "Is Château d'Island located on an actual island?",
-      "answer": "No — \"Island\" is the name of the French commune (part of Pontaubert) where the château is located, not the English word for a landmass surrounded by water. The château is inland, in Burgundy's Morvan region."
+      "answer": "No — \"Island\" is the name of the French commune where the château is located, not the English word for a landmass surrounded by water. The château is inland, in Burgundy's Morvan region."
     },
     {
       "question": "Is Château d'Island open year-round?",
@@ -65,10 +65,13 @@
     "seasonal",
     "disambiguation"
   ],
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-14",
   "routes": [],
   "nearby_castles": [
-    "chateau-de-vault-de-lugny"
+    "chateau-de-vault-de-lugny",
+    "chateau-de-saint-fargeau",
+    "chateau-de-chailly",
+    "chateau-de-tavannes"
   ],
   "gyg_location_id": null,
   "gyg_search_query": null,

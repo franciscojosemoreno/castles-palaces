@@ -9,11 +9,12 @@
   "country": "france",
   "region": "Saint-Front-de-Pradoux, Dordogne (Nouvelle-Aquitaine)",
   "nearest_city": "Périgueux",
-  "address": "La Thuilière, 24400 Saint-Front-de-Pradoux, France",
+  "address": "38 Route de Saint Martin, 24400 Saint-Front-de-Pradoux, France",
   "lat": 45.0167,
   "lng": 0.3167,
   "unesco": false,
-  "year_built": 1850,
+  "year_built": null,
+  "built_label": "Built after 1889 as a summer residence",
   "architectural_style": "A 19th-century Tudor-style manor house in the Dordogne countryside, acquired and transformed into a luxury boutique hotel over two years, reopening in 2008",
   "price_adult": null,
   "booking_required": false,
@@ -29,7 +30,7 @@
     "Just 5 rooms, each with a king-size bed and private bathroom stocked with Hermès toiletries"
   ],
   "description": "Château La Thuilière is a 19th-century Tudor-style manor house in the Dordogne countryside, acquired and transformed into a luxury boutique hotel over two years, reopening in 2008.\n\nToday its 5 rooms, each with a king-size bed and private bathroom with Hermès toiletries, are all within the manor house, some featuring original 19th-century fireplaces and park views.\n\nThe manor's Tudor-style architecture, unusual within the Dordogne's predominantly local vernacular building traditions, gives La Thuilière a distinctive English-influenced character among the region's château-hotels.\n\nThe two-year restoration culminating in the property's 2008 reopening reflects a deliberate, boutique-scale transformation rather than a rapid conversion, consistent with the property's genuinely small, 5-room format.\n\nThe château's genuinely intimate scale distinguishes La Thuilière from the larger full-service estates found elsewhere in the Dordogne, offering guests a more personal, single-building experience.\n\nThe château's position in Saint-Front-de-Pradoux gives guests staying here access to the wider Dordogne countryside and Périgueux.",
-  "history": "Château La Thuilière is a 19th-century Tudor-style manor house in the Dordogne countryside, acquired and transformed into a luxury boutique hotel over two years, reopening in 2008. Its 5 rooms, each with a king-size bed and Hermès toiletries, are all within the single historic manor building.",
+  "history": "Château La Thuilière stands at Saint-Front-de-Pradoux, in the Dordogne, on land that once belonged to the nearby Château de Bridoire. In 1889 Michel Petit bought woods and fields bordering the river Isle from the Marquis de Foucault, and on the most attractive spot he built a summer residence for his fiancée, Claire Angeline Beguerie. The result is a late 19th-century manor in a Tudor style. According to the house's own tradition, the style was inspired by the legend of Saint Front, the apostle of Périgueux, who is said to have killed a dragon that threatened the village. Some rooms keep their original 19th-century fireplaces, and breakfast is served in the old kitchen of the château.",
   "faqs": [
     {
       "question": "How many rooms does Château La Thuilière have?",
@@ -63,7 +64,7 @@
     "perigueux",
     "spa"
   ],
-  "last_updated": "2026-10-05",
+  "last_updated": "2026-12-14",
   "routes": [],
   "nearby_castles": [],
   "gyg_location_id": null,
