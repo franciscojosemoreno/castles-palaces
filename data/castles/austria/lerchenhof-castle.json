@@ -13,7 +13,7 @@
   "lat": 46.6318,
   "lng": 13.357,
   "unesco": false,
-  "built_label": "Mid-19th century, Biedermeier",
+  "built_label": "1848, Biedermeier",
   "architectural_style": "A small Biedermeier manor house of the mid-19th century in the Gail valley",
   "price_adult": null,
   "booking_required": false,
@@ -24,17 +24,17 @@
   "tagline": "A small Biedermeier manor house of the mid-19th century in the Gail valley of Carinthia, owned by the same family since 1880 and now a four-star family-run castle hotel with a restaurant, close to the Nassfeld ski area",
   "highlights": [
     "Schloss Lerchenhof is a small Biedermeier manor house of the mid-19th century in Untermöschach, near Hermagor in the Gail valley of Carinthia",
-    "According to the hotel association Schlosshotels & Herrenhäuser, it was built for the wedding of Julius Emanuel Wodley, a young mining industrialist who took over his family's ironworks in 1848",
+    "It was built in 1848 as the seat of an ironworks business and the residence of the young industrialist Julius Emanuel Wodley, according to the family's chronicle",
     "The Steinwender family has owned it since 1880, according to the Nassfeld tourist board",
     "It is a listed monument of Hermagor",
     "Today it is a four-star family-run hotel with a restaurant that serves Austrian cooking, a small wellness area and a garden with mountain views"
   ],
-  "description": "Schloss Lerchenhof is a small Biedermeier manor house of the mid-19th century in Untermöschach, near Hermagor in the Gail valley of Carinthia. According to the hotel association Schlosshotels & Herrenhäuser, it was built for the wedding of Julius Emanuel Wodley, a young mining industrialist who took over his family's ironworks in 1848, and the Steinwender family has owned it since 1880, according to the Nassfeld tourist board. Sources on its early history are limited, and the house is a listed monument of Hermagor.\n\nToday it is a four-star family-run hotel with a restaurant that serves Austrian cooking, a wellness area with a sauna and hot tub, and a garden with views of the Gailtal Alps, close to the Nassfeld ski area.",
-  "history": "Schloss Lerchenhof was built in the mid-19th century as a Biedermeier manor house near Hermagor, reportedly for the wedding of the mining industrialist Julius Emanuel Wodley, who took over his family's ironworks in 1848. The Steinwender family has owned it since 1880 and runs it today as a family hotel with a restaurant. The house is a listed monument.",
+  "description": "Schloss Lerchenhof is a small Biedermeier manor house of the mid-19th century in Untermöschach, near Hermagor in the Gail valley of Carinthia. It was built in 1848 as the seat of an ironworks business and the residence of the young industrialist Julius Emanuel Wodley, according to the family's chronicle, and the Steinwender family has owned it since 1880, according to the Nassfeld tourist board. The house has been a listed monument since 1939.\n\nToday it is a four-star family-run hotel with a restaurant that serves Austrian cooking, a wellness area with a sauna and hot tub, and a garden with views of the Gailtal Alps, close to the Nassfeld ski area.",
+  "history": "Schloss Lerchenhof, at Untermöschach near Hermagor in the Gail valley, was built in 1848 as the seat of an ironworks business and the residence of the young industrialist Julius Emanuel Wodley. In 1880 it passed, through what the family describes as an extraordinary love story, to the Steinwender family, which still owns it. The first summer visitors came in 1898 and were lodged in the large manorial rooms, which were simply furnished but adapted to their needs. In 1929 the property was divided between two sons, one of whom inherited the farm, then a model estate for horse breeding and arable farming that drew schools and agricultural courses. In 1939 the house was placed under heritage protection as Schloss Lerchenhof, recognised as the best-preserved late-classicist Biedermeier building in Carinthia. After the Guggenberg ski lift was built opposite the house in 1959, the family opened a restaurant alongside the guest rooms. The façade was thoroughly restored in 1975, the second floor was fitted out in 1980, and the courtyard around the house was redesigned in 2001.",
   "faqs": [
     {
       "question": "How old is Schloss Lerchenhof?",
-      "answer": "It is a Biedermeier manor house of the mid-19th century; according to the hotel association Schlosshotels & Herrenhäuser, it was built for the wedding of Julius Emanuel Wodley, a young mining industrialist who took over his family's ironworks in 1848."
+      "answer": "It is a Biedermeier manor house built in 1848 as the seat of an ironworks business and the residence of the young industrialist Julius Emanuel Wodley."
     },
     {
       "question": "Who runs Schloss Lerchenhof?",
@@ -61,7 +61,7 @@
     "gail-valley",
     "nassfeld"
   ],
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-14",
   "routes": [],
   "nearby_castles": [
     "mauterndorf-castle",

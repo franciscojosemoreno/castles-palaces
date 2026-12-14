@@ -9,11 +9,12 @@
   "country": "portugal",
   "region": "Setúbal Peninsula",
   "nearest_city": "Setúbal",
+  "address": "Castelo de Palmela, 2950-317 Palmela, Portugal",
   "lat": 38.5659,
   "lng": -8.9015,
   "unesco": false,
   "built_century": 12,
-  "architectural_style": "Hilltop castle taken from the Moors in the 12th century, headquarters of the Order of Santiago; the hotel occupies the Order's former convent, built within the castle walls and converted into a pousada between 1969 and 1979",
+  "architectural_style": "Hilltop castle taken from the Moors in the 12th century, headquarters of the Order of Santiago; the hotel occupies the Order's last convent, built within the castle walls and opened as a pousada in 1979 after works that followed a 1976 public tender",
   "price_adult": null,
   "booking_required": false,
   "official_tickets_url": null,
@@ -25,12 +26,12 @@
   "highlights": [
     "Taken from the Moors in the 12th century and made the headquarters of the Order of Santiago, one of Portugal's great military-religious orders",
     "The Order's convent was built inside the castle walls; religious orders were dissolved in Portugal in 1834",
-    "Converted into a pousada between 1969 and 1979, keeping its 17th-century character",
+    "Opened as a pousada in 1979, after works that followed a 1976 public tender, keeping its 17th-century character",
     "Breakfast is served in the cloisters of the former convent",
     "The castle's keep and ramparts remain a separate, publicly walkable part of the complex alongside the hotel"
   ],
-  "description": "Palmela Castle occupies a hilltop on the Setúbal Peninsula south of Lisbon, high above the Arrábida mountains and the Sado estuary — a position with views that, on clear days, reach toward the sea. The castle was taken from the Moors in the 12th century and became the headquarters of the Order of Santiago, one of the military-religious orders that played a central role in the Reconquista and in the subsequent administration of reconquered Portuguese territory. The Order built a convent inside the castle walls, a combination of military stronghold and religious house that reflected the order's dual identity as fighting knights bound by religious vows.\n\nThe Order of Santiago's convent remained in religious use for centuries, until the dissolution of Portugal's religious orders in 1834 — a sweeping 19th-century measure that emptied monastic buildings across the country and left many, including Palmela's, in search of a new purpose. That purpose arrived in the form of a pousada: the former convent was converted into a hotel between 1969 and 1979, a project that kept the building's 17th-century character rather than erasing it in favour of a purely modern interior.\n\nGuests today sleep in the former monastic cells arranged around the cloister, many with views over the surrounding Alentejo and Setúbal countryside. Breakfast served in the cloisters is among the more atmospheric ways to start a day at any of Portugal's pousadas, with the Pátio das Laranjeiras courtyard and a restaurant in the former refectory — which keeps its original pulpit — rounding out the sense of staying inside a working religious house rather than a purpose-built hotel.\n\nCrucially, the pousada occupies the convent, not the castle's military core: the keep and ramparts of Palmela Castle remain a separate, publicly accessible part of the complex, which guests can explore on foot directly from the hotel. The result is a stay that combines overnight comfort in a historic religious building with a working medieval fortress immediately next door.",
-  "history": "Palmela Castle was taken from the Moors in the 12th century and became the headquarters of the Order of Santiago, which built a convent inside the castle walls. Portugal's religious orders were dissolved in 1834, ending the convent's monastic use. The building was converted into a pousada between 1969 and 1979, a restoration that preserved its 17th-century character.",
+  "description": "Palmela Castle occupies a hilltop on the Setúbal Peninsula south of Lisbon, high above the Arrábida mountains and the Sado estuary — a position with views that, on clear days, reach toward the sea. The castle was taken from the Moors in the 12th century and became the headquarters of the Order of Santiago, one of the military-religious orders that played a central role in the Reconquista and in the subsequent administration of reconquered Portuguese territory. The Order built a convent inside the castle walls, a combination of military stronghold and religious house that reflected the order's dual identity as fighting knights bound by religious vows.\n\nThe Order of Santiago's convent remained in religious use for centuries, until the dissolution of Portugal's religious orders in 1834 — a sweeping 19th-century measure that emptied monastic buildings across the country and left many, including Palmela's, in search of a new purpose. That purpose arrived in the form of a pousada: a public tender for converting the former convent was opened in 1976, and the pousada was inaugurated in 1979, a project that kept the building's 17th-century character rather than erasing it in favour of a purely modern interior.\n\nGuests today sleep in the former monastic cells arranged around the cloister, many with views over the surrounding Alentejo and Setúbal countryside. Breakfast served in the cloisters is among the more atmospheric ways to start a day at any of Portugal's pousadas, with the Pátio das Laranjeiras courtyard and a restaurant in the former refectory — which keeps its original pulpit — rounding out the sense of staying inside a working religious house rather than a purpose-built hotel.\n\nCrucially, the pousada occupies the convent, not the castle's military core: the keep and ramparts of Palmela Castle remain a separate, publicly accessible part of the complex, which guests can explore on foot directly from the hotel. The result is a stay that combines overnight comfort in a historic religious building with a working medieval fortress immediately next door.",
+  "history": "Palmela's castle rises on a hilltop of the Setúbal Peninsula; its fortifications were raised between the 10th and 12th centuries, and inside the walls the Order of Santiago built its convent beside the church of Santiago. The friars stayed there until 1834, when Portugal's religious orders were abolished. The castle and the church were classified as National Monuments by a decree of 16 June 1910. The last convent of the Order, dating from the late 17th or 18th century, was where the friars slept, prayed, studied and ate; a public tender for its conversion into a pousada was opened in 1976, and the works continued until 1979, when the Pousada de Palmela was inaugurated. The conversion preserved much of the austere 17th-century character of the interior: the guest rooms are arranged around the old cloisters, and the former refectory of the Order of Santiago now serves as the dining room.",
   "faqs": [
     {
       "question": "Do guests stay in Palmela's medieval castle keep?",
@@ -61,7 +62,7 @@
     "convent",
     "medieval"
   ],
-  "last_updated": "2026-10-09",
+  "last_updated": "2026-12-14",
   "routes": [],
   "nearby_castles": [
     "sesimbra-castle",

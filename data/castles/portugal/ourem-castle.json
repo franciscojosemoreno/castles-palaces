@@ -9,6 +9,7 @@
   "country": "portugal",
   "region": "Centro",
   "nearest_city": "Ourém",
+  "address": "Largo João Manso - Castelos, 2490-481 Ourém, Portugal",
   "lat": 39.6431,
   "lng": -8.5916,
   "unesco": false,
@@ -30,7 +31,7 @@
     "Rooms are spread across three buildings in the old hamlet, many with valley views"
   ],
   "description": "Ourém Castle crowns a hill in central Portugal, a few kilometres from the sanctuary of Fátima, its present form owed largely to Count Afonso, the 4th Count of Ourém, who remodelled the medieval fortification in the 15th century and built a palace inside its walls — the castle is accordingly also known as the Paço dos Condes de Ourém, the palace of the Counts of Ourém. The castle has been classified a National Monument since 1910, recognising its significance among Portugal's medieval fortified sites.\n\nThe pousada that now welcomes overnight guests is not the castle itself, but the medieval hamlet at its foot: a row of small whitewashed houses joined with a 15th-century hospital of the Misericórdia, the charitable religious institution that operated hospitals across Portugal from the late medieval period onward. Restoring this hamlet rather than converting the castle's own interior gives the pousada a genuinely different character from some of Portugal's other castle-hotels — guests stay among the ordinary houses of a medieval settlement, not inside a noble household.\n\nRooms are spread across three buildings in the old hamlet, with contemporary interior lines, wooden floors and private bathrooms rather than an attempt to recreate medieval interiors; many look out over the surrounding valley, and some overlook the property's pool. The effect is a stay genuinely inside the walled medieval town — narrow streets, stone walls, and the castle itself a short walk up the hill — without claiming to be something the hamlet buildings never were.\n\nOurém's position a few kilometres from Fátima, one of the Catholic world's most visited pilgrimage sites, makes the pousada a practical base for visitors combining the sanctuary with central Portugal's castle and monastery circuit, including the Convent of Christ at nearby Tomar.",
-  "history": "Count Afonso, the 4th Count of Ourém (1402–1460), remodelled the castle in the 15th century and built a palace inside it, also known as the Paço dos Condes de Ourém. The castle has been classified a National Monument since 1910. The medieval hamlet at the foot of the castle was later restored as a pousada, joining a row of small whitewashed houses with a 15th-century hospital of the Misericórdia.",
+  "history": "The castle of Ourém crowns a hill above the town, and its most distinctive building, the Paço dos Condes, was raised within it in the 15th century by Dom Afonso, fourth Count of Ourém, who settled his court in the town around 1430 and built the palace as his official residence, with a central residential tower and two defensive towers to the south. The earthquake of 1755 left the palace and castle in ruins, and they were badly damaged again during the French invasions at the start of the 19th century. The castle, the counts' palace and their surroundings have been classified as a National Monument since 1910, under a decree of 16 June that year. The pousada is not in the castle itself but in the medieval village below it, where it occupies a former 15th-century hospital.",
   "faqs": [
     {
       "question": "Do guests at the pousada stay inside Ourém Castle?",
@@ -61,7 +62,7 @@
     "national-monument",
     "fatima"
   ],
-  "last_updated": "2026-10-10",
+  "last_updated": "2026-12-14",
   "routes": [],
   "nearby_castles": [
     "convent-of-christ-tomar"
