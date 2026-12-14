@@ -56,25 +56,16 @@ italy,san-ruffino-castle,30,"FUENTES AGOTADAS (fase 2 Italia 2, 2026-12-12): off
 italy,serragiumenta-castle,115,"FUENTES AGOTADAS (fase 2 Italia 2, 2026-12-12): official castle page only: Sangineto/Sanseverino, built 16th c. by Pietro Antonio Sanseverino, 1947 Bilotti purchase; nothing more"
 italy,titignano-castle,85,"FUENTES AGOTADAS (fase 2 Italia 1, 2026-12-12): comune page (10th c, Corsini) and Orvieto tourism itinerary (937, Orvieto vs Todi, 16th-17th c palace); official site TLS error; 1830 Corsini purchase garbled in source"
 italy,torre-della-botonta,72,"FUENTES AGOTADAS (fase 2 Italia 2, 2026-12-12): Castel San Giovanni built 1376 by Cardinal Albornoz, Normandia area, Botonta name; nothing on the tower or owners"
-spain,alvarado-palace,30,"No dates, builders or owners; only location and guest reviews"
-spain,anon-de-moncayo-castle,20,No historical facts at all; only location and owners' tours
-spain,buen-amor-castle,100,"11th/15th c, 1931 listing, 1478 Fonseca legend; no owners or events after 1478"
-spain,bulbuente-castle,20,No historical facts; only owner and restoration praise
-spain,cap-rocat,20,"Only '19th-century military fortress'; rest is SLH, certification and rooms"
-spain,casa-mur-de-alujan,25,"Only '500 years' and monument listing; no builders, owners or events"
-spain,castellar-castle,115,"12th-15th-c Muslim fortress, 1434 conquest, 1963 listing, 1970s Castellar Nuevo; no owners or events after 1434"
-spain,gorraiz-castle,20,"Only '16th-century castle'; rest is hotel, golf, spa and weddings"
-spain,granadella-castle,20,"No dates, builders or owners; only location and reviews"
-spain,jarandilla-de-la-vera-castle,115,"15th-c Count of Oropesa, 1556 Charles V, 1808 French, 1966 parador; no events between 1556 and 1808"
-spain,la-torre-del-visco,15,No historical facts; Relais & Châteaux and restaurant only
-spain,llaes-castle,10,No historical facts; rental terms only
-spain,monte-la-reina-castle,10,No historical facts; wine estate only
-spain,monterrei-castle,70,"Three enclosures and list of uses; no dates, builders or owners; 2015 parador only"
-spain,son-claret-castle,20,Only '19th-century manor'; rest is Leading Hotels and grounds
-spain,son-vida-castle,70,"13th-c possessió, 16th-c name, 1961 hotel, famous guests; no owners or events"
-spain,torre-fuerte-castle,20,Only '13th-century tower'; no owners or events
-spain,valdes-salas-castle,15,No dates or owners at all
-spain,zafra-castle,126,"1241, Suárez de Figueroa, 1437-1443 build, 1441 licence, 1968 parador; no events after the build; 126 words without repeating the Feria titles"
+spain,alvarado-palace,51,"FUENTES AGOTADAS (fase 2 España, 2026-12-14): only Junta de Castilla y León tourism description (Renaissance, three floors, corner towers); 1531 date only on a weak site; no builder or family history"
+spain,anon-de-moncayo-castle,125,"FUENTES AGOTADAS (fase 2 España, 2026-12-14): only the castle's own history page (Hospitallers 13th c. to 18th c., Mendizábal, Tarazona bishopric, 1970s auction); purchase by a named family appears only in a blog"
+spain,bulbuente-castle,116,"FUENTES AGOTADAS (fase 2 España, 2026-12-14): only the castle's own history page (12th-c. castle, 1247 exchange with Veruela, abbots' palace after 1356-1367, 1846 auction, 2012 purchase and nine-year restoration); 1301 Calcena exchange and 1920 Casa del Cura unclear; no SIPCA record (sipca.es 500); manager deliberately not named"
+spain,casa-mur-de-alujan,43,"FUENTES AGOTADAS (fase 2 España, 2026-12-14): nothing official: own site has no DNS, SIPCA returns 500; only rental listings (houses and tower); 500-year age and monument listing come only from guest reviews"
+spain,gorraiz-castle,64,"FUENTES AGOTADAS (fase 2 España, 2026-12-14): only University of Navarra dating (16th c., brick garitones); Lanzarot de Gorraiz 1558 unconfirmed; Valle de Egüés PDFs time out"
+spain,granadella-castle,88,"FUENTES AGOTADAS (fase 2 España, 2026-12-14): only Catalunya Romànica extract (1154 donation, 16 m tower; enciclopedia.cat 403) and the hotel's 12th-century claim; no Generalitat inventory record found"
+spain,la-torre-del-visco,68,"FUENTES AGOTADAS (fase 2 España, 2026-12-14): only the 1449 tower date and estate size (Relais & Châteaux) plus the owners' restoration story; no builders, owners or listing; no SIPCA record found"
+spain,llaes-castle,126,"FUENTES AGOTADAS (fase 2 España, 2026-12-14): ripollesturisme (919, 955, 961), Catalunya Romànica extract (1230) and official site; enciclopedia.cat 403; church dating conflicts (960/961, 1025 reconsecration) not used"
+spain,monte-la-reina-castle,60,"FUENTES AGOTADAS (fase 2 España, 2026-12-14): only the estate's own site (19th-c. Neo-Gothic castle, former family home); no builder, date or owner history; montelareina.es/castillo/ returns 429"
+spain,torre-fuerte-castle,81,"FUENTES AGOTADAS (fase 2 España, 2026-12-14): only the regional rural-tourism association (López de Haro c. 1200, two towers, 19 m, walls 1.70 m, Law 16/1985); no official heritage record found; torrefuerte.es now points to a clinic"
 poland,borynia-castle,115,"18th-c build under von Schlutterbach, owner families, legend; no dates or events; rest is architecture and hotel"
 poland,brunow-castle,80,"c.1740-50 build (disputed builder), 19th-c enlargement, c.1900 remodel; no owners or events"
 poland,dobroszyce-castle,115,"Late-16th-c von Heugel, Dukes of Oleśnica, 1676 rebuild, 1745; nothing between 1745 and the post-war school"

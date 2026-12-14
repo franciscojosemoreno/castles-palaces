@@ -7,13 +7,13 @@
   "featured": false,
   "priority_score": 21,
   "country": "spain",
-  "region": "Llaés, Province of Girona, Catalonia — La Garrotxa",
+  "region": "Llaés, Ripoll, Province of Girona, Catalonia — Ripollès",
   "nearest_city": "Girona",
-  "address": "Llaés, 17811 Sant Joan les Fonts, Girona, Spain",
-  "lat": 42.2333,
-  "lng": 2.4333,
+  "address": "Llaés, 08585 Ripoll, Girona, Spain",
+  "lat": 42.1546,
+  "lng": 2.2478,
   "unesco": false,
-  "architectural_style": "A historic castle in the volcanic region of La Garrotxa, restored as a whole-property rental with 8 bedrooms and 4 bathrooms",
+  "architectural_style": "A 10th-century castle in the Ripollès, protected as a Bé Cultural d'Interès Nacional, restored as a whole-property rental with 8 bedrooms and 4 bathrooms",
   "price_adult": null,
   "booking_required": false,
   "official_tickets_url": null,
@@ -21,31 +21,31 @@
   "best_season": "Year-round",
   "accessibility": "The entire castle, including 8 bedrooms and 4 bathrooms, is rented as a single unit; contact the property directly regarding specific accessibility needs.",
   "booking_advance_days": 1,
-  "tagline": "An entire medieval castle in Catalonia's volcanic Garrotxa region, rented whole for groups of 16 or more, not booked by the room",
+  "tagline": "An entire 10th-century castle in Catalonia's Ripollès district, rented whole for groups of up to 16, not booked by the room",
   "highlights": [
-    "Located in the Catalan comarca of La Garrotxa, a volcanic region known for its forests and ancient craters, popular for hiking and cycling",
+    "Located in the municipality of Ripoll, in the Catalan comarca of the Ripollès, a 10th-century castle protected as a Bé Cultural d'Interès Nacional",
     "Unlike most castle-hotels, Llaés is not booked as a traditional hotel with individual rooms — the entire castle is rented as a single house or chalet",
     "8 bedrooms, 4 bathrooms, and a fully equipped kitchen, reserved for one group at a time"
   ],
-  "description": "Castell de Llaés sits in the Catalan comarca of La Garrotxa, a volcanic region known for its forests and ancient craters, popular for hiking and cycling. Unlike most castle-hotels, Llaés is not booked as a traditional hotel with individual rooms — the entire castle, with 8 bedrooms, 4 bathrooms, and a fully equipped kitchen, is rented as a single house or chalet for one group at a time.\n\nImportant: booking Llaés means reserving the whole castle, not a single room. The property requires a minimum of 16 guests and a minimum stay of 2 nights, making it a fundamentally different kind of booking from a hotel room.\n\nThe castle's whole-property rental model, rather than per-room booking, makes Llaés specifically suited to large groups, family reunions, or destination weddings rather than individual travelers or couples.\n\nThe estate's position within La Garrotxa's volcanic landscape, a protected natural park known for hiking and cycling, gives guests staying at Llaés direct access to a distinctive geological region unlike the coastal or urban settings of most Spanish castle-hotels.\n\nThe castle's minimum-stay and minimum-guest requirements reflect its positioning as an exclusive group rental rather than a conventional overnight stay.",
-  "history": "Castell de Llaés is a historic castle in the volcanic Garrotxa region of Girona province, restored as a whole-property rental. Unlike most castle-hotels, it is booked entirely — 8 bedrooms, 4 bathrooms, and a fully equipped kitchen — for a single group of 16 or more guests, with a 2-night minimum stay.",
+  "description": "Castell de Llaés sits in the municipality of Ripoll, in the Catalan comarca of the Ripollès, a mountain area popular for hiking and cycling. Unlike most castle-hotels, Llaés is not booked as a traditional hotel with individual rooms — the entire castle, with 8 bedrooms, 4 bathrooms, and a fully equipped kitchen, is rented as a single house or chalet for one group at a time.\n\nImportant: booking Llaés means reserving the whole castle, not a single room. The castle sleeps 16 people and requires a minimum stay of 2 nights, making it a fundamentally different kind of booking from a hotel room.\n\nThe castle's whole-property rental model, rather than per-room booking, makes Llaés specifically suited to large groups, family reunions, or destination weddings rather than individual travelers or couples.\n\nThe castle's position in the Ripollès, a district rich in Romanesque heritage, gives guests staying at Llaés direct access to a rural mountain setting unlike the coastal or urban settings of most Spanish castle-hotels.\n\nThe castle's minimum-stay requirement and single-group format reflect its positioning as an exclusive group rental rather than a conventional overnight stay.",
+  "history": "Llaés castle stands on a height in the municipality of Ripoll, in the Ripollès. According to the district's tourism office, the castle appears in records from 919 and from 955 depended on the monastery of Sant Joan de les Abadesses; its church was established in April 961. The Catalunya Romànica entry adds that in 1230 the monastery pawned the rock and fortress of Llaés to the viscounts of Castellnou.\n\nThe fortification still keeps the look of a castle, with its keep, its parade ground and a religious enclosure that includes a small garden, a little cemetery and the Romanesque church of Sant Bartomeu. The castle is protected as a Bé Cultural d'Interès Nacional and, in private ownership, has been converted into a rural house for groups.",
   "faqs": [
     {
       "question": "Can I book just one room at Llaés Castle?",
-      "answer": "No — unlike most castle-hotels, the entire castle is rented as a single unit for one group. It requires a minimum of 16 guests and a 2-night minimum stay."
+      "answer": "No — unlike most castle-hotels, the entire castle is rented as a single unit for one group. It sleeps 16 people, with a 2-night minimum stay."
     },
     {
       "question": "What is Llaés Castle best suited for?",
       "answer": "Large groups, family reunions, or destination weddings — its whole-property rental model, rather than individual room booking, makes it a different kind of stay from most castle-hotels."
     },
     {
-      "question": "What is the Garrotxa region known for?",
-      "answer": "A volcanic landscape of forests and ancient craters, popular for hiking and cycling, within a protected natural park in Catalonia."
+      "question": "What is the Ripollès known for?",
+      "answer": "Its Romanesque heritage, including the monasteries of Ripoll and Sant Joan de les Abadesses, and mountain landscapes popular for hiking and cycling."
     }
   ],
   "hero_image": {
     "url": "/images/castles/llaes-castle.webp",
-    "alt": "Llaés Castle, a whole-property castle rental in the volcanic Garrotxa region, Girona province, Catalonia, Spain",
+    "alt": "Llaés Castle, a whole-property castle rental in the Ripollès, Girona province, Catalonia, Spain",
     "credit": "Castles & Palaces",
     "width": 1600,
     "height": 1067
@@ -54,19 +54,24 @@
   "og_image": "/images/castles/llaes-castle.webp",
   "instagram_tag": "#llaescastle",
   "meta_title": "Llaés Castle — A Whole-Castle Rental in Catalonia",
-  "meta_description": "Rent all of Llaés Castle in Catalonia's Garrotxa region — an 8-bedroom castle booked as a single property for groups of 16+, not by the room.",
+  "meta_description": "Rent all of Llaés Castle in Catalonia's Ripollès — an 8-bedroom castle booked as a single property for groups of up to 16, not by the room.",
   "tags": [
     "spain",
     "catalonia",
     "castle-hotel",
     "girona",
-    "garrotxa",
+    "ripolles",
     "group-rental",
     "weddings"
   ],
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-14",
   "routes": [],
-  "nearby_castles": [],
+  "nearby_castles": [
+    "cardona-castle",
+    "castell-de-tossa-de-mar",
+    "chateau-de-montsegur",
+    "montjuic-castle"
+  ],
   "gyg_location_id": null,
   "gyg_search_query": null,
   "gyg_featured_tours": [],
@@ -84,7 +89,7 @@
     "room_location": "castle",
     "amenities": ["gardens"],
     "non_guest_access_note": "No public day visits are advertised; the castle is mainly for hotel guests.",
-    "how_to_stay": "**Getting there:** In Llaés, La Garrotxa, Province of Girona, Catalonia.\n\n**Rooms & rates:** Important — this books the ENTIRE castle, not a single room. 8 bedrooms (a mix of double and single beds), minimum 16 guests, 2-night minimum stay; from about €662 per night for the whole castle.\n\n**On-site:** Garden, terrace, 24-hour reception, bicycle rental, barbecue, hiking and skiing nearby.\n\n**Good to know:** Better suited to large-group or wedding content than the individual or couple traveler — this is a whole-property rental, not a per-room booking like the rest of this catalog.\n\n**Combine with:** The volcanic Garrotxa Natural Park, right at the castle's doorstep.",
+    "how_to_stay": "**Getting there:** In Llaés, Ripoll, Province of Girona, Catalonia.\n\n**Rooms & rates:** Important — this books the ENTIRE castle, not a single room. 8 bedrooms (a mix of double and single beds), capacity 16 people, 2-night minimum stay; from about €662 per night for the whole castle.\n\n**On-site:** Garden, terrace, 24-hour reception, bicycle rental, barbecue, hiking and skiing nearby.\n\n**Good to know:** Better suited to large-group or wedding content than the individual or couple traveler — this is a whole-property rental, not a per-room booking like the rest of this catalog.\n\n**Combine with:** Ripoll and its Romanesque monastery of Santa Maria, a short drive away.",
     "source": "user-provided",
     "sourced_date": "2026-10-11"
   }

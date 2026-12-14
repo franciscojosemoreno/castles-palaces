@@ -9,11 +9,11 @@
   "country": "spain",
   "region": "Baños de Rioja, Province of La Rioja",
   "nearest_city": "Haro",
-  "address": "C. Real, s/n, 26212 Baños de Rioja, La Rioja, Spain",
+  "address": "Calle Mayor, 8, 26241 Baños de Rioja, La Rioja, Spain",
   "lat": 42.5333,
   "lng": -2.8000,
   "unesco": false,
-  "year_built": 1250,
+  "year_built": 1200,
   "architectural_style": "A fortified 13th-century tower, restored and adapted for hotel use; guest reviews confirm the authenticity of the medieval structure",
   "price_adult": null,
   "booking_required": false,
@@ -29,7 +29,7 @@
     "Close to renowned wineries such as Bodegas Muga, and a short distance from the Monasteries of Suso and Yuso (UNESCO World Heritage, birthplace of written Castilian)"
   ],
   "description": "Torre Fuerte Castle occupies a fortified 13th-century tower, restored and adapted for hotel use. Guest reviews confirm the authenticity of the structure: \"we loved discovering we were staying in a 13th-century tower, restored.\" It stands in Baños de Rioja, at the heart of La Rioja Alta, one of Spain's most prestigious wine regions, close to renowned wineries such as Bodegas Muga and a short distance from the Monasteries of Suso and Yuso, a UNESCO World Heritage site and birthplace of written Castilian.\n\nToday its rooms sit within the restored medieval tower.\n\nThe tower's documented 13th-century origins, confirmed directly by guest reviews rather than marketing copy alone, give Torre Fuerte a credibly authenticated medieval pedigree.\n\nThe property's position within La Rioja Alta, adjacent to some of Spain's most celebrated wineries, ties Torre Fuerte directly to one of the country's premier wine-tourism regions.\n\nThe proximity to the UNESCO-listed Monasteries of Suso and Yuso, recognized as the birthplace of written Castilian, gives guests staying at Torre Fuerte access to a site of foundational significance in Spanish linguistic history.",
-  "history": "Torre Fuerte Castle occupies a fortified 13th-century tower in Baños de Rioja, restored and adapted for hotel use. Guest reviews confirm the authenticity of the medieval structure. The property sits at the heart of La Rioja Alta wine region, near Bodegas Muga and the UNESCO-listed Monasteries of Suso and Yuso.",
+  "history": "According to La Rioja's rural-tourism association, the López de Haro family, in the person of Diego López III de Haro, ordered the fortress at Baños de Rioja built around 1200. It originally had two towers joined by a wall, with bastions and a moat; only this tower survives. Considered a prototype of the Gothic tower, it rises about 19 metres, its walls are 1.70 metres thick, and it is protected as historical heritage under Law 16/1985. Its restoration took five years.",
   "faqs": [
     {
       "question": "Is Torre Fuerte a genuine medieval structure?",
@@ -64,7 +64,7 @@
     "medieval",
     "unesco-nearby"
   ],
-  "last_updated": "2026-10-12",
+  "last_updated": "2026-12-14",
   "routes": [],
   "nearby_castles": [],
   "gyg_location_id": null,
