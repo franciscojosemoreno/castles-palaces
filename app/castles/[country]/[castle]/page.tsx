@@ -23,6 +23,7 @@ import { getToursVisitingCastle } from '@/lib/tours';
 import { getGuidesFeaturingCastle } from '@/lib/guides';
 import { formatMonthYear, getCastleLastModified } from '@/lib/lastmod';
 import { fillYear } from '@/lib/year';
+import { ogImage } from '@/lib/og-images';
 
 /** 1 -> "1st", 12 -> "12th", 21 -> "21st" — standard English ordinal suffix rules. */
 function ordinal(n: number): string {
@@ -59,7 +60,8 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     openGraph: {
       title,
       description,
-      images: castle.og_image ? [{ url: castle.og_image, width: 1200, height: 630 }] : [],
+      // Real file size (castle photos are mostly 1000×750), read at build time.
+      images: castle.og_image ? [ogImage(castle.og_image, castle.hero_image.alt || castle.name)] : [],
       type: 'article',
     },
     alternates: {

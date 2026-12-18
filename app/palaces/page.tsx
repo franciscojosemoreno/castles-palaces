@@ -7,13 +7,17 @@ import { renderEditorialHtml } from '@/lib/markdown';
 import {
   getPalaceDirectory, allPalaces, buildPalacesTitle, buildPalacesDescription, buildPalacesIntro, buildPalacesFaqs,
 } from '@/lib/palaces';
+import { indexOpenGraph, pageTitle } from '@/lib/seo';
+import { castleOgImage } from '@/lib/og-images';
 
 export function generateMetadata(): Metadata {
   const dir = getPalaceDirectory();
+  const palaces = allPalaces(dir);
   return {
-    title: buildPalacesTitle(dir),
+    title: pageTitle(buildPalacesTitle(dir)),
     description: buildPalacesDescription(dir),
     alternates: { canonical: '/palaces' },
+    openGraph: indexOpenGraph(castleOgImage(palaces.find((c) => c.featured) ?? palaces[0])),
   };
 }
 

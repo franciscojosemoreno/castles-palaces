@@ -5,12 +5,15 @@ import { isHotelOnly } from '@/lib/hotels';
 import CastleCard from '@/components/castle/CastleCard';
 import Link from 'next/link';
 import { getEuropeWideGuides } from '@/lib/guides';
+import { indexOpenGraph, pageTitle } from '@/lib/seo';
+import { siteOgImage } from '@/lib/og-images';
 
 export const metadata: Metadata = {
-  title: 'All Castles & Palaces in Europe',
+  title: pageTitle('All Castles & Palaces in Europe'),
   description: 'Browse our complete directory of European castles and palaces. Filter by country, type and features to find your perfect historic destination.',
   // Own URL without query: /castles?q=… serves the same page and must not be indexed as a separate URL.
   alternates: { canonical: '/castles' },
+  openGraph: indexOpenGraph(siteOgImage()),
 };
 
 export default function CastlesIndexPage() {

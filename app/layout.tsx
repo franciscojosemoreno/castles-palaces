@@ -5,6 +5,8 @@ import './globals.css';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import { getAllCastles } from '@/lib/castles';
+import { indexOpenGraph, jsonLd, ORGANIZATION_SCHEMA } from '@/lib/seo';
+import { siteOgImage } from '@/lib/og-images';
 
 const playfair = Playfair_Display({
   subsets: ['latin'],
@@ -31,11 +33,8 @@ export async function generateMetadata(): Promise<Metadata> {
     verification: {
       google: 'jA2ee_QwF3XrmJ8sTKverxCBHqAOcOgxlIEL0WrlksA',
     },
-    openGraph: {
-      siteName: 'Castles & Palaces',
-      type: 'website',
-      locale: 'en_US',
-    },
+    // Default for pages that set no openGraph of their own (e.g. /contact, /quiz): the site's first featured castle.
+    openGraph: indexOpenGraph(siteOgImage()),
   };
 }
 
@@ -57,6 +56,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </Script>
       </head>
       <body className="bg-[#fafaf8] text-[#1a1a1a] font-sans min-h-screen flex flex-col antialiased">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: jsonLd({ '@context': 'https://schema.org', ...ORGANIZATION_SCHEMA }) }}
+        />
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />

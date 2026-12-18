@@ -265,6 +265,14 @@ node scripts/generate-lastmod.mjs
   2026-12-04). An override applies only while git still reports its first date, so a real later edit
   wins by itself. After adding entries, run the script twice: the second run must change nothing.
 
+## generate-llms-txt.mjs
+
+Writes `public/llms.txt` (the plain-text site summary for AI crawlers) from the data. Runs in
+`prebuild`, right after `generate-search-index.js`. Figures: published fichas, countries with at
+least one published ficha and castle hotels (`hotel.is_hotel`), the same rules as
+`lib/site-stats.ts` on /about. Lists every castle country, castle-hotel country, tour country,
+route and guide. Commit the regenerated file with the content change.
+
 ## generate-search-index.js
 
 Generates `public/search-index.json` at build time. Runs via `npm run

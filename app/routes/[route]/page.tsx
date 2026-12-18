@@ -3,6 +3,8 @@ import Image from 'next/image';
 import type { Metadata } from 'next';
 import { getAllRoutes, getRouteBySlug } from '@/lib/routes';
 import { getCastlesByIds } from '@/lib/castles';
+import { indexOpenGraph } from '@/lib/seo';
+import { mediaOgImage } from '@/lib/og-images';
 import CastleCard from '@/components/castle/CastleCard';
 import GYGWidget from '@/components/affiliate/GYGWidget';
 import Breadcrumb from '@/components/ui/Breadcrumb';
@@ -24,6 +26,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     title: `${route.name}: The Complete Castle Route Guide`,
     description: route.tagline,
     alternates: { canonical: `/routes/${routeSlug}` },
+    openGraph: indexOpenGraph(mediaOgImage(route.hero_image)),
   };
 }
 

@@ -6,12 +6,17 @@ import { getAllCountries } from '@/lib/countries';
 import { getFeaturedTours } from '@/lib/tours';
 import CastleCard from '@/components/castle/CastleCard';
 import TourCard from '@/components/tours/TourCard';
+import { indexOpenGraph, jsonLd, ORGANIZATION_ID, SITE_URL } from '@/lib/seo';
+import { siteOgImage } from '@/lib/og-images';
 
-export const metadata: Metadata = {
-  alternates: {
-    canonical: '/',
-  },
-};
+export function generateMetadata(): Metadata {
+  return {
+    alternates: {
+      canonical: '/',
+    },
+    openGraph: indexOpenGraph(siteOgImage()),
+  };
+}
 
 export default function HomePage() {
   const featured = getFeaturedCastles(9);
@@ -24,12 +29,15 @@ export default function HomePage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
+          // No SearchAction: the site search is the ⌘K modal over /search-index.json, with no search-results URL.
+          __html: jsonLd({
             '@context': 'https://schema.org',
             '@type': 'WebSite',
+            '@id': `${SITE_URL}/#website`,
             name: 'Castles & Palaces',
-            url: 'https://www.castles-palaces.com',
+            url: SITE_URL,
             description: 'Visitor guides, tours and itineraries for historic castles and palaces across Europe.',
+            publisher: { '@id': ORGANIZATION_ID },
           }),
         }}
       />

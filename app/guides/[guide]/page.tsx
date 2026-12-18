@@ -8,6 +8,9 @@ import { fillYear } from '@/lib/year';
 import CastleCard from '@/components/castle/CastleCard';
 import GYGWidget from '@/components/affiliate/GYGWidget';
 import Breadcrumb from '@/components/ui/Breadcrumb';
+import { getGuideLastModified } from '@/lib/lastmod';
+import { ogImage } from '@/lib/og-images';
+import { jsonLd, ORGANIZATION_SCHEMA, SITE_URL } from '@/lib/seo';
 
 interface PageProps {
   params: Promise<{ guide: string }>;
@@ -31,7 +34,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     openGraph: {
       title,
       description,
-      images: [{ url: guide.hero_image.url, width: 1200, height: 630 }],
+      images: [ogImage(guide.hero_image.url, guide.hero_image.alt)],
       type: 'article',
     },
     alternates: { canonical: `/guides/${guideSlug}` },
@@ -117,9 +120,26 @@ export default async function GuidePage({ params }: PageProps) {
 
   const castles = getCastlesByIds(guide.castles);
   const relatedGuides = getAllGuides().filter((g) => g.id !== guide.id).slice(0, 3);
+  const guideUrl = `${SITE_URL}/guides/${guide.id}`;
+  const dateModified = getGuideLastModified(guide.id) ?? guide.last_updated;
+  const articleSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: fillYear(guide.title),
+    description: fillYear(guide.meta_description) ?? undefined,
+    image: guide.hero_image.url.startsWith('http') ? guide.hero_image.url : `${SITE_URL}${guide.hero_image.url}`,
+    url: guideUrl,
+    mainEntityOfPage: guideUrl,
+    ...(guide.published_date && { datePublished: guide.published_date }),
+    ...(dateModified && { dateModified }),
+    // The guides are written by the site's editorial team, so author and publisher are both the Organization.
+    author: ORGANIZATION_SCHEMA,
+    publisher: ORGANIZATION_SCHEMA,
+  };
 
   return (
     <div>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(articleSchema) }} />
       {/* Hero */}
       <div className="relative h-[400px] overflow-hidden">
         <Image

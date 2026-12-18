@@ -8,6 +8,8 @@ import {
 } from '@/lib/country-hub';
 import { renderEditorialHtml } from '@/lib/markdown';
 import { getCountryBySlug } from '@/lib/countries';
+import { indexOpenGraph, pageTitle } from '@/lib/seo';
+import { countryOgImage } from '@/lib/og-images';
 import CastleCard from '@/components/castle/CastleCard';
 import Breadcrumb from '@/components/ui/Breadcrumb';
 import { CastleHotelsCountryStructuredData } from '@/components/seo/CastleHotelsStructuredData';
@@ -27,9 +29,10 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const hotels = getHotelCastlesByCountry(country);
   return {
     // Generated from the country's hotel fichas (lib/country-hub.js).
-    title: buildHotelHubTitle(countryData.name, hotels),
+    title: pageTitle(buildHotelHubTitle(countryData.name, hotels)),
     description: buildHotelHubDescription(countryData.name, hotels),
     alternates: { canonical: `/castle-hotels/${country}` },
+    openGraph: indexOpenGraph(countryOgImage(country, hotels)),
   };
 }
 

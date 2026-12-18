@@ -3,6 +3,8 @@ import Link from 'next/link';
 import { getPublishedCastles } from '@/lib/castles';
 import { isHotelOnly } from '@/lib/hotels';
 import CastleMap from '@/components/map/CastleMap';
+import { indexOpenGraph } from '@/lib/seo';
+import { siteOgImage } from '@/lib/og-images';
 
 // Rounded down to the nearest hundred so the figure never needs a manual
 // update as the catalogue grows — same formula app/layout.tsx already uses
@@ -16,6 +18,7 @@ export async function generateMetadata(): Promise<Metadata> {
     title: { absolute: 'Castle Map of Europe: Interactive Map of Castles & Palaces' },
     description: `Interactive map of castles in Europe: explore ${castleCountDisplay} castles and palaces by country, type, UNESCO status and more.`,
     alternates: { canonical: '/map' },
+    openGraph: indexOpenGraph(siteOgImage()),
   };
 }
 

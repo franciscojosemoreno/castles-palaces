@@ -186,6 +186,9 @@ export function getAllCastleParams(): { country: string; castle: string }[] {
     const countryPath = path.join(CASTLES_DIR, country);
     const files = fs.readdirSync(countryPath).filter((f) => f.endsWith('.json'));
     for (const file of files) {
+      // Drafts get no static page (their URL already 301s in next.config.ts; the page would notFound()).
+      const castle = JSON.parse(fs.readFileSync(path.join(countryPath, file), 'utf-8')) as Castle;
+      if (castle.status !== 'published') continue;
       params.push({ country, castle: file.replace('.json', '') });
     }
   }

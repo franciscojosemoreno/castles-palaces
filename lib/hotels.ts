@@ -57,3 +57,20 @@ export function formatHotelPrice(hotel: CastleHotel): string {
   if (hotel.price_unit === 'person') return `From ${amount} / person`;
   return `From ${amount} / night`;
 }
+
+/** Display names for hotel.amenities keys — shown as pills on the hotel card and used as amenityFeature names in the Hotel JSON-LD. */
+export const AMENITY_LABELS: Record<string, string> = {
+  restaurant: 'Restaurant',
+  bar: 'Bar',
+  spa: 'Spa',
+  golf: 'Golf',
+  gardens: 'Gardens',
+  fishing: 'Fishing',
+  falconry: 'Falconry',
+  farm_stay: 'Working Farm',
+  self_catering: 'Self-Catering',
+  museum: 'Museum',
+  estate_walks: 'Estate Walks',
+  gym: 'Gym',
+  tennis: 'Tennis',
+};

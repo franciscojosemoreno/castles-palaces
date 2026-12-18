@@ -2,10 +2,13 @@ import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 import { getAllRoutes } from '@/lib/routes';
+import { indexOpenGraph } from '@/lib/seo';
+import { mediaOgImage } from '@/lib/og-images';
 
 export const metadata: Metadata = {
   title: 'Castle Routes & Itineraries in Europe',
   alternates: { canonical: '/routes' },
+  openGraph: indexOpenGraph(mediaOgImage(getAllRoutes()[0]?.hero_image)),
   description: 'Explore curated castle routes across Europe — from the Loire Valley châteaux to the Scottish Highlands. Multi-day itineraries with maps and tour options.',
 };
 

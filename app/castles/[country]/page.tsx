@@ -4,6 +4,8 @@ import Link from 'next/link';
 import type { Metadata } from 'next';
 import { getCastlesByCountry, getAllCountrySlugs } from '@/lib/castles';
 import { getCountryBySlug } from '@/lib/countries';
+import { indexOpenGraph, pageTitle } from '@/lib/seo';
+import { countryOgImage, mediaOgImage } from '@/lib/og-images';
 import { isHotelOnly } from '@/lib/hotels';
 import { getCastleAreaGroups } from '@/lib/castle-areas';
 import {
@@ -37,9 +39,10 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const description = countryData.seo_description_override
     ?? (generated ? buildHubDescription(countryData.name, castles) : countryData.description.slice(0, 160));
   return {
-    title,
+    title: pageTitle(title),
     description,
     alternates: { canonical: `/castles/${country}` },
+    openGraph: indexOpenGraph(countryOgImage(country, castles) ?? mediaOgImage(countryData.hero_image)),
   };
 }
 

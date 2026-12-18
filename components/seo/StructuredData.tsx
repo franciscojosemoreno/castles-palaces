@@ -3,6 +3,8 @@ import { priceRangeLabel } from '@/lib/entry-price';
 import countryCodes from '@/lib/country-codes.json';
 import { getCastleLastModified } from '@/lib/lastmod';
 import { stripMarkdown } from '@/lib/inline-markdown';
+import { AMENITY_LABELS, getCurrencySymbol } from '@/lib/hotels';
+import { jsonLd } from '@/lib/seo';
 
 interface StructuredDataProps {
   castle: Castle;
@@ -18,6 +20,20 @@ function getCountryCode(country: string): string {
   const code = COUNTRY_CODES[country];
   if (!code) throw new Error(`Missing ISO country code for: ${country}`);
   return code;
+}
+
+/** "From €237 per night" (or per person / whole property), from the hotel's own Booking.com rate; null without a price. */
+function hotelPriceRange(hotel: NonNullable<Castle['hotel']>): string | null {
+  if (hotel.price_from_night == null) return null;
+  const amount = `${getCurrencySymbol(hotel.currency)}${hotel.price_from_night}`;
+  if (hotel.price_unit === 'property') return `From ${amount} for the whole property`;
+  if (hotel.price_unit === 'person') return `From ${amount} per person`;
+  return `From ${amount} per night`;
+}
+
+function amenityName(key: string): string {
+  const label = AMENITY_LABELS[key] ?? key.replace(/_/g, ' ');
+  return label.charAt(0).toUpperCase() + label.slice(1);
 }
 
 export default function StructuredData({ castle, url }: StructuredDataProps) {
@@ -79,6 +95,33 @@ export default function StructuredData({ castle, url }: StructuredDataProps) {
 
   const schemas: object[] = [touristAttraction, breadcrumb];
 
+  // Castle hotels also get a Hotel (LodgingBusiness) node. No aggregateRating: the site has no reviews of its own.
+  const hotel = castle.hotel;
+  if (hotel?.is_hotel) {
+    const priceRange = hotelPriceRange(hotel);
+    schemas.push({
+      '@context': 'https://schema.org',
+      '@type': 'Hotel',
+      '@id': `${fullUrl}#hotel`,
+      name: hotel.hotel_name || castle.name,
+      url: fullUrl,
+      image: absoluteImage,
+      address: touristAttraction.address,
+      geo: touristAttraction.geo,
+      ...(priceRange && { priceRange }),
+      ...(hotel.amenities?.length && {
+        amenityFeature: hotel.amenities.map((a) => ({
+          '@type': 'LocationFeatureSpecification',
+          name: amenityName(a),
+          value: true,
+        })),
+      }),
+      ...(hotel.star_category && {
+        starRating: { '@type': 'Rating', ratingValue: hotel.star_category },
+      }),
+    });
+  }
+
   if (castle.faqs && castle.faqs.length > 0) {
     schemas.push({
       '@context': 'https://schema.org',
@@ -97,7 +140,7 @@ export default function StructuredData({ castle, url }: StructuredDataProps) {
         <script
           key={i}
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+          dangerouslySetInnerHTML={{ __html: jsonLd(schema) }}
         />
       ))}
     </>

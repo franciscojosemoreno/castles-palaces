@@ -2,10 +2,13 @@ import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 import { getAllGuides } from '@/lib/guides';
+import { indexOpenGraph } from '@/lib/seo';
+import { mediaOgImage } from '@/lib/og-images';
 
 export const metadata: Metadata = {
   title: 'Castle Travel Guides',
   alternates: { canonical: '/guides' },
+  openGraph: indexOpenGraph(mediaOgImage(getAllGuides()[0]?.hero_image)),
   description:
     'In-depth travel guides to Europe\'s most iconic castles and palace regions — best-of lists, itineraries and practical advice.',
 };
@@ -19,7 +22,7 @@ export default function GuidesPage() {
         <p className="text-[#c9a84c] font-medium text-sm uppercase tracking-wider mb-1">Editorial</p>
         <h1 className="font-serif text-4xl font-bold text-[#1761a0] mb-3">Travel Guides</h1>
         <p className="text-stone-600 text-lg max-w-2xl">
-          Best-of lists, itineraries and practical guides to Europe's castle regions — written for travellers who want more than a Wikipedia summary.
+          Best-of lists, itineraries and practical guides to Europe&apos;s castle regions — written for travellers who want more than a Wikipedia summary.
         </p>
       </div>
 

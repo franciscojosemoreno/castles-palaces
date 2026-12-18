@@ -3,6 +3,8 @@ import Image from 'next/image';
 import type { Metadata } from 'next';
 import { getToursByCountry, getAllTourCountrySlugs } from '@/lib/tours';
 import { getCountryBySlug } from '@/lib/countries';
+import { indexOpenGraph } from '@/lib/seo';
+import { mediaOgImage } from '@/lib/og-images';
 import TourCard from '@/components/tours/TourCard';
 import Breadcrumb from '@/components/ui/Breadcrumb';
 
@@ -17,11 +19,14 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { country } = await params;
   const countryData = getCountryBySlug(country);
+  const tours = getToursByCountry(country);
   const name = countryData?.name ?? country.replace(/-/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
   return {
-    title: `Castle Tours from ${name} | Castles & Palaces`,
+    // The layout's title template adds "— Castles & Palaces"; no brand suffix here.
+    title: `Castle Tours from ${name}`,
     description: `Browse the best guided castle tours departing from ${name}. Multi-castle day trips with verified reviews and transparent pricing.`,
     alternates: { canonical: `/tours/${country}` },
+    openGraph: indexOpenGraph(mediaOgImage((tours.find((t) => t.featured) ?? tours[0])?.hero_image ?? countryData?.hero_image)),
   };
 }
 

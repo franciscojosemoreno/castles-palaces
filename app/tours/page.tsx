@@ -1,6 +1,8 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { getAllTours, getAllTourCountrySlugs } from '@/lib/tours';
+import { getAllTours, getAllTourCountrySlugs, getFeaturedTours } from '@/lib/tours';
+import { indexOpenGraph } from '@/lib/seo';
+import { mediaOgImage } from '@/lib/og-images';
 import { getCountryBySlug } from '@/lib/countries';
 import TourCard from '@/components/tours/TourCard';
 
@@ -19,6 +21,7 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     title: `Castle Tours & Day Trips in Europe: ${tourCount} Tours`,
     alternates: { canonical: '/tours' },
+    openGraph: indexOpenGraph(mediaOgImage((getFeaturedTours(1)[0] ?? getAllTours()[0])?.hero_image)),
     description: `${tourCount} castle tours and day trips in ${countryCount} European countries: multi-castle excursions, guided visits and entry tickets, with prices in euros from GetYourGuide.`,
   };
 }

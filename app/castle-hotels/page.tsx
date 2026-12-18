@@ -1,14 +1,18 @@
 import type { Metadata } from 'next';
-import { getHotelCountrySummaries } from '@/lib/hotel-directory';
+import { getHotelCountrySummaries, getHotelCastles } from '@/lib/hotel-directory';
+import { indexOpenGraph, pageTitle } from '@/lib/seo';
+import { castleOgImage } from '@/lib/og-images';
 import HotelCountryCard from '@/components/castle/HotelCountryCard';
 import { CastleHotelsIndexStructuredData } from '@/components/seo/CastleHotelsStructuredData';
 
 export function generateMetadata(): Metadata {
   const total = getHotelCountrySummaries().reduce((sum, c) => sum + c.count, 0);
+  const hotels = getHotelCastles();
   return {
-    title: `Castle Hotels in Europe: Sleep in ${total}+ Historic Castles & Palaces`,
+    title: pageTitle(`Castle Hotels in Europe: Sleep in ${total}+ Historic Castles & Palaces`),
     description: `Spend the night inside a real castle. Browse ${total}+ historic castles and palaces across Europe that take overnight guests, from working wine estates to Renaissance towers.`,
     alternates: { canonical: '/castle-hotels' },
+    openGraph: indexOpenGraph(castleOgImage(hotels.find((c) => c.featured) ?? hotels[0])),
   };
 }
 

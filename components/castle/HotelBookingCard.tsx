@@ -1,25 +1,9 @@
 import type { CastleHotel } from '@/types';
-import { getCurrencySymbol } from '@/lib/hotels';
+import { getCurrencySymbol, AMENITY_LABELS } from '@/lib/hotels';
 
 interface Props {
   hotel: CastleHotel;
 }
-
-const AMENITY_LABELS: Record<string, string> = {
-  restaurant: 'Restaurant',
-  bar: 'Bar',
-  spa: 'Spa',
-  golf: 'Golf',
-  gardens: 'Gardens',
-  fishing: 'Fishing',
-  falconry: 'Falconry',
-  farm_stay: 'Working Farm',
-  self_catering: 'Self-Catering',
-  museum: 'Museum',
-  estate_walks: 'Estate Walks',
-  gym: 'Gym',
-  tennis: 'Tennis',
-};
 
 const ROOM_LOCATION_LABELS: Record<NonNullable<CastleHotel['room_location']>, string> = {
   castle: 'Rooms are within the historic castle building itself',
@@ -94,7 +78,7 @@ export default function HotelBookingCard({ hotel }: Props) {
       <p className="text-xs text-stone-400 text-center">
         {hotel.booking_paused
           ? 'This listing is temporarily not accepting reservations on Booking.com — check back soon'
-          : 'Booked via Booking.com · Cancellation terms vary by rate'}
+          : 'Booked via Booking.com · We may earn a commission at no extra cost to you · Cancellation terms vary by rate'}
       </p>
       {hotel.visitable_by_public && (
         <p className="text-xs text-stone-500 text-center mt-3 pt-3 border-t border-stone-100">

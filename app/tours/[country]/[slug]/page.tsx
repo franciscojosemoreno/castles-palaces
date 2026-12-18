@@ -3,6 +3,8 @@ import Link from 'next/link';
 import { getAllTourParams, getTourBySlug } from '@/lib/tours';
 import { getPublishedCastleCountryById } from '@/lib/castles';
 import { fillYear } from '@/lib/year';
+import { pageTitle } from '@/lib/seo';
+import { ogImage } from '@/lib/og-images';
 import { getCountryBySlug } from '@/lib/countries';
 import { notFound } from 'next/navigation';
 import Breadcrumb from '@/components/ui/Breadcrumb';
@@ -34,7 +36,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const title = fillYear(tour.meta.title);
   const description = fillYear(tour.meta.description);
   return {
-    title,
+    // pageTitle drops a "| Castles & Palaces" written into the tour data: the layout template adds the brand.
+    title: pageTitle(title),
     description,
     alternates: {
       canonical: `/tours/${country}/${slug}`,
@@ -42,7 +45,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     openGraph: {
       title,
       description,
-      images: tour.hero_image?.url ? [{ url: tour.hero_image.url }] : [],
+      images: tour.hero_image?.url ? [ogImage(tour.hero_image.url, tour.hero_image.alt)] : [],
       type: 'article',
     },
   };
