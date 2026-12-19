@@ -40,13 +40,10 @@ const toursDir = path.join(root, 'data/tours');
 const tourCountries = subdirs(toursDir).filter((c) => listJson(path.join(toursDir, c)).length > 0);
 const tourCount = tourCountries.reduce((n, c) => n + listJson(path.join(toursDir, c)).length, 0);
 const routes = listJson(path.join(root, 'data/routes')).sort((a, b) => a.name.localeCompare(b.name));
-const guides = listJson(path.join(root, 'data/guides')).sort((a, b) => a.title.localeCompare(b.title));
 
 const fmt = (n) => n.toLocaleString('en-US');
 const byName = (a, b) => nameOf(a).localeCompare(nameOf(b));
 const countryCount = castlesByCountry.size;
-const year = String(new Date().getFullYear());
-const fillYear = (s) => s.replace(/\{YEAR\}/g, year);
 
 const lines = [
   '# Castles & Palaces',
@@ -68,7 +65,6 @@ const lines = [
   `- Castle hotels: ${SITE}/castle-hotels`,
   `- Castle tours: ${SITE}/tours`,
   `- Castle routes: ${SITE}/routes`,
-  `- Travel guides: ${SITE}/guides`,
   `- Interactive map: ${SITE}/map`,
   `- About: ${SITE}/about`,
   '',
@@ -89,10 +85,6 @@ const lines = [
   '## Routes',
   '',
   ...routes.map((r) => `- ${r.name}: ${SITE}/routes/${r.id}`),
-  '',
-  '## Guides',
-  '',
-  ...guides.map((g) => `- ${fillYear(g.title)}: ${SITE}/guides/${g.id}`),
   '',
   '## Affiliate partners',
   '',

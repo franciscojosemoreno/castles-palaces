@@ -13,6 +13,7 @@
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
+import { createRequire } from 'module';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -28,9 +29,9 @@ const UK_LIKE_COUNTRIES = new Set(['england', 'scotland', 'wales', 'northern-ire
 // ---------------------------------------------------------------------------
 // FIELD SCOPE — only what a visitor actually sees rendered on the page.
 // ---------------------------------------------------------------------------
-// `{year}` in a meta title/description is replaced by the build year when the page is rendered (lib/year.ts),
-// so the lint reads the text as it will be published.
-const fillYear = (v) => (typeof v === 'string' ? v.replace(/\{year\}/g, String(new Date().getFullYear())) : v);
+// `{year}` in a meta title/description is replaced by the guide year when the page is rendered (lib/year.js:
+// the build year, or the next year from 1 December), so the lint reads the text as it will be published.
+const { fillYear } = createRequire(import.meta.url)('../lib/year.js');
 
 function castleFields(d) {
   const out = [];

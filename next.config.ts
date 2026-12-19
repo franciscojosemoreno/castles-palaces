@@ -111,6 +111,19 @@ const nextConfig: NextConfig = {
         destination: `/castle-hotels/${hub}`,
         statusCode: 301,
       })),
+      // Travel guides retired (18-dic-2026); data kept in _archive/guides. Each goes to the page that
+      // covers the same ground: the country hub, the Loire route or the castle directory.
+      ...(
+        [
+          ['/guides', '/castles'],
+          ['/guides/best-castles-in-france', '/castles/france'],
+          ['/guides/best-castles-in-germany', '/castles/germany'],
+          ['/guides/best-castles-in-scotland', '/castles/scotland'],
+          ['/guides/best-castles-in-spain', '/castles/spain'],
+          ['/guides/loire-valley-3-day-itinerary', '/routes/loire-valley-castles'],
+          ['/guides/most-visited-castles-europe', '/castles'],
+        ] as const
+      ).map(([source, destination]) => ({ source, destination, statusCode: 301 })),
     ];
   },
 };

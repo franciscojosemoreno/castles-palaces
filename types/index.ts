@@ -187,22 +187,6 @@ export interface Route {
   gyg_search_query?: string;
 }
 
-export interface Guide {
-  id: string;
-  title: string;
-  meta_title?: string;
-  meta_description?: string;
-  hero_image: MediaItem;
-  thumbnail_image?: MediaItem;
-  country?: string;
-  route?: string;
-  castles: string[];
-  content: string;
-  published_date: string;
-  last_updated: string;
-  tags?: string[];
-}
-
 export interface CountryStats {
   total: number;
   featured: number;

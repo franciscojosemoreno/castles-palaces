@@ -20,9 +20,8 @@ import { inlineText } from '@/components/ui/InlineText';
 import { hasInlineMarkdown } from '@/lib/inline-markdown';
 import { resolveInternalLink } from '@/lib/internal-links';
 import { getToursVisitingCastle } from '@/lib/tours';
-import { getGuidesFeaturingCastle } from '@/lib/guides';
 import { formatMonthYear, getCastleLastModified } from '@/lib/lastmod';
-import { fillYear } from '@/lib/year';
+import { fillYear, guideYear } from '@/lib/year';
 import { ogImage } from '@/lib/og-images';
 
 /** 1 -> "1st", 12 -> "12th", 21 -> "21st" — standard English ordinal suffix rules. */
@@ -50,7 +49,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const castle = getCastleBySlug(country, castleSlug);
   if (!castle) return {};
 
-  const year = new Date().getFullYear();
+  const year = guideYear();
   const title = fillYear(castle.meta_title) ?? `${castle.name}: Tickets, Tours & Visitor Guide ${year}`;
   const description = fillYear(castle.meta_description) ?? `Plan your visit to ${castle.name}. Book tickets, guided tours and get insider tips for visiting this incredible historic site.`;
 
@@ -83,7 +82,6 @@ export default async function CastlePage({ params }: PageProps) {
   const nearby = getNearbyCastles(castle, 4).filter((n) => !nearbyHotelIds.has(n.castle.id));
   const moreInCountry = getMoreCastlesInCountry(castle);
   const visitingTours = getToursVisitingCastle(castle.id);
-  const featuredInGuides = getGuidesFeaturingCastle(castle.id);
   // Same date as the sitemap <lastmod> and the JSON-LD dateModified (last git commit that touched this ficha).
   const lastModified = getCastleLastModified(country, castleSlug, castle.last_updated);
   const countryLabel = country.charAt(0).toUpperCase() + country.slice(1).replace('-', ' ');
@@ -356,21 +354,6 @@ export default async function CastlePage({ params }: PageProps) {
                   ))}
                 </ul>
               </section>
-            )}
-
-            {/* Guides that list this castle (max 2): plain internal links */}
-            {featuredInGuides.length > 0 && (
-              <p className="mb-10 text-sm text-stone-600">
-                Featured in:{' '}
-                {featuredInGuides.map((guide, i) => (
-                  <span key={guide.id}>
-                    {i > 0 && ' · '}
-                    <Link href={`/guides/${guide.id}`} prefetch={false} className="text-[#1761a0] hover:underline">
-                      {guide.title}
-                    </Link>
-                  </span>
-                ))}
-              </p>
             )}
 
             {/* Castle hotels within NEARBY_HOTEL_RADIUS_KM of a visit page (never on hotel-only pages) */}

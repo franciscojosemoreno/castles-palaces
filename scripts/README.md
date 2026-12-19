@@ -122,10 +122,10 @@ redirect capitalised incoming URLs with a 301, but our own links must never need
 
 ## check-year-placeholder.mjs
 
-`{year}` in a `meta_title` / `meta_description` (castles, guides) or in `meta.title` /
+`{year}` in a `meta_title` / `meta_description` (castles) or in `meta.title` /
 `meta.description` (tours) is the year of the guide: the page templates replace it with the
-build year (`fillYear` in `lib/year.ts`), so "Visitor Guide {year}" is published as
-"Visitor Guide 2026" and becomes 2027 on the first build of 2027. A real date inside a meta
+guide year (`fillYear` in `lib/year.js`): the build year, or the next year from 1 December, so
+"Visitor Guide {year}" is published as "Visitor Guide 2027" by a build in December 2026. A real date inside a meta
 ("newly opened in 2026", "Valid March 28–November 8, 2026") stays written by hand. Two checks,
 both automatic:
 
@@ -170,7 +170,7 @@ Fails the build when copy has Markdown the page cannot render as intended. Plain
 tour itinerary stops, `excluded`, `meeting_point`) are drawn by `components/ui/InlineText.tsx`,
 which understands `[text](url)`, `**bold**` and `*italic*` (the syntax lives in
 `lib/inline-markdown.js`). A link becomes a real `<a>` only when its target is a page of this
-site that exists (`lib/internal-links.js`: published castle, tour, route, guide, country hub or
+site that exists (`lib/internal-links.js`: published castle, tour, route, country hub or
 static page; relative path or castles-palaces.com). External or broken targets print only the
 text, so the check treats them as errors, together with `##` headings, `- ` list lines, `` `code` ``,
 images, HTML and unbalanced `**` in those fields.
@@ -241,7 +241,7 @@ place are merged in `REGION_ALIASES`. Tests: `npm run test:country-hub`.
 ## generate-lastmod.mjs
 
 Writes `lib/lastmod.generated.json`: the date of the last git commit that touched each
-content file (`data/castles`, `data/tours`, `data/routes`, `data/guides` and the static
+content file (`data/castles`, `data/tours`, `data/routes` and the static
 pages `about`, `contact`, `quiz`). `lib/lastmod.ts` reads it for the sitemap `<lastmod>`,
 the JSON-LD `dateModified` and the "Last updated <Month YYYY>" line on every castle page,
 so those dates move only when a page really changes. Runs in `prebuild`:
@@ -270,8 +270,8 @@ node scripts/generate-lastmod.mjs
 Writes `public/llms.txt` (the plain-text site summary for AI crawlers) from the data. Runs in
 `prebuild`, right after `generate-search-index.js`. Figures: published fichas, countries with at
 least one published ficha and castle hotels (`hotel.is_hotel`), the same rules as
-`lib/site-stats.ts` on /about. Lists every castle country, castle-hotel country, tour country,
-route and guide. Commit the regenerated file with the content change.
+`lib/site-stats.ts` on /about. Lists every castle country, castle-hotel country, tour country
+and route. Commit the regenerated file with the content change.
 
 ## generate-search-index.js
 

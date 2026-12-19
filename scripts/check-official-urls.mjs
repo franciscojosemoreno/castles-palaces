@@ -7,7 +7,7 @@
 //   npm run check:official-urls -- --only=italy # only data files whose path contains "italy"
 //   npm run check:official-urls -- --no-text    # only the official_*_url fields, not domains written in prose
 //
-// What it reads (data/castles, data/tours, data/routes, data/guides):
+// What it reads (data/castles, data/tours, data/routes):
 //   - every `official_*_url` field (e.g. official_tickets_url);
 //   - every other http(s) URL and every bare domain written in the copy ("check heritagemalta.mt for hours"),
 //     except the affiliate / booking / reference hosts in SKIP_HOSTS below and this site's own domain.
@@ -86,7 +86,7 @@ function walk(value, file, trail) {
   }
 }
 
-for (const top of ['castles', 'tours', 'routes', 'guides']) {
+for (const top of ['castles', 'tours', 'routes']) {
   for (const file of jsonFiles(path.join(ROOT, 'data', top))) {
     const rel = path.relative(ROOT, file);
     if (only && !rel.includes(only)) continue;

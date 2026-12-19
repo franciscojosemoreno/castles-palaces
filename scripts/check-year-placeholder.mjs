@@ -1,9 +1,9 @@
 // Fails the build when a `{year}` placeholder would reach a visitor or a search engine.
 //
-// `{year}` is allowed in exactly four places: meta_title and meta_description of a castle or a guide, and
-// meta.title / meta.description of a tour. The page templates replace it with the build year (lib/year.ts,
-// fillYear), so "Visitor Guide {year}" is published as "Visitor Guide 2026" and becomes 2027 on the first
-// build of 2027. A real date inside a meta ("newly opened in 2026", "Valid March 28–November 8, 2026")
+// `{year}` is allowed in exactly four places: meta_title and meta_description of a castle, and
+// meta.title / meta.description of a tour. The page templates replace it with the guide year (lib/year.js,
+// fillYear): the build year, or the next year from 1 December, so "Visitor Guide {year}" is published as
+// "Visitor Guide 2027" by a build in December 2026. A real date inside a meta ("newly opened in 2026", "Valid March 28–November 8, 2026")
 // stays written by hand.
 //
 //   node scripts/check-year-placeholder.mjs           data check — runs automatically in `prebuild`
@@ -45,7 +45,7 @@ function* strings(value, at = '') {
 if (!built) {
   const allowed = new Set(['meta_title', 'meta_description', 'meta.title', 'meta.description']);
   let used = 0;
-  const files = ['data/castles', 'data/tours', 'data/guides'].flatMap((d) => walk(path.join(root, d), '.json'));
+  const files = ['data/castles', 'data/tours'].flatMap((d) => walk(path.join(root, d), '.json'));
   for (const file of files) {
     const data = JSON.parse(fs.readFileSync(file, 'utf8'));
     for (const [field, text] of strings(data)) {

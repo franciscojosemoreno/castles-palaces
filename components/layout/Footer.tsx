@@ -12,7 +12,7 @@ export default function Footer() {
               </span>
             </Link>
             <p className="text-sm leading-relaxed">
-              The editorial guide to Europe's most beautiful historic castles and palaces.
+              The editorial guide to Europe&apos;s most beautiful historic castles and palaces.
             </p>
             <p className="mt-4 text-xs text-white/40">
               Follow us{' '}
@@ -36,7 +36,6 @@ export default function Footer() {
               <li><Link href="/tours" prefetch={false} className="hover:text-[#c9a84c] transition-colors">Castle Tours</Link></li>
               <li><Link href="/map" prefetch={false} className="hover:text-[#c9a84c] transition-colors">Castle Map</Link></li>
               <li><Link href="/quiz" prefetch={false} className="hover:text-[#c9a84c] transition-colors">Castle Quiz</Link></li>
-              <li><Link href="/guides" prefetch={false} className="hover:text-[#c9a84c] transition-colors">Castle Guides</Link></li>
             </ul>
           </div>
 
