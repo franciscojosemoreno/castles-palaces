@@ -76,10 +76,11 @@ export default async function CastlePage({ params }: PageProps) {
   if (!castle || castle.status !== 'published') notFound();
 
   // "Stay in a castle nearby" comes first; a hotel listed there is taken out of "Nearby Castles" on the same page so it
-  // never shows twice (the hand-written nearby_castles lists in the data stay as they are).
+  // never shows twice (the hand-written nearby_castles lists in the data stay as they are). It is excluded before the
+  // list is cut to 4, so "Nearby Castles" fills up with the next castles.
   const nearbyHotels = getNearbyHotels(castle);
   const nearbyHotelIds = new Set(nearbyHotels.map((h) => h.castle.id));
-  const nearby = getNearbyCastles(castle, 4).filter((n) => !nearbyHotelIds.has(n.castle.id));
+  const nearby = getNearbyCastles(castle, 4, nearbyHotelIds);
   const moreInCountry = getMoreCastlesInCountry(castle);
   const visitingTours = getToursVisitingCastle(castle.id);
   // Same date as the sitemap <lastmod> and the JSON-LD dateModified (last git commit that touched this ficha).

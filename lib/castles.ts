@@ -97,19 +97,22 @@ export interface NearbyCastle {
  * a remote site) shows its 2 nearest with their distance; if even the nearest is farther than
  * NEARBY_HIDE_BEYOND_KM (Angra do Heroísmo, in the Azores) the block is empty and the page lists the
  * nearest castles of its own country under "More castles in <country>" instead.
+ * `excludeIds` (the hotels already shown in "Stay in a castle nearby") are taken out before the list
+ * is cut to `limit`, so the block still fills up with the next castles.
  */
-export function getNearbyCastles(castle: Castle, limit = 4): NearbyCastle[] {
+export function getNearbyCastles(castle: Castle, limit = 4, excludeIds: ReadonlySet<string> = new Set()): NearbyCastle[] {
   const withDistance = (c: Castle): NearbyCastle => ({
     castle: c,
     distanceKm: haversineDistanceKm(castle.lat, castle.lng, c.lat, c.lng),
   });
   const byDistance = (a: NearbyCastle, b: NearbyCastle) => a.distanceKm - b.distanceKm;
+  const keep = (c: Castle) => !excludeIds.has(c.id);
 
   if (castle.nearby_castles && castle.nearby_castles.length > 0) {
-    return getCastlesByIds(castle.nearby_castles).map(withDistance).sort(byDistance).slice(0, limit);
+    return getCastlesByIds(castle.nearby_castles).filter(keep).map(withDistance).sort(byDistance).slice(0, limit);
   }
 
-  const ranked = getPublishedCastles().filter((c) => c.id !== castle.id).map(withDistance).sort(byDistance);
+  const ranked = getPublishedCastles().filter((c) => c.id !== castle.id && keep(c)).map(withDistance).sort(byDistance);
   const near = ranked.filter((item) => item.distanceKm <= MAX_NEARBY_DISTANCE_KM).slice(0, limit);
   if (near.length > 0) return near;
   if (!ranked.length || ranked[0].distanceKm > NEARBY_HIDE_BEYOND_KM) return [];
