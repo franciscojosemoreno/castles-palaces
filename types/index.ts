@@ -170,23 +170,6 @@ export interface Country {
   faq_extra?: FAQ[];
 }
 
-export interface Route {
-  id: string;
-  name: string;
-  tagline: string;
-  description: string;
-  hero_image: MediaItem;
-  thumbnail_image?: MediaItem;
-  countries: string[];
-  castles: string[];
-  distance_km?: number;
-  duration_days?: string;
-  difficulty?: 'easy' | 'moderate' | 'challenging';
-  map_center?: { lat: number; lng: number };
-  tags?: string[];
-  gyg_search_query?: string;
-}
-
 export interface CountryStats {
   total: number;
   featured: number;

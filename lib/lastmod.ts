@@ -26,10 +26,6 @@ export function getTourLastModified(country: string, slug: string): string | nul
   return dates[`data/tours/${country}/${slug}.json`] ?? null;
 }
 
-export function getRouteLastModified(id: string): string | null {
-  return dates[`data/routes/${id}.json`] ?? null;
-}
-
 export function getStaticPageLastModified(sourceFile: string): string | null {
   return dates[sourceFile] ?? null;
 }
@@ -50,10 +46,6 @@ export function getToursCountryLastModified(country: string): string | null {
 
 export function getAllToursLastModified(): string | null {
   return latestUnder('data/tours/');
-}
-
-export function getAllRoutesLastModified(): string | null {
-  return latestUnder('data/routes/');
 }
 
 /** Newest date across every castle and tour (home page). */

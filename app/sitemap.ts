@@ -1,16 +1,13 @@
 import type { MetadataRoute } from 'next';
 import { getAllCastleParams, getPublishedCastles, getAllCountrySlugs } from '@/lib/castles';
-import { getAllRoutes } from '@/lib/routes';
 import { getAllTourParams, getAllTourCountrySlugs } from '@/lib/tours';
 import { getAllHotelCountrySlugs } from '@/lib/hotel-directory';
 import { getCountryBySlug } from '@/lib/countries';
 import {
   getAllCastlesLastModified,
-  getAllRoutesLastModified,
   getAllToursLastModified,
   getCastleLastModified,
   getCastlesCountryLastModified,
-  getRouteLastModified,
   getSiteLastModified,
   getStaticPageLastModified,
   getToursCountryLastModified,
@@ -32,7 +29,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // A country folder without an entry in data/countries.json has no hub page (e.g. jersey: its
   // castles are listed in /castles), so its /castles/<country> URL is not part of the sitemap.
   const castleCountrySlugs = getAllCountrySlugs().filter((slug) => getCountryBySlug(slug));
-  const routes = getAllRoutes();
   const tourParams = getAllTourParams();
   const tourCountrySlugs = getAllTourCountrySlugs();
   const hotelCountrySlugs = getAllHotelCountrySlugs();
@@ -72,13 +68,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
 
-  const routeUrls: MetadataRoute.Sitemap = routes.map((route) => ({
-    url: `${BASE_URL}/routes/${route.id}`,
-    ...withDate(getRouteLastModified(route.id)),
-    changeFrequency: 'monthly',
-    priority: 0.6,
-  }));
-
   const staticUrls: MetadataRoute.Sitemap = [
     { url: BASE_URL, ...withDate(getSiteLastModified()), changeFrequency: 'weekly', priority: 1.0 },
     { url: `${BASE_URL}/castles`, ...withDate(getAllCastlesLastModified()), changeFrequency: 'weekly', priority: 0.9 },
@@ -86,10 +75,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/castle-hotels`, ...withDate(getAllCastlesLastModified()), changeFrequency: 'weekly', priority: 0.9 },
     { url: `${BASE_URL}/map`, ...withDate(getAllCastlesLastModified()), changeFrequency: 'weekly', priority: 0.8 },
     { url: `${BASE_URL}/tours`, ...withDate(getAllToursLastModified()), changeFrequency: 'weekly', priority: 0.9 },
-    { url: `${BASE_URL}/routes`, ...withDate(getAllRoutesLastModified()), changeFrequency: 'weekly', priority: 0.7 },
     { url: `${BASE_URL}/about`, ...withDate(getStaticPageLastModified('app/about/page.tsx')), changeFrequency: 'yearly', priority: 0.3 },
     { url: `${BASE_URL}/contact`, ...withDate(getStaticPageLastModified('app/contact/page.tsx')), changeFrequency: 'yearly', priority: 0.2 },
   ];
 
-  return [...staticUrls, ...castleUrls, ...castleCountryUrls, ...hotelCountryUrls, ...tourUrls, ...tourCountryUrls, ...routeUrls];
+  return [...staticUrls, ...castleUrls, ...castleCountryUrls, ...hotelCountryUrls, ...tourUrls, ...tourCountryUrls];
 }

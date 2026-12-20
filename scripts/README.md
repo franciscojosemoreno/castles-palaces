@@ -170,7 +170,7 @@ Fails the build when copy has Markdown the page cannot render as intended. Plain
 tour itinerary stops, `excluded`, `meeting_point`) are drawn by `components/ui/InlineText.tsx`,
 which understands `[text](url)`, `**bold**` and `*italic*` (the syntax lives in
 `lib/inline-markdown.js`). A link becomes a real `<a>` only when its target is a page of this
-site that exists (`lib/internal-links.js`: published castle, tour, route, country hub or
+site that exists (`lib/internal-links.js`: published castle, tour, country hub or
 static page; relative path or castles-palaces.com). External or broken targets print only the
 text, so the check treats them as errors, together with `##` headings, `- ` list lines, `` `code` ``,
 images, HTML and unbalanced `**` in those fields.
@@ -219,7 +219,8 @@ npm run check:official-urls -- --no-text     # only the official_*_url fields
 (`npm run check:urls` is the older, offline check of capital letters in internal URLs — see
 check-url-case.mjs.) The full result is written to `scripts/.check-official-urls-report.json`. A site that
 refuses scripts but loads for people goes in `scripts/official-urls.allow.json` as
-`{ "host": "example.org", "reason": "…" }`.
+`{ "host": "example.org", "reason": "…" }`, or in the `ALLOW_HOSTS` list at the top of the script with a
+comment giving the reason (e.g. `www.turismodearagon.com`: the server omits the intermediate certificate).
 
 When a domain is dead: find the castle's real site (operator, municipality or heritage body); use it only
 if it answers 200 and the page is clearly about the castle (the name in the title or the content). If you
@@ -241,7 +242,7 @@ place are merged in `REGION_ALIASES`. Tests: `npm run test:country-hub`.
 ## generate-lastmod.mjs
 
 Writes `lib/lastmod.generated.json`: the date of the last git commit that touched each
-content file (`data/castles`, `data/tours`, `data/routes` and the static
+content file (`data/castles`, `data/tours` and the static
 pages `about`, `contact`, `quiz`). `lib/lastmod.ts` reads it for the sitemap `<lastmod>`,
 the JSON-LD `dateModified` and the "Last updated <Month YYYY>" line on every castle page,
 so those dates move only when a page really changes. Runs in `prebuild`:
@@ -270,8 +271,8 @@ node scripts/generate-lastmod.mjs
 Writes `public/llms.txt` (the plain-text site summary for AI crawlers) from the data. Runs in
 `prebuild`, right after `generate-search-index.js`. Figures: published fichas, countries with at
 least one published ficha and castle hotels (`hotel.is_hotel`), the same rules as
-`lib/site-stats.ts` on /about. Lists every castle country, castle-hotel country, tour country
-and route. Commit the regenerated file with the content change.
+`lib/site-stats.ts` on /about. Lists every castle country, castle-hotel country and tour
+country. Commit the regenerated file with the content change.
 
 ## generate-search-index.js
 

@@ -39,7 +39,6 @@ for (const country of subdirs(castlesDir)) {
 const toursDir = path.join(root, 'data/tours');
 const tourCountries = subdirs(toursDir).filter((c) => listJson(path.join(toursDir, c)).length > 0);
 const tourCount = tourCountries.reduce((n, c) => n + listJson(path.join(toursDir, c)).length, 0);
-const routes = listJson(path.join(root, 'data/routes')).sort((a, b) => a.name.localeCompare(b.name));
 
 const fmt = (n) => n.toLocaleString('en-US');
 const byName = (a, b) => nameOf(a).localeCompare(nameOf(b));
@@ -64,7 +63,6 @@ const lines = [
   `- Palaces: ${SITE}/palaces`,
   `- Castle hotels: ${SITE}/castle-hotels`,
   `- Castle tours: ${SITE}/tours`,
-  `- Castle routes: ${SITE}/routes`,
   `- Interactive map: ${SITE}/map`,
   `- About: ${SITE}/about`,
   '',
@@ -81,10 +79,6 @@ const lines = [
   `## Castle tours (${tourCount} tours from ${tourCountries.length} countries)`,
   '',
   ...tourCountries.sort(byName).map((c) => `- ${nameOf(c)}: ${SITE}/tours/${c}`),
-  '',
-  '## Routes',
-  '',
-  ...routes.map((r) => `- ${r.name}: ${SITE}/routes/${r.id}`),
   '',
   '## Affiliate partners',
   '',

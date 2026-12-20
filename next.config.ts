@@ -112,7 +112,7 @@ const nextConfig: NextConfig = {
         statusCode: 301,
       })),
       // Travel guides retired (18-dic-2026); data kept in _archive/guides. Each goes to the page that
-      // covers the same ground: the country hub, the Loire route or the castle directory.
+      // covers the same ground: the country hub or the castle directory.
       ...(
         [
           ['/guides', '/castles'],
@@ -120,8 +120,23 @@ const nextConfig: NextConfig = {
           ['/guides/best-castles-in-germany', '/castles/germany'],
           ['/guides/best-castles-in-scotland', '/castles/scotland'],
           ['/guides/best-castles-in-spain', '/castles/spain'],
-          ['/guides/loire-valley-3-day-itinerary', '/routes/loire-valley-castles'],
+          ['/guides/loire-valley-3-day-itinerary', '/castles/france'],
           ['/guides/most-visited-castles-europe', '/castles'],
+        ] as const
+      ).map(([source, destination]) => ({ source, destination, statusCode: 301 })),
+      // Castle routes retired (20-dic-2026); data and images kept in _archive/routes. Each goes to the
+      // country hub it covered, /palaces for the multi-country palace route, or the castle directory.
+      ...(
+        [
+          ['/routes', '/castles'],
+          ['/routes/andalucia-palaces', '/castles/spain'],
+          ['/routes/bavaria-castles', '/castles/germany'],
+          ['/routes/bohemia-castle-road', '/castles/czech-republic'],
+          ['/routes/central-europe-palaces', '/palaces'],
+          ['/routes/loire-valley-castles', '/castles/france'],
+          ['/routes/rhine-valley-castles', '/castles/germany'],
+          ['/routes/scottish-highlands-castles', '/castles/scotland'],
+          ['/routes/transylvania-castles', '/castles/romania'],
         ] as const
       ).map(([source, destination]) => ({ source, destination, statusCode: 301 })),
     ];

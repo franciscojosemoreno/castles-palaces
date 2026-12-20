@@ -7,7 +7,7 @@
 //   npm run check:official-urls -- --only=italy # only data files whose path contains "italy"
 //   npm run check:official-urls -- --no-text    # only the official_*_url fields, not domains written in prose
 //
-// What it reads (data/castles, data/tours, data/routes):
+// What it reads (data/castles, data/tours):
 //   - every `official_*_url` field (e.g. official_tickets_url);
 //   - every other http(s) URL and every bare domain written in the copy ("check heritagemalta.mt for hours"),
 //     except the affiliate / booking / reference hosts in SKIP_HOSTS below and this site's own domain.
@@ -17,7 +17,8 @@
 // | ERROR (timeout / TLS). NO_DNS, HTTP_4xx/5xx and ERROR make the script exit 1.
 //
 // Known-good exceptions (a site that refuses scripts but loads fine for people) go in
-// scripts/official-urls.allow.json: [{ "host": "example.org", "reason": "403 to scripts, loads in a browser" }].
+// scripts/official-urls.allow.json: [{ "host": "example.org", "reason": "403 to scripts, loads in a browser" }],
+// or in ALLOW_HOSTS below with a comment giving the reason.
 // The full machine-readable result is written to scripts/.check-official-urls-report.json.
 //
 // When a domain is dead: find the castle's real site (operator, municipality or heritage body), use it only
@@ -40,7 +41,15 @@ const SKIP_HOSTS = [
   'castles-palaces.com', 'unesco.org', 'schema.org', 'w3.org',
 ];
 const allowFile = path.join(ROOT, 'scripts/official-urls.allow.json');
-const ALLOW = new Set((fs.existsSync(allowFile) ? JSON.parse(fs.readFileSync(allowFile, 'utf-8')) : []).map((e) => e.host));
+// Known-good hosts kept here in the script, each with the reason it fails for Node but loads for people.
+const ALLOW_HOSTS = [
+  // server omits the intermediate certificate; Node rejects it but browsers and curl get 200
+  'www.turismodearagon.com',
+];
+const ALLOW = new Set([
+  ...ALLOW_HOSTS,
+  ...(fs.existsSync(allowFile) ? JSON.parse(fs.readFileSync(allowFile, 'utf-8')) : []).map((e) => e.host),
+]);
 
 const URL_RE = /https?:\/\/[^\s"'<>)\]]+/g;
 const TLDS = 'com|org|net|eu|info|travel|museum|scot|wales|cymru|uk|ie|fr|de|at|ch|it|es|pt|nl|be|lu|pl|cz|sk|hu|ro|bg|gr|hr|si|rs|ba|me|al|mk|md|ua|lt|lv|ee|fi|se|no|dk|is|tr|mt|cy|ge|am|az|by|ru|il|ma|tn|eg|jo|lb';
@@ -86,7 +95,7 @@ function walk(value, file, trail) {
   }
 }
 
-for (const top of ['castles', 'tours', 'routes']) {
+for (const top of ['castles', 'tours']) {
   for (const file of jsonFiles(path.join(ROOT, 'data', top))) {
     const rel = path.relative(ROOT, file);
     if (only && !rel.includes(only)) continue;
