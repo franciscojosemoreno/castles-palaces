@@ -202,6 +202,25 @@ npm run check:prices      # also part of prebuild
 To show a castle's official admission, write it in the description (How to Visit > Tickets), in its
 own currency ("Admission is £10.40 for adults (Cadw)"); never in a price field of the page.
 
+## check-sources.mjs
+
+Checks the "Sources" line shown at the end of the History section of a castle page (`lib/sources.js`),
+built from `reports/history-fase2-fuentes.csv` (`slug,dato,url`) and the publisher names in
+`data/source-publishers.json`. Fails the build when a CSV slug has no castle file, a URL is malformed,
+a URL is on Wikipedia (or a mirror: never cited), or a shown URL has no publisher name. Prints a note
+(no failure) for the URLs left out on purpose, listed under `excluded` in the JSON: coordinates and
+postcode services (`technical`), booking sites (`booking`), domains on hold (`held`) and links that no
+longer lead to the cited page (`unavailable_urls`).
+
+```sh
+node scripts/check-sources.mjs   # part of prebuild
+```
+
+A new source domain needs a name in `domains` (English name when the body has a recognised one,
+otherwise the original; no "www", no paths, no people's titles). A document hosted on someone else's
+domain (a repository, a CDN, the Wayback Machine) goes in `urls`, keyed by the URL without scheme,
+"www." or trailing slash, in lower case, with the name of whoever published the document.
+
 ## check-official-urls.mjs
 
 Checks that every external "official" link in the content still works: `official_*_url` fields and any

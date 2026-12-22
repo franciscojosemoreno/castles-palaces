@@ -76,6 +76,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/map`, ...withDate(getAllCastlesLastModified()), changeFrequency: 'weekly', priority: 0.8 },
     { url: `${BASE_URL}/tours`, ...withDate(getAllToursLastModified()), changeFrequency: 'weekly', priority: 0.9 },
     { url: `${BASE_URL}/about`, ...withDate(getStaticPageLastModified('app/about/page.tsx')), changeFrequency: 'yearly', priority: 0.3 },
+    { url: `${BASE_URL}/methodology`, ...withDate(getStaticPageLastModified('app/methodology/page.tsx')), changeFrequency: 'monthly', priority: 0.4 },
     { url: `${BASE_URL}/contact`, ...withDate(getStaticPageLastModified('app/contact/page.tsx')), changeFrequency: 'yearly', priority: 0.2 },
   ];
 

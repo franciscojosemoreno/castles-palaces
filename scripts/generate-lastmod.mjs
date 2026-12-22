@@ -22,7 +22,7 @@ const outFile = path.join(root, 'lib/lastmod.generated.json');
 
 // Content directories (every .json inside) and the static pages that have no data file.
 const contentDirs = ['data/castles', 'data/tours'];
-const staticPages = ['app/about/page.tsx', 'app/contact/page.tsx', 'app/quiz/page.tsx'];
+const staticPages = ['app/about/page.tsx', 'app/contact/page.tsx', 'app/methodology/page.tsx', 'app/quiz/page.tsx'];
 
 function listFiles() {
   const files = [...staticPages];

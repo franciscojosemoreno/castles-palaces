@@ -1,3 +1,4 @@
+import { Fragment } from 'react';
 import { notFound } from 'next/navigation';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -19,6 +20,7 @@ import { renderEditorialHtml } from '@/lib/markdown';
 import { inlineText } from '@/components/ui/InlineText';
 import { hasInlineMarkdown } from '@/lib/inline-markdown';
 import { resolveInternalLink } from '@/lib/internal-links';
+import { getCastleSources } from '@/lib/sources';
 import { getToursVisitingCastle } from '@/lib/tours';
 import { formatMonthYear, getCastleLastModified } from '@/lib/lastmod';
 import { fillYear, guideYear } from '@/lib/year';
@@ -82,6 +84,7 @@ export default async function CastlePage({ params }: PageProps) {
   const nearbyHotelIds = new Set(nearbyHotels.map((h) => h.castle.id));
   const nearby = getNearbyCastles(castle, 4, nearbyHotelIds);
   const moreInCountry = getMoreCastlesInCountry(castle);
+  const sources = getCastleSources(castle.id);
   const visitingTours = getToursVisitingCastle(castle.id);
   // Same date as the sitemap <lastmod> and the JSON-LD dateModified (last git commit that touched this ficha).
   const lastModified = getCastleLastModified(country, castleSlug, castle.last_updated);
@@ -257,6 +260,27 @@ export default async function CastlePage({ params }: PageProps) {
                     <p key={i}>{inlineText(para, resolveInternalLink)}</p>
                   ))}
                 </div>
+                {/* Official or academic sources of the history (lib/sources.js), only when the page has any. */}
+                {sources.length > 0 && (
+                  <div className="mt-5 text-xs text-stone-500 leading-relaxed">
+                    <p>
+                      Sources:{' '}
+                      {sources.map((s, i) => (
+                        <Fragment key={s.name}>
+                          {i > 0 && ' · '}
+                          <a href={s.url} target="_blank" rel="noopener" className="underline decoration-stone-300 underline-offset-2 hover:text-[#1761a0]">
+                            {s.name}
+                          </a>
+                        </Fragment>
+                      ))}
+                    </p>
+                    <p className="mt-1">
+                      <Link href="/methodology" prefetch={false} className="text-[#1761a0] hover:underline">
+                        How we verify our information →
+                      </Link>
+                    </p>
+                  </div>
+                )}
               </section>
             )}
 

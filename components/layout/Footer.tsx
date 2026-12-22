@@ -43,6 +43,7 @@ export default function Footer() {
             <h3 className="text-white font-semibold text-sm mb-4 uppercase tracking-wider">Site</h3>
             <ul className="space-y-2 text-sm">
               <li><Link href="/about" prefetch={false} className="hover:text-[#c9a84c] transition-colors">About</Link></li>
+              <li><Link href="/methodology" prefetch={false} className="hover:text-[#c9a84c] transition-colors">How We Verify</Link></li>
               <li><Link href="/contact" prefetch={false} className="hover:text-[#c9a84c] transition-colors">Contact</Link></li>
             </ul>
           </div>

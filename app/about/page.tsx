@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import { getSiteStats, formatCount } from '@/lib/site-stats';
 import { indexOpenGraph, pageTitle } from '@/lib/seo';
 import { siteOgImage } from '@/lib/og-images';
@@ -31,6 +32,10 @@ export default function AboutPage() {
         </p>
         <p>
           Every castle page is written to answer the questions real visitors ask: Do I need to book ahead? How long does it take? What&apos;s the best view? What&apos;s the history? We link to official ticket sources, partner with GetYourGuide to surface the best guided tours for each site, and with Booking.com for stays in castle hotels.
+        </p>
+        <p>
+          <Link href="/methodology" prefetch={false} className="text-[#1761a0] underline hover:text-[#c9a84c] transition-colors">How we research and verify our castle guides</Link>{' '}
+          explains the sources we use, how we handle disagreements between them, and where our prices, locations and photos come from.
         </p>
         <p>
           This site uses affiliate links with GetYourGuide (tours and tickets) and Booking.com (castle hotels). When you book a tour or a stay through our links, we may earn a small commission at no additional cost to you. This is what keeps the site free and independent.

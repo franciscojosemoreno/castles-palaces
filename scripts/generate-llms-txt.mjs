@@ -8,6 +8,9 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { createRequire } from 'node:module';
+
+const { getCastleSources } = createRequire(import.meta.url)('../lib/sources.js');
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://www.castles-palaces.com';
@@ -23,11 +26,13 @@ const castlesDir = path.join(root, 'data/castles');
 const castlesByCountry = new Map();
 const hotelsByCountry = new Map();
 let castleCount = 0;
+let sourcedCount = 0; // published fichas with a "Sources" line (lib/sources.js), as on /methodology
 let hotelCount = 0;
 for (const country of subdirs(castlesDir)) {
   for (const castle of listJson(path.join(castlesDir, country))) {
     if (castle.status !== 'published') continue;
     castleCount++;
+    if (getCastleSources(castle.id).length > 0) sourcedCount++;
     castlesByCountry.set(country, (castlesByCountry.get(country) ?? 0) + 1);
     if (castle.hotel?.is_hotel) {
       hotelCount++;
@@ -53,7 +58,7 @@ const lines = [
   '',
   `Castles & Palaces (${SITE}) covers European castles, royal palaces, medieval fortresses and historic châteaux that are open to visitors or that take overnight guests. Each castle page gives the history, visitor logistics (tickets, opening hours, getting there), guided tour options, nearby sites and FAQs. Castle hotels add rates, room location, amenities and how to stay.`,
   '',
-  "The history on each castle page is cross-checked against official sources, chiefly national heritage inventories, and the sites' own official websites.",
+  `So far, ${fmt(sourcedCount)} castle pages have had their history checked against official or academic sources (heritage registers, the sites' own websites, official tourist boards and academic work); these pages list their sources at the end of the History section. How we research and verify: ${SITE}/methodology`,
   '',
   'The site is independently operated and editorially driven: not a platform, not a user-generated directory, not an aggregator. New sites and countries are added on an ongoing basis.',
   '',
@@ -65,6 +70,7 @@ const lines = [
   `- Castle tours: ${SITE}/tours`,
   `- Interactive map: ${SITE}/map`,
   `- About: ${SITE}/about`,
+  `- How we research and verify our castle guides: ${SITE}/methodology`,
   '',
   `## Castles by country (${countryCount} countries)`,
   '',
