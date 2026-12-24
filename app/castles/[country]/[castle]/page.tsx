@@ -166,6 +166,11 @@ export default async function CastlePage({ params }: PageProps) {
                 {inlineText(castle.architectural_style, resolveInternalLink)}
               </p>
             )}
+            {castle.summary && (
+              <p className="text-stone-700 text-base sm:text-lg leading-relaxed mb-4">
+                {castle.summary}
+              </p>
+            )}
             <p className="text-stone-500 text-sm mb-5">
               This page is part of an independent travel guide and is not affiliated with, endorsed by, or operated by {castle.name}.
             </p>

@@ -50,7 +50,7 @@ export default function StructuredData({ castle, url }: StructuredDataProps) {
     '@type': 'TouristAttraction',
     name: castle.name,
     ...(castle.alternate_names?.length && { alternateName: castle.alternate_names }),
-    description: stripMarkdown(castle.tagline),
+    description: stripMarkdown(castle.summary || castle.tagline),
     url: fullUrl,
     image: absoluteImage,
     geo: {

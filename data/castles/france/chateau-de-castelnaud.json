@@ -6,57 +6,70 @@
   "status": "published",
   "featured": false,
   "priority_score": 7,
-  "annual_visitors": 300000,
+  "annual_visitors": 245000,
   "country": "france",
   "region": "Dordogne, Nouvelle-Aquitaine",
   "nearest_city": "Sarlat-la-Canéda",
-  "address": "Le Bourg, 24250 Castelnaud-la-Chapelle, France",
-  "lat": 44.8167,
-  "lng": 1.1667,
+  "address": "Château de Castelnaud, 24250 Castelnaud-la-Chapelle, France",
+  "lat": 44.816,
+  "lng": 1.148,
   "unesco": false,
-  "year_built": 1214,
-  "architectural_style": "Medieval Périgord",
+  "year_built": null,
+  "built_label": "12th–13th-century origins; enlarged until the 15th century",
+  "architectural_style": "Medieval fortress, enlarged up to the 15th century, with an early 16th-century artillery tower",
   "opening_hours": {
-    "monday": "10:00–19:00",
-    "tuesday": "10:00–19:00",
-    "wednesday": "10:00–19:00",
-    "thursday": "10:00–19:00",
-    "friday": "10:00–19:00",
-    "saturday": "10:00–19:00",
-    "sunday": "10:00–19:00",
-    "seasonal_note": "Open daily. Hours vary by season: 10:00–20:00 in July and August; 10:00–17:00 November to March."
+    "monday": "Open daily (seasonal hours)",
+    "tuesday": "Open daily (seasonal hours)",
+    "wednesday": "Open daily (seasonal hours)",
+    "thursday": "Open daily (seasonal hours)",
+    "friday": "Open daily (seasonal hours)",
+    "saturday": "Open daily (seasonal hours)",
+    "sunday": "Open daily (seasonal hours)",
+    "seasonal_note": "Open every day of the year without reservation. Hours change with the season, with the longest hours in July and August; last admission one hour before closing. Check castelnaud.com for the current timetable."
   },
-  "price_adult": 10,
-  "price_child": 5,
+  "hours_short": "Daily, all year · seasonal hours",
+  "price_adult": 13.6,
+  "price_child": 6.8,
+  "price_currency": "EUR",
   "booking_required": false,
   "official_tickets_url": "https://www.castelnaud.com",
-  "visit_duration": "2 hours",
-  "best_season": "April to October",
-  "accessibility": "Partially accessible — some areas reachable by wheelchair; steep sections exist",
+  "visit_duration": "About 1 hour self-guided (up to 1.5 hours); 2 hours or more with a guided visit",
+  "best_season": "Open all year. July and August have the fullest programme of demonstrations and guided tours; from October to early March you can try on medieval costumes.",
+  "accessibility": "Interior not wheelchair accessible (many stairs); steep climb from the village. Wheelchair loan, free 30-minute virtual-reality tour, braille and easy-read guides, reserved parking.",
   "booking_advance_days": 0,
-  "tagline": "The English fortress of the Dordogne and museum of medieval warfare",
+  "summary": "Château de Castelnaud is a medieval fortress high above the Dordogne, 9 km south of Sarlat in the Périgord Noir. Dating back at least to the early 13th century, it changed sides several times in the Hundred Years' War. It is open every day of the year and houses a museum of medieval warfare.",
+  "tagline": "A Dordogne fortress that changed sides in the Hundred Years' War and now displays full-size siege engines",
   "highlights": [
-    "Outstanding Museum of Medieval Warfare inside the castle",
-    "Authentic trebuchets and siege engines on display",
-    "Panoramic views over the Dordogne and Céou valleys",
-    "Face-to-face with Château de Beynac across the river",
-    "One of the most visited castles in the Périgord Noir"
+    "The Museum of Medieval Warfare — some 300 original weapons and pieces of armour from the 14th to the 17th centuries, shown in the east wing and the keep since 1985; look for an early 16th-century mail shirt of about 56,000 rings.",
+    "The veuglaire — a French cannon of around 1450, recovered from the bed of the Dordogne with traces of black powder inside; the castle believes it was probably fired at the Battle of Castillon in 1453, which ended the Hundred Years' War.",
+    "Full-size siege engines — a trebuchet built to throw 100 kg stones about 200 metres, a mangonel, a bombard and a great tower crossbow, rebuilt outside the walls; guides explain how they worked with a demonstration on a one-third-scale trebuchet.",
+    "The twelve-barrel organ gun — a 16th-century ribaudequin whose wooden carriage was rebuilt from drawings by Leonardo da Vinci, one of the more unusual pieces in a collection that runs from crossbows to early firearms.",
+    "The view of Beynac — from the wall walk you look across the Dordogne to Beynac on its cliff, the castle that guidebooks describe as loyal to the French crown while Castelnaud was in English hands.",
+    "The artillery tower and the Neuf Preux room — four levels of a tower adapted for cannon, and a room painted with the Nine Worthies, the heroes medieval nobles held up as models of chivalry."
   ],
-  "description": "Perched above the village of Castelnaud-la-Chapelle, Château de Castelnaud is one of the most complete and visited medieval fortresses in France. Its position overlooking the confluence of the Dordogne and Céou rivers made it a strategic prize contested throughout the Hundred Years' War, when it served as an English stronghold facing French-held Beynac across the valley. Today the castle houses a superb Museum of Medieval Warfare, displaying original weapons, armour, and authentic reconstructed siege engines including full-scale trebuchets. The panoramic views from the battlements take in the Dordogne valley and the rival silhouette of Beynac in the distance.",
-  "history": "The castle was built in the early 13th century and fell under English control during the Hundred Years' War, changing hands multiple times before France finally claimed it permanently in 1442. It fell into ruin after the Renaissance but was classified as a historic monument in 1966 and underwent thorough restoration. The Museum of Medieval Warfare opened within its walls to great success, making Castelnaud one of the top heritage attractions in southwest France.",
-  "how_to_visit": "**Getting there:** Castelnaud-la-Chapelle is 11 km southwest of Sarlat-la-Canéda; drive and park at the base of the hill — no direct public transport from Sarlat. A short, steep walk leads to the castle entrance.\n\n**Tickets:** Adults €10, children €5; no advance booking required. The GetYourGuide admission ticket covers castle entry and the Museum of Medieval Warfare.\n\n**Practical tips:** The Museum of Medieval Warfare is the main draw — allow 1.5 hours for the full exhibition including the full-scale trebuchets and siege weapons. Canoe tours on the Dordogne pass below both Castelnaud and Beynac; the river-level view of the two rival cliff castles is one of the most dramatic in the Périgord.\n\n**Combine with:** [Château de Beynac](/castles/france/chateau-de-beynac) (6 km away — the French-held rival clearly visible from Castelnaud's battlements) and [Château de Salignac](/castles/france/chateau-de-salignac) for a full Périgord Noir castle day.",
+  "description": "Climb the steep lane from the village of Castelnaud-la-Chapelle and the walls close in above you: a keep, a long curtain of pale stone and, outside the ramparts, the timber arms of siege engines aimed at the valley. Below, the Dordogne bends towards the Céou, and on the far bank the castle of Beynac looks back from its own cliff.\n\nCastelnaud's story is one of changing sides. It was taken and burned during the Albigensian Crusade, and in the Hundred Years' War it passed to the Caumont family, who sided with the English. It changed camp several times before Charles VII besieged it in 1442, and the garrison gave in after three weeks for a payment of 400 gold écus. After the Revolution the castle was sold off and used as a stone quarry. Its revival began in 1965, when the Rossillon family bought the ruin and set about restoring it.\n\nToday the visit follows a single route through the fortress. The Museum of Medieval Warfare fills the east wing and the keep with some 300 original weapons and pieces of armour, from crossbows and helmets to a cannon of around 1450 pulled from the bed of the Dordogne. From there you pass through the kitchen and out along the wall walk; along the way you climb the four levels of the artillery tower and stop at a model of the 1442 siege, before heading outside among reconstructed engines — a trebuchet, a mangonel, a bombard and a great tower crossbow — and a medieval-style garden at the end.\n\nThe castle is open every day of the year, and you can buy your ticket at the gate without booking. The self-guided route takes about an hour, or 90 minutes if you stop for the six short videos. Much of it is under cover, so it works well on a rainy day. From April to November an outdoor guided tour ending with a trebuchet demonstration runs every day, school holidays add family activities, all at no extra charge, and children under 10 go free.",
+  "history": "Castelnaud means \"new castle\" in Occitan, and the fortress was already standing when the Albigensian Crusade reached the Périgord. Its lord, Bernard de Casnac, was a vassal of the Count of Toulouse. In 1214 Simon de Montfort seized the castle; Bernard took it back, and in 1215 the Archbishop of Bordeaux had it burned. The national heritage register traces the first building to the 12th century and records how it was enlarged, altered and modernised up to the 15th.\n\nThe castle's long test came with the Hundred Years' War, when it passed to the Caumont family through the marriage of Magne de Castelnaud to Nompar de Caumont, and the Caumonts took the English side. Over the following century the fortress changed camp several times, until Charles VII ordered a siege in 1442. After three weeks the defenders surrendered in exchange for 400 gold écus, and France held the castle from then on. Once the war was over, Brandelis de Caumont obtained its return from the French king and strengthened it, and in 1489 the family built a more comfortable residence nearby, the Château des Milandes.\n\nDuring the Wars of Religion the castle was held for the Caumonts by Geoffroy de Vivans, a Huguenot captain born in the village below. According to the castle, nobody tried to take it in those years. Its decline came later. Sold as national property in 1789 after its owners fled, Castelnaud became a stone quarry: the artillery tower and the south wing lost their upper parts, and vegetation spread over the ruin.\n\nThe rescue began in 1965, when the Rossillon family, originally from Beynac, bought the castle and started restoring it. Castelnaud was classified as a historic monument in 1966, and in 1985 the Museum of Medieval Warfare opened in the east wing and the keep. The restoration is now complete, and the castle receives about 245,000 visitors a year.",
+  "how_to_visit": "**Getting there:** Castelnaud-la-Chapelle is 9 km south of Sarlat-la-Canéda, about 15 minutes by car. The nearest train station is in Sarlat, and the nearest airports are Brive (57 km) and Bergerac (65 km). In July and August, bus line 338 runs between Sarlat and Castelnaud; the rest of the year you need a car or a bike. A paid municipal car park above the castle is about three minutes' walk from the entrance, and a free car park by the Dordogne leaves you a 15-minute climb through the village.\n\n**Tickets:** Admission in 2026 is €13.60 for adults and €6.80 for ages 10 to 17, and children under 10 go free; no rates for 2027 had been announced when this page was updated. You can buy at the gate without booking. In the low season, a combined ticket with the Jardins de Marqueyssac costs €24.50 for adults. The castle also sells its own admission ticket on GetYourGuide for €17, covering the castle, the museum and the grounds. It costs more than the gate price, so it mainly suits you if you want the ticket settled before your trip. Daytime activities in the programme are included at no extra charge.\n\n**Practical tips:** Allow about an hour for the self-guided route, or closer to 90 minutes if you watch the videos and linger in the museum; a guided visit takes two hours or more. Pick up the free visitor booklet at the entrance: it comes in 12 languages and in braille. Much of the route is under cover, which makes Castelnaud a good choice on a wet day. The climb from the village is steep, with steps and uneven cobbles, and the interior is not accessible by wheelchair. The castle lends a wheelchair, offers a free 30-minute virtual-reality tour of the areas you cannot reach and has reserved parking near the town hall and in the upper car park. Dogs on a lead are welcome, and you can leave a pushchair at the entrance. In summer, check the day's programme when you arrive: demonstrations and guided tours run several times a day.\n\n**Combine with:** [Château de Beynac](/castles/france/chateau-de-beynac), just across the river, tells the other side of the story; the two castles face each other over the Dordogne. The Château des Milandes, built by the same Caumont family in 1489, is also in the commune of Castelnaud-la-Chapelle. [Château de Salignac](/castles/france/chateau-de-salignac), north-east of Sarlat, fits a longer day of castles in the Périgord Noir.",
   "faqs": [
     {
-      "question": "What is the Museum of Medieval Warfare?",
-      "answer": "It is a permanent exhibition inside the castle displaying weapons, armour, manuscripts, and reconstructed siege engines including trebuchets and mangonels."
+      "question": "How long does a visit to Château de Castelnaud take?",
+      "answer": "Plan on about an hour for the self-guided route through the museum, the kitchen, the wall walk and the siege engines outside, and up to 90 minutes if you stop for the videos and models. A guided visit lasts two hours or more. With a summer demonstration or a family activity, half a day is comfortable, and Beynac across the river makes an easy second stop."
     },
     {
-      "question": "Can I visit Castelnaud and Beynac in the same day?",
-      "answer": "Yes — the two castles are only 6 km apart and make an ideal combined visit from Sarlat."
+      "question": "Do I need to book Castelnaud tickets in advance?",
+      "answer": "No. The castle is open every day of the year, and you can buy your ticket at the gate without a reservation. Booking ahead is optional: the castle sells its own admission ticket on GetYourGuide for €17, a little more than the €13.60 gate price, which suits visitors who prefer to arrive with the ticket settled. The night theatre visits in summer and at Christmas do require a reservation."
     },
     {
-      "question": "Are there guided tours in English?",
-      "answer": "Audio guides in English are available. Guided tours in English are offered in peak season."
+      "question": "Is Castelnaud a good castle to visit with children?",
+      "answer": "Yes. Children under 10 go free, a treasure-hunt booklet costs €2.90, and the school-holiday programme adds demonstrations, costume try-ons and a knights' school at no extra charge. In July and August, guided tours and trebuchet demonstrations run every day. Bear in mind that the climb from the village is steep and there are many stairs inside, and the castle asks visitors to leave pushchairs in the shelter at the entrance."
+    },
+    {
+      "question": "Is Château de Castelnaud wheelchair accessible?",
+      "answer": "Only partly. The interior has many stairs and is not accessible by wheelchair, and the climb from the village is steep, with slopes and cobbles. The castle lends a wheelchair for the grounds, offers a free 30-minute virtual-reality tour of the whole site led by a guide in period costume, provides braille and easy-read guides, and has reserved parking near the town hall and in the upper car park."
+    },
+    {
+      "question": "Should I visit Castelnaud or Beynac?",
+      "answer": "If you can, see both: they face each other across the Dordogne a few kilometres apart and tell two sides of the same story. Castelnaud, held for long periods by supporters of the English, is the one to choose for its museum of medieval warfare and its siege engines. Beynac, which guidebooks describe as loyal to the French crown, is a cliff-top castle with its own views over the valley."
     }
   ],
   "hero_image": {
@@ -69,8 +82,8 @@
   "gallery": [],
   "og_image": "/images/castles/chateau-de-castelnaud.webp",
   "instagram_tag": "#castelnaud",
-  "meta_title": "Château de Castelnaud, France — Medieval Fortress & Museum of Warfare",
-  "meta_description": "Explore Château de Castelnaud in the Dordogne — medieval siege engines, panoramic valley views, and one of France's finest castle museums.",
+  "meta_title": "Château de Castelnaud: Warfare Museum",
+  "meta_description": "Château de Castelnaud in the Dordogne: a Hundred Years' War fortress with full-size siege engines and a museum of medieval warfare. Tickets from €17.",
   "tags": [
     "medieval",
     "french-castle",
@@ -78,7 +91,7 @@
     "hundred-years-war",
     "museum"
   ],
-  "last_updated": "2026-09-02",
+  "last_updated": "2026-12-24",
   "routes": [],
   "nearby_castles": [
     "chateau-de-beynac",
@@ -88,6 +101,21 @@
   "gyg_search_query": "Castelnaud castle Dordogne tour",
   "gyg_widget_type": "activities",
   "gyg_num_results": 4,
-  "gyg_featured_tours": [],
+  "gyg_featured_tours": [
+    {
+      "tour_id": "1079053",
+      "title": "Castelnaud Castle - Medieval Warfare Museum: Admission Ticket",
+      "type": "entry_ticket",
+      "duration": "Valid 1 day",
+      "price_from": 17,
+      "rating": 4.5,
+      "reviews": 9,
+      "is_top_pick": false,
+      "covers_castles": [
+        "chateau-de-castelnaud"
+      ],
+      "booking_url_override": "https://www.getyourguide.com/castelnaud-la-chapelle-l139351/castelnaud-castle-medieval-warfare-museum-admission-ticket-t1079053/?partner_id=XDLEZT9&utm_medium=online_publisher"
+    }
+  ],
   "gyg_direct_link_override": true
 }

@@ -77,6 +77,8 @@ export interface Castle {
   accessibility?: string;
   booking_advance_days?: number;
 
+  /** Direct factual answer shown under the H1 and used as the JSON-LD description (CONTENT_STANDARDS.md). */
+  summary?: string;
   tagline: string;
   highlights: string[];
   description: string;

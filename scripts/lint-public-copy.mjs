@@ -36,6 +36,7 @@ const { fillYear } = createRequire(import.meta.url)('../lib/year.js');
 function castleFields(d) {
   const out = [];
   const push = (field, val) => { if (typeof val === 'string' && val) out.push([field, val]); };
+  push('summary', d.summary);
   push('tagline', d.tagline);
   push('description', d.description);
   push('history', d.history);
