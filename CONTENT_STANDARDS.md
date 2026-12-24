@@ -8,7 +8,7 @@ Every page follows one of three standards. Ranges are in words.
 
 | Field | A. Full (highest-demand pages) | B. Compact (other visitable pages) | C. Hotel without tour |
 |---|---|---|---|
-| Total (approx., without summary) | 1,800–2,200 | 1,400–1,650 | 900–1,200 |
+| Total (approx., without summary) | 1,800–2,200 | 1,400–1,750 | 900–1,200 |
 | summary | 40–60 | 40–60 | 40–60 |
 | tagline | 1 sentence, < 20 words | same | same |
 | description | 350–600, 4+ paragraphs | 250–500, 4 paragraphs | 220–350, 3–4 paragraphs |
@@ -24,6 +24,7 @@ Every page follows one of three standards. Ranges are in words.
 
 Rules:
 - If a section already meets the standard and is well written, leave it alone.
+- architectural_style: one short line, no history. visit_duration and best_season: a few words each, because they appear in Quick Facts. Do not repeat the same fact or anecdote in description, highlights, history and faqs.
 - Minimums give way to sources: if there are no reliable sources, keep the section short and say so in the report. Never pad.
 - A page with both a tour and a hotel follows A or B and keeps its how_to_stay.
 

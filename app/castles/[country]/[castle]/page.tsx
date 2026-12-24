@@ -167,7 +167,7 @@ export default async function CastlePage({ params }: PageProps) {
               </p>
             )}
             {castle.summary && (
-              <p className="text-stone-700 text-base sm:text-lg leading-relaxed mb-4">
+              <p className="text-stone-500 text-sm mb-3">
                 {castle.summary}
               </p>
             )}
