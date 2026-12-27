@@ -202,6 +202,13 @@ npm run check:prices      # also part of prebuild
 To show a castle's official admission, write it in the description (How to Visit > Tickets), in its
 own currency ("Admission is £10.40 for adults (Cadw)"); never in a price field of the page.
 
+## check-sacred-sites.mjs
+
+Checks `data/sacred-sites-nearby.json`, which feeds the "Sacred sites nearby" section of the castle pages (links
+to our sister site sacred-landmarks.com). Part of prebuild. It fails when a key is not a published castle, a castle
+has 0, more than 3 or repeated entries, or an entry has a bad `path`, an empty `name` or a `km` outside 0–25.
+`check:official-urls` also requests the target pages: `npm run check:official-urls -- --only=sacred`.
+
 ## check-sources.mjs
 
 Checks the "Sources" line shown at the end of the History section of a castle page (`lib/sources.js`),

@@ -25,6 +25,18 @@ export default function Footer() {
                 @castlespalaces
               </a>
             </p>
+            {/* nofollow on purpose: this link is on every page */}
+            <p className="mt-2 text-xs text-white/40">
+              Sister project:{' '}
+              <a
+                href="https://www.sacred-landmarks.com"
+                target="_blank"
+                rel="nofollow noopener"
+                className="text-[#c9a84c] hover:underline"
+              >
+                Sacred Landmarks
+              </a>
+            </p>
           </div>
 
           <div>

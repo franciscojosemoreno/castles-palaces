@@ -10,7 +10,8 @@
 // What it reads (data/castles, data/tours):
 //   - every `official_*_url` field (e.g. official_tickets_url);
 //   - every other http(s) URL and every bare domain written in the copy ("check heritagemalta.mt for hours"),
-//     except the affiliate / booking / reference hosts in SKIP_HOSTS below and this site's own domain.
+//     except the affiliate / booking / reference hosts in SKIP_HOSTS below and this site's own domain;
+//   - the Sacred Landmarks pages linked from data/sacred-sites-nearby.json.
 //
 // Result per link: OK (200) | BLOCKED (403/429/999/503: the site answers but refuses scripts — verify in a
 // browser, never counts as a failure) | NO_DNS (the domain does not exist: fix it) | HTTP_<code> (404, 410, 5xx…)
@@ -100,6 +101,13 @@ for (const top of ['castles', 'tours']) {
     const rel = path.relative(ROOT, file);
     if (only && !rel.includes(only)) continue;
     walk(JSON.parse(fs.readFileSync(file, 'utf-8')), rel, []);
+  }
+}
+
+const sacredFile = 'data/sacred-sites-nearby.json';
+if (!only || sacredFile.includes(only)) {
+  for (const [castle, sites] of Object.entries(JSON.parse(fs.readFileSync(path.join(ROOT, sacredFile), 'utf-8')))) {
+    for (const s of sites) add(`https://www.sacred-landmarks.com/places/${s.path}`, sacredFile, castle);
   }
 }
 

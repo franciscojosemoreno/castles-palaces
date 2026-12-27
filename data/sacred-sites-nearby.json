@@ -1,0 +1,1496 @@
+{
+  "armenia/aramyants-castle": [
+    {
+      "path": "armenia/akhtala-monastery",
+      "name": "Akhtala Monastery",
+      "km": 1.9
+    },
+    {
+      "path": "armenia/haghpat-monastery",
+      "name": "Haghpat Monastery",
+      "km": 6.3
+    },
+    {
+      "path": "armenia/sanahin-monastery",
+      "name": "Sanahin Monastery",
+      "km": 9.9
+    }
+  ],
+  "austria/aggstein-castle": [
+    {
+      "path": "austria/melk-abbey",
+      "name": "Melk Abbey",
+      "km": 10.4
+    }
+  ],
+  "austria/artstetten-castle": [
+    {
+      "path": "austria/melk-abbey",
+      "name": "Melk Abbey",
+      "km": 9.7
+    }
+  ],
+  "austria/belvedere-palace": [
+    {
+      "path": "austria/karlskirche",
+      "name": "Karlskirche",
+      "km": 1.0
+    },
+    {
+      "path": "austria/st-stephens-cathedral-vienna",
+      "name": "St Stephen's Cathedral",
+      "km": 2.0
+    },
+    {
+      "path": "austria/klosterneuburg-abbey",
+      "name": "Klosterneuburg Abbey",
+      "km": 13.5
+    }
+  ],
+  "austria/durnstein-castle": [
+    {
+      "path": "austria/melk-abbey",
+      "name": "Melk Abbey",
+      "km": 23.2
+    }
+  ],
+  "austria/hofburg-palace": [
+    {
+      "path": "austria/st-stephens-cathedral-vienna",
+      "name": "St Stephen's Cathedral",
+      "km": 0.0
+    },
+    {
+      "path": "austria/karlskirche",
+      "name": "Karlskirche",
+      "km": 1.1
+    },
+    {
+      "path": "austria/klosterneuburg-abbey",
+      "name": "Klosterneuburg Abbey",
+      "km": 11.5
+    }
+  ],
+  "austria/kreuzenstein-castle": [
+    {
+      "path": "austria/klosterneuburg-abbey",
+      "name": "Klosterneuburg Abbey",
+      "km": 9.0
+    },
+    {
+      "path": "austria/st-stephens-cathedral-vienna",
+      "name": "St Stephen's Cathedral",
+      "km": 20.4
+    },
+    {
+      "path": "austria/karlskirche",
+      "name": "Karlskirche",
+      "km": 21.5
+    }
+  ],
+  "austria/mitterhart-castle": [
+    {
+      "path": "austria/hofkirche-innsbruck",
+      "name": "Court Church, Innsbruck",
+      "km": 24.4
+    }
+  ],
+  "austria/schloss-ambras": [
+    {
+      "path": "austria/hofkirche-innsbruck",
+      "name": "Court Church, Innsbruck",
+      "km": 2.4
+    }
+  ],
+  "austria/schonbrunn-palace": [
+    {
+      "path": "austria/karlskirche",
+      "name": "Karlskirche",
+      "km": 4.7
+    },
+    {
+      "path": "austria/st-stephens-cathedral-vienna",
+      "name": "St Stephen's Cathedral",
+      "km": 5.3
+    },
+    {
+      "path": "austria/klosterneuburg-abbey",
+      "name": "Klosterneuburg Abbey",
+      "km": 13.7
+    }
+  ],
+  "bulgaria/asens-fortress": [
+    {
+      "path": "bulgaria/bachkovo-monastery",
+      "name": "Bachkovo Monastery",
+      "km": 5.2
+    }
+  ],
+  "croatia/st-johns-fortress-sibenik": [
+    {
+      "path": "croatia/franciscan-monastery-sibenik",
+      "name": "Franciscan Monastery, Šibenik",
+      "km": 0.6
+    },
+    {
+      "path": "croatia/sibenik-cathedral",
+      "name": "Šibenik Cathedral",
+      "km": 0.6
+    }
+  ],
+  "croatia/st-michaels-fortress-sibenik": [
+    {
+      "path": "croatia/franciscan-monastery-sibenik",
+      "name": "Franciscan Monastery, Šibenik",
+      "km": 0.4
+    },
+    {
+      "path": "croatia/sibenik-cathedral",
+      "name": "Šibenik Cathedral",
+      "km": 0.7
+    }
+  ],
+  "croatia/st-nicholas-fortress": [
+    {
+      "path": "croatia/sibenik-cathedral",
+      "name": "Šibenik Cathedral",
+      "km": 2.8
+    },
+    {
+      "path": "croatia/franciscan-monastery-sibenik",
+      "name": "Franciscan Monastery, Šibenik",
+      "km": 3.0
+    }
+  ],
+  "cyprus/kolossi-castle": [
+    {
+      "path": "cyprus/holy-cross-monastery-omodos",
+      "name": "Holy Cross Monastery, Omodos",
+      "km": 22.6
+    }
+  ],
+  "czech-republic/prague-castle": [
+    {
+      "path": "czech-republic/strahov-monastery",
+      "name": "Strahov Monastery",
+      "km": 1.0
+    }
+  ],
+  "england/berkeley-castle": [
+    {
+      "path": "united-kingdom/gloucester-cathedral",
+      "name": "Gloucester Cathedral",
+      "km": 23.7
+    }
+  ],
+  "england/blenheim-palace": [
+    {
+      "path": "united-kingdom/christ-church-cathedral-oxford",
+      "name": "Christ Church Cathedral, Oxford",
+      "km": 12.7
+    }
+  ],
+  "england/buckingham-palace": [
+    {
+      "path": "united-kingdom/westminster-abbey",
+      "name": "Westminster Abbey",
+      "km": 1.0
+    },
+    {
+      "path": "united-kingdom/st-pauls-cathedral",
+      "name": "St Paul's Cathedral",
+      "km": 3.3
+    }
+  ],
+  "england/castle-howard": [
+    {
+      "path": "united-kingdom/york-minster",
+      "name": "York Minster",
+      "km": 20.8
+    }
+  ],
+  "england/cliffords-tower": [
+    {
+      "path": "united-kingdom/york-minster",
+      "name": "York Minster",
+      "km": 0.4
+    }
+  ],
+  "england/hampton-court-palace": [
+    {
+      "path": "united-kingdom/westminster-abbey",
+      "name": "Westminster Abbey",
+      "km": 18.0
+    },
+    {
+      "path": "united-kingdom/st-pauls-cathedral",
+      "name": "St Paul's Cathedral",
+      "km": 20.6
+    }
+  ],
+  "england/oxford-castle": [
+    {
+      "path": "united-kingdom/christ-church-cathedral-oxford",
+      "name": "Christ Church Cathedral, Oxford",
+      "km": 0.5
+    }
+  ],
+  "england/thornbury-castle": [
+    {
+      "path": "united-kingdom/st-mary-redcliffe-bristol",
+      "name": "St Mary Redcliffe, Bristol",
+      "km": 18.6
+    }
+  ],
+  "england/tower-of-london": [
+    {
+      "path": "united-kingdom/st-pauls-cathedral",
+      "name": "St Paul's Cathedral",
+      "km": 1.7
+    },
+    {
+      "path": "united-kingdom/westminster-abbey",
+      "name": "Westminster Abbey",
+      "km": 3.7
+    }
+  ],
+  "france/chateau-de-la-greffiere": [
+    {
+      "path": "france/cluny-abbey",
+      "name": "Cluny Abbey",
+      "km": 8.8
+    }
+  ],
+  "georgia/ananuri-fortress": [
+    {
+      "path": "georgia/samtavro-monastery",
+      "name": "Samtavro Monastery",
+      "km": 24.3
+    },
+    {
+      "path": "georgia/svetitskhoveli-cathedral",
+      "name": "Svetitskhoveli Cathedral",
+      "km": 24.8
+    }
+  ],
+  "georgia/gremi-citadel": [
+    {
+      "path": "georgia/bodbe-monastery",
+      "name": "Bodbe Monastery of St. Nino",
+      "km": 20.6
+    }
+  ],
+  "georgia/narikala-fortress": [
+    {
+      "path": "georgia/holy-trinity-cathedral-tbilisi",
+      "name": "Holy Trinity Cathedral, Tbilisi",
+      "km": 1.1
+    },
+    {
+      "path": "georgia/jvari-monastery",
+      "name": "Jvari Monastery",
+      "km": 17.8
+    },
+    {
+      "path": "georgia/svetitskhoveli-cathedral",
+      "name": "Svetitskhoveli Cathedral",
+      "km": 18.6
+    }
+  ],
+  "georgia/sighnaghi-fortress": [
+    {
+      "path": "georgia/bodbe-monastery",
+      "name": "Bodbe Monastery of St. Nino",
+      "km": 1.1
+    }
+  ],
+  "germany/charlottenburg-palace": [
+    {
+      "path": "germany/berlin-cathedral",
+      "name": "Berlin Cathedral",
+      "km": 7.1
+    }
+  ],
+  "germany/dresden-castle": [
+    {
+      "path": "germany/frauenkirche-dresden",
+      "name": "Frauenkirche, Dresden",
+      "km": 0.5
+    }
+  ],
+  "germany/ettersburg-palace": [
+    {
+      "path": "germany/augustinian-monastery-erfurt",
+      "name": "Augustinian Monastery, Erfurt",
+      "km": 20.6
+    }
+  ],
+  "germany/moritzburg-castle": [
+    {
+      "path": "germany/frauenkirche-dresden",
+      "name": "Frauenkirche, Dresden",
+      "km": 12.6
+    }
+  ],
+  "germany/pillnitz-castle": [
+    {
+      "path": "germany/frauenkirche-dresden",
+      "name": "Frauenkirche, Dresden",
+      "km": 10.0
+    }
+  ],
+  "greece/fortezza-of-rethymno": [
+    {
+      "path": "greece/arkadi-monastery",
+      "name": "Arkadi Monastery",
+      "km": 15.9
+    }
+  ],
+  "greece/palamidi-fortress": [
+    {
+      "path": "greece/sanctuary-of-asclepius-epidaurus",
+      "name": "Sanctuary of Asclepius, Epidaurus",
+      "km": 24.1
+    }
+  ],
+  "hungary/buda-castle": [
+    {
+      "path": "hungary/matthias-church",
+      "name": "Matthias Church",
+      "km": 0.8
+    },
+    {
+      "path": "hungary/st-stephens-basilica",
+      "name": "St Stephen's Basilica",
+      "km": 1.2
+    }
+  ],
+  "hungary/esztergom-castle": [
+    {
+      "path": "hungary/esztergom-basilica",
+      "name": "Esztergom Basilica",
+      "km": 0.8
+    }
+  ],
+  "hungary/vajdahunyad-castle": [
+    {
+      "path": "hungary/st-stephens-basilica",
+      "name": "St Stephen's Basilica",
+      "km": 2.7
+    },
+    {
+      "path": "hungary/matthias-church",
+      "name": "Matthias Church",
+      "km": 3.9
+    }
+  ],
+  "hungary/visegrad-castle": [
+    {
+      "path": "hungary/esztergom-basilica",
+      "name": "Esztergom Basilica",
+      "km": 18.6
+    }
+  ],
+  "ireland/dublin-castle": [
+    {
+      "path": "ireland/christ-church-cathedral-dublin",
+      "name": "Christ Church Cathedral, Dublin",
+      "km": 0.3
+    },
+    {
+      "path": "ireland/st-patricks-cathedral-dublin",
+      "name": "St Patrick's Cathedral",
+      "km": 0.5
+    }
+  ],
+  "ireland/malahide-castle": [
+    {
+      "path": "ireland/christ-church-cathedral-dublin",
+      "name": "Christ Church Cathedral, Dublin",
+      "km": 14.3
+    },
+    {
+      "path": "ireland/st-patricks-cathedral-dublin",
+      "name": "St Patrick's Cathedral",
+      "km": 14.6
+    }
+  ],
+  "italy/bruneck-castle": [
+    {
+      "path": "italy/neustift-monastery",
+      "name": "Neustift Monastery",
+      "km": 22.8
+    }
+  ],
+  "italy/castel-dell-ovo": [
+    {
+      "path": "italy/sant-anna-dei-lombardi-naples",
+      "name": "Sant'Anna dei Lombardi, Naples",
+      "km": 1.8
+    },
+    {
+      "path": "italy/santa-chiara-cloister-naples",
+      "name": "Santa Chiara Cloister",
+      "km": 2.0
+    }
+  ],
+  "italy/castel-nuovo": [
+    {
+      "path": "italy/sant-anna-dei-lombardi-naples",
+      "name": "Sant'Anna dei Lombardi, Naples",
+      "km": 0.8
+    },
+    {
+      "path": "italy/santa-chiara-cloister-naples",
+      "name": "Santa Chiara Cloister",
+      "km": 0.9
+    }
+  ],
+  "italy/castel-santangelo": [
+    {
+      "path": "vatican-city/st-peters-basilica",
+      "name": "St Peter's Basilica",
+      "km": 1.1
+    },
+    {
+      "path": "italy/church-of-sant-ignazio-rome",
+      "name": "Church of Sant'Ignazio, Rome",
+      "km": 1.2
+    },
+    {
+      "path": "italy/santa-maria-maggiore",
+      "name": "Basilica of Santa Maria Maggiore",
+      "km": 2.7
+    }
+  ],
+  "italy/castel-santelmo": [
+    {
+      "path": "italy/sant-anna-dei-lombardi-naples",
+      "name": "Sant'Anna dei Lombardi, Naples",
+      "km": 1.1
+    },
+    {
+      "path": "italy/santa-chiara-cloister-naples",
+      "name": "Santa Chiara Cloister",
+      "km": 1.4
+    }
+  ],
+  "italy/castello-sforzesco": [
+    {
+      "path": "italy/milan-cathedral",
+      "name": "Milan Cathedral",
+      "km": 1.1
+    }
+  ],
+  "italy/castello-tricerchi": [
+    {
+      "path": "italy/monte-oliveto-maggiore-abbey",
+      "name": "Abbey of Monte Oliveto Maggiore",
+      "km": 20.0
+    }
+  ],
+  "italy/doges-palace": [
+    {
+      "path": "italy/st-marks-basilica",
+      "name": "St Mark's Basilica",
+      "km": 0.1
+    },
+    {
+      "path": "italy/basilica-dei-frari",
+      "name": "Basilica dei Frari",
+      "km": 1.1
+    }
+  ],
+  "italy/lateran-palace": [
+    {
+      "path": "italy/basilica-of-san-clemente",
+      "name": "Basilica of San Clemente",
+      "km": 0.8
+    },
+    {
+      "path": "italy/santa-croce-in-gerusalemme",
+      "name": "Basilica of the Holy Cross in Jerusalem",
+      "km": 0.9
+    },
+    {
+      "path": "italy/santa-maria-maggiore",
+      "name": "Basilica of Santa Maria Maggiore",
+      "km": 1.4
+    }
+  ],
+  "italy/lispida-castle": [
+    {
+      "path": "italy/scrovegni-chapel",
+      "name": "Scrovegni Chapel",
+      "km": 22.3
+    }
+  ],
+  "italy/modanella-castle": [
+    {
+      "path": "italy/monte-oliveto-maggiore-abbey",
+      "name": "Abbey of Monte Oliveto Maggiore",
+      "km": 17.2
+    },
+    {
+      "path": "italy/siena-cathedral",
+      "name": "Siena Cathedral",
+      "km": 18.0
+    }
+  ],
+  "italy/monterone-castle": [
+    {
+      "path": "italy/perugia-cathedral",
+      "name": "Perugia Cathedral",
+      "km": 3.8
+    },
+    {
+      "path": "italy/basilica-of-saint-francis-assisi",
+      "name": "Basilica of Saint Francis of Assisi",
+      "km": 15.2
+    }
+  ],
+  "italy/norman-swabian-castle-bari": [
+    {
+      "path": "italy/basilica-of-san-nicola-bari",
+      "name": "Basilica of San Nicola, Bari",
+      "km": 0.6
+    }
+  ],
+  "italy/palazzo-contarini-del-bovolo": [
+    {
+      "path": "italy/st-marks-basilica",
+      "name": "St Mark's Basilica",
+      "km": 0.4
+    },
+    {
+      "path": "italy/basilica-dei-frari",
+      "name": "Basilica dei Frari",
+      "km": 0.7
+    }
+  ],
+  "italy/palazzo-dei-normanni": [
+    {
+      "path": "italy/palatine-chapel-palermo",
+      "name": "Palatine Chapel",
+      "km": 0.2
+    },
+    {
+      "path": "italy/palermo-cathedral",
+      "name": "Palermo Cathedral",
+      "km": 0.5
+    },
+    {
+      "path": "italy/church-of-the-gesu-palermo",
+      "name": "Church of the Gesù, Palermo",
+      "km": 0.9
+    }
+  ],
+  "italy/palazzo-delle-papesse": [
+    {
+      "path": "italy/siena-cathedral",
+      "name": "Siena Cathedral",
+      "km": 0.2
+    },
+    {
+      "path": "italy/monte-oliveto-maggiore-abbey",
+      "name": "Abbey of Monte Oliveto Maggiore",
+      "km": 23.5
+    }
+  ],
+  "italy/palazzo-doria-pamphilj": [
+    {
+      "path": "italy/church-of-sant-ignazio-rome",
+      "name": "Church of Sant'Ignazio, Rome",
+      "km": 0.1
+    },
+    {
+      "path": "italy/santa-maria-maggiore",
+      "name": "Basilica of Santa Maria Maggiore",
+      "km": 1.5
+    },
+    {
+      "path": "italy/basilica-of-san-clemente",
+      "name": "Basilica of San Clemente",
+      "km": 1.8
+    }
+  ],
+  "italy/palazzo-madama": [
+    {
+      "path": "italy/basilica-of-superga",
+      "name": "Basilica of Superga",
+      "km": 6.5
+    }
+  ],
+  "italy/palazzo-pitti": [
+    {
+      "path": "italy/santa-maria-novella",
+      "name": "Santa Maria Novella",
+      "km": 1.0
+    },
+    {
+      "path": "italy/florence-cathedral",
+      "name": "Florence Cathedral",
+      "km": 1.1
+    },
+    {
+      "path": "italy/basilica-of-santa-croce",
+      "name": "Basilica of Santa Croce",
+      "km": 1.1
+    }
+  ],
+  "italy/palazzo-pubblico-siena": [
+    {
+      "path": "italy/siena-cathedral",
+      "name": "Siena Cathedral",
+      "km": 0.2
+    },
+    {
+      "path": "italy/monte-oliveto-maggiore-abbey",
+      "name": "Abbey of Monte Oliveto Maggiore",
+      "km": 23.5
+    }
+  ],
+  "italy/palazzo-vecchio": [
+    {
+      "path": "italy/florence-cathedral",
+      "name": "Florence Cathedral",
+      "km": 0.4
+    },
+    {
+      "path": "italy/basilica-of-santa-croce",
+      "name": "Basilica of Santa Croce",
+      "km": 0.6
+    },
+    {
+      "path": "italy/santa-maria-novella",
+      "name": "Santa Maria Novella",
+      "km": 0.7
+    }
+  ],
+  "italy/palazzo-venezia": [
+    {
+      "path": "italy/church-of-sant-ignazio-rome",
+      "name": "Church of Sant'Ignazio, Rome",
+      "km": 0.4
+    },
+    {
+      "path": "italy/santa-maria-maggiore",
+      "name": "Basilica of Santa Maria Maggiore",
+      "km": 1.4
+    },
+    {
+      "path": "italy/basilica-of-san-clemente",
+      "name": "Basilica of San Clemente",
+      "km": 1.5
+    }
+  ],
+  "italy/reggia-di-venaria": [
+    {
+      "path": "italy/basilica-of-superga",
+      "name": "Basilica of Superga",
+      "km": 11.7
+    }
+  ],
+  "italy/rocca-paolina": [
+    {
+      "path": "italy/perugia-cathedral",
+      "name": "Perugia Cathedral",
+      "km": 0.6
+    },
+    {
+      "path": "italy/basilica-of-saint-francis-assisi",
+      "name": "Basilica of Saint Francis of Assisi",
+      "km": 18.1
+    }
+  ],
+  "italy/san-fabiano-castle": [
+    {
+      "path": "italy/monte-oliveto-maggiore-abbey",
+      "name": "Abbey of Monte Oliveto Maggiore",
+      "km": 11.3
+    },
+    {
+      "path": "italy/siena-cathedral",
+      "name": "Siena Cathedral",
+      "km": 13.3
+    }
+  ],
+  "italy/san-pelagio-castle": [
+    {
+      "path": "italy/scrovegni-chapel",
+      "name": "Scrovegni Chapel",
+      "km": 18.3
+    }
+  ],
+  "italy/turin-royal-palace": [
+    {
+      "path": "italy/basilica-of-superga",
+      "name": "Basilica of Superga",
+      "km": 6.5
+    }
+  ],
+  "italy/zisa-palace": [
+    {
+      "path": "italy/palatine-chapel-palermo",
+      "name": "Palatine Chapel",
+      "km": 1.3
+    },
+    {
+      "path": "italy/palermo-cathedral",
+      "name": "Palermo Cathedral",
+      "km": 1.3
+    },
+    {
+      "path": "italy/church-of-the-gesu-palermo",
+      "name": "Church of the Gesù, Palermo",
+      "km": 1.8
+    }
+  ],
+  "lithuania/gediminas-tower": [
+    {
+      "path": "lithuania/vilnius-cathedral",
+      "name": "Vilnius Cathedral",
+      "km": 0.3
+    }
+  ],
+  "lithuania/palace-of-the-grand-dukes": [
+    {
+      "path": "lithuania/vilnius-cathedral",
+      "name": "Vilnius Cathedral",
+      "km": 0.2
+    }
+  ],
+  "lithuania/trakai-island-castle": [
+    {
+      "path": "lithuania/vilnius-cathedral",
+      "name": "Vilnius Cathedral",
+      "km": 23.4
+    }
+  ],
+  "malta/fort-st-angelo": [
+    {
+      "path": "malta/basilica-of-st-dominic-valletta",
+      "name": "Basilica of St Dominic, Valletta",
+      "km": 0.9
+    },
+    {
+      "path": "malta/st-johns-co-cathedral-valletta",
+      "name": "St John's Co-Cathedral, Valletta",
+      "km": 1.0
+    },
+    {
+      "path": "malta/st-catherines-monastery-valletta",
+      "name": "St Catherine's Monastery, Valletta",
+      "km": 1.0
+    }
+  ],
+  "malta/fort-st-elmo": [
+    {
+      "path": "malta/basilica-of-st-dominic-valletta",
+      "name": "Basilica of St Dominic, Valletta",
+      "km": 0.2
+    },
+    {
+      "path": "malta/st-catherines-monastery-valletta",
+      "name": "St Catherine's Monastery, Valletta",
+      "km": 0.3
+    },
+    {
+      "path": "malta/st-johns-co-cathedral-valletta",
+      "name": "St John's Co-Cathedral, Valletta",
+      "km": 0.5
+    }
+  ],
+  "malta/grand-masters-palace": [
+    {
+      "path": "malta/st-catherines-monastery-valletta",
+      "name": "St Catherine's Monastery, Valletta",
+      "km": 0.1
+    },
+    {
+      "path": "malta/basilica-of-st-dominic-valletta",
+      "name": "Basilica of St Dominic, Valletta",
+      "km": 0.2
+    },
+    {
+      "path": "malta/st-johns-co-cathedral-valletta",
+      "name": "St John's Co-Cathedral, Valletta",
+      "km": 0.2
+    }
+  ],
+  "malta/mdina": [
+    {
+      "path": "malta/st-pauls-cathedral-mdina",
+      "name": "St Paul's Cathedral, Mdina",
+      "km": 0.1
+    },
+    {
+      "path": "malta/mosta-rotunda",
+      "name": "Rotunda of Mosta",
+      "km": 3.3
+    },
+    {
+      "path": "malta/st-johns-co-cathedral-valletta",
+      "name": "St John's Co-Cathedral, Valletta",
+      "km": 10.0
+    }
+  ],
+  "malta/palazzo-falson": [
+    {
+      "path": "malta/st-pauls-cathedral-mdina",
+      "name": "St Paul's Cathedral, Mdina",
+      "km": 0.1
+    },
+    {
+      "path": "malta/mosta-rotunda",
+      "name": "Rotunda of Mosta",
+      "km": 3.3
+    },
+    {
+      "path": "malta/st-johns-co-cathedral-valletta",
+      "name": "St John's Co-Cathedral, Valletta",
+      "km": 10.0
+    }
+  ],
+  "malta/palazzo-parisio": [
+    {
+      "path": "malta/mosta-rotunda",
+      "name": "Rotunda of Mosta",
+      "km": 1.7
+    },
+    {
+      "path": "malta/st-pauls-cathedral-mdina",
+      "name": "St Paul's Cathedral, Mdina",
+      "km": 4.8
+    },
+    {
+      "path": "malta/st-johns-co-cathedral-valletta",
+      "name": "St John's Co-Cathedral, Valletta",
+      "km": 6.5
+    }
+  ],
+  "netherlands/de-haar-castle": [
+    {
+      "path": "netherlands/sint-janskerk-gouda",
+      "name": "Sint-Janskerk, Gouda",
+      "km": 13.4
+    }
+  ],
+  "netherlands/muiderslot": [
+    {
+      "path": "netherlands/oude-kerk-amsterdam",
+      "name": "Oude Kerk, Amsterdam",
+      "km": 12.3
+    },
+    {
+      "path": "netherlands/nieuwe-kerk-amsterdam",
+      "name": "Nieuwe Kerk, Amsterdam",
+      "km": 12.7
+    }
+  ],
+  "netherlands/royal-palace-amsterdam": [
+    {
+      "path": "netherlands/nieuwe-kerk-amsterdam",
+      "name": "Nieuwe Kerk, Amsterdam",
+      "km": 0.1
+    },
+    {
+      "path": "netherlands/oude-kerk-amsterdam",
+      "name": "Oude Kerk, Amsterdam",
+      "km": 0.5
+    }
+  ],
+  "north-macedonia/samuels-fortress": [
+    {
+      "path": "north-macedonia/saint-naum-monastery",
+      "name": "Saint Naum Monastery",
+      "km": 22.8
+    }
+  ],
+  "norway/bergenhus-fortress": [
+    {
+      "path": "norway/fantoft-stave-church",
+      "name": "Fantoft Stave Church",
+      "km": 6.9
+    }
+  ],
+  "poland/kornik-castle": [
+    {
+      "path": "poland/poznan-cathedral",
+      "name": "Poznań Cathedral",
+      "km": 21.8
+    }
+  ],
+  "poland/ksiaz-castle": [
+    {
+      "path": "poland/church-of-peace-swidnica",
+      "name": "Church of Peace, Świdnica",
+      "km": 14.4
+    },
+    {
+      "path": "poland/church-of-peace-jawor",
+      "name": "Church of Peace, Jawor",
+      "km": 22.4
+    }
+  ],
+  "poland/olsztyn-castle": [
+    {
+      "path": "poland/jasna-gora-monastery",
+      "name": "Jasna Góra Monastery",
+      "km": 11.8
+    }
+  ],
+  "poland/poznan-imperial-castle": [
+    {
+      "path": "poland/poznan-cathedral",
+      "name": "Poznań Cathedral",
+      "km": 2.3
+    }
+  ],
+  "poland/rogalin-palace": [
+    {
+      "path": "poland/poznan-cathedral",
+      "name": "Poznań Cathedral",
+      "km": 23.2
+    }
+  ],
+  "poland/wawel-castle": [
+    {
+      "path": "poland/wawel-cathedral",
+      "name": "Wawel Cathedral",
+      "km": 0.1
+    },
+    {
+      "path": "poland/st-marys-basilica-krakow",
+      "name": "St Mary's Basilica",
+      "km": 0.9
+    },
+    {
+      "path": "poland/divine-mercy-sanctuary-krakow",
+      "name": "Sanctuary of the Divine Mercy, Kraków",
+      "km": 3.8
+    }
+  ],
+  "portugal/almourol-castle": [
+    {
+      "path": "portugal/convent-of-christ-tomar",
+      "name": "Convent of Christ",
+      "km": 25.0
+    }
+  ],
+  "portugal/belem-tower": [
+    {
+      "path": "portugal/jeronimos-monastery",
+      "name": "Jerónimos Monastery",
+      "km": 1.1
+    },
+    {
+      "path": "portugal/lisbon-cathedral",
+      "name": "Lisbon Cathedral",
+      "km": 7.5
+    },
+    {
+      "path": "portugal/sao-vicente-de-fora-monastery",
+      "name": "São Vicente de Fora Monastery",
+      "km": 8.1
+    }
+  ],
+  "portugal/bishops-palace-porto": [
+    {
+      "path": "portugal/porto-cathedral",
+      "name": "Porto Cathedral",
+      "km": 0.1
+    }
+  ],
+  "portugal/castelo-sao-jorge": [
+    {
+      "path": "portugal/lisbon-cathedral",
+      "name": "Lisbon Cathedral",
+      "km": 0.4
+    },
+    {
+      "path": "portugal/sao-vicente-de-fora-monastery",
+      "name": "São Vicente de Fora Monastery",
+      "km": 0.5
+    },
+    {
+      "path": "portugal/jeronimos-monastery",
+      "name": "Jerónimos Monastery",
+      "km": 6.5
+    }
+  ],
+  "portugal/convent-of-christ-tomar": [
+    {
+      "path": "portugal/sanctuary-of-fatima",
+      "name": "Sanctuary of Fátima",
+      "km": 22.5
+    }
+  ],
+  "portugal/national-palace-of-ajuda": [
+    {
+      "path": "portugal/jeronimos-monastery",
+      "name": "Jerónimos Monastery",
+      "km": 1.7
+    },
+    {
+      "path": "portugal/lisbon-cathedral",
+      "name": "Lisbon Cathedral",
+      "km": 5.2
+    },
+    {
+      "path": "portugal/sao-vicente-de-fora-monastery",
+      "name": "São Vicente de Fora Monastery",
+      "km": 5.6
+    }
+  ],
+  "portugal/ourem-castle": [
+    {
+      "path": "portugal/sanctuary-of-fatima",
+      "name": "Sanctuary of Fátima",
+      "km": 6.9
+    },
+    {
+      "path": "portugal/convent-of-christ-tomar",
+      "name": "Convent of Christ",
+      "km": 15.4
+    },
+    {
+      "path": "portugal/batalha-monastery",
+      "name": "Batalha Monastery",
+      "km": 20.2
+    }
+  ],
+  "portugal/palacio-da-bolsa": [
+    {
+      "path": "portugal/porto-cathedral",
+      "name": "Porto Cathedral",
+      "km": 0.4
+    }
+  ],
+  "portugal/porto-de-mos-castle": [
+    {
+      "path": "portugal/batalha-monastery",
+      "name": "Batalha Monastery",
+      "km": 6.5
+    },
+    {
+      "path": "portugal/sanctuary-of-fatima",
+      "name": "Sanctuary of Fátima",
+      "km": 13.0
+    },
+    {
+      "path": "portugal/alcobaca-monastery",
+      "name": "Alcobaça Monastery",
+      "km": 15.0
+    }
+  ],
+  "romania/fagaras-fortress": [
+    {
+      "path": "romania/sinca-veche-cave-monastery",
+      "name": "Șinca Veche Cave Monastery",
+      "km": 17.8
+    }
+  ],
+  "romania/mogosoaia-palace": [
+    {
+      "path": "romania/peoples-salvation-cathedral",
+      "name": "People's Salvation Cathedral",
+      "km": 16.5
+    },
+    {
+      "path": "romania/stavropoleos-monastery",
+      "name": "Stavropoleos Monastery",
+      "km": 16.6
+    },
+    {
+      "path": "romania/tiganesti-monastery",
+      "name": "Țigănești Monastery",
+      "km": 20.5
+    }
+  ],
+  "scotland/edinburgh-castle": [
+    {
+      "path": "united-kingdom/rosslyn-chapel",
+      "name": "Rosslyn Chapel",
+      "km": 10.7
+    },
+    {
+      "path": "united-kingdom/dunfermline-abbey",
+      "name": "Dunfermline Abbey",
+      "km": 21.2
+    }
+  ],
+  "serbia/belgrade-fortress": [
+    {
+      "path": "serbia/church-of-saint-sava",
+      "name": "Church of Saint Sava",
+      "km": 3.2
+    }
+  ],
+  "serbia/maglic-fortress": [
+    {
+      "path": "serbia/zica-monastery",
+      "name": "Žiča Monastery",
+      "km": 11.8
+    },
+    {
+      "path": "serbia/studenica-monastery",
+      "name": "Studenica Monastery",
+      "km": 14.0
+    }
+  ],
+  "serbia/petrovaradin-fortress": [
+    {
+      "path": "serbia/krusedol-monastery",
+      "name": "Krušedol Monastery",
+      "km": 16.0
+    }
+  ],
+  "slovakia/bratislava-castle": [
+    {
+      "path": "slovakia/blue-church-bratislava",
+      "name": "Blue Church, Bratislava",
+      "km": 1.3
+    }
+  ],
+  "slovakia/devin-castle": [
+    {
+      "path": "slovakia/blue-church-bratislava",
+      "name": "Blue Church, Bratislava",
+      "km": 11.3
+    }
+  ],
+  "spain/alcazaba-de-almeria": [
+    {
+      "path": "spain/convent-of-las-puras",
+      "name": "Church and Convent of the Puras",
+      "km": 0.4
+    },
+    {
+      "path": "spain/almeria-cathedral",
+      "name": "Almería Cathedral",
+      "km": 0.4
+    }
+  ],
+  "spain/alcazaba-de-malaga": [
+    {
+      "path": "spain/malaga-cathedral",
+      "name": "Málaga Cathedral",
+      "km": 0.4
+    }
+  ],
+  "spain/alcazar-de-jerez": [
+    {
+      "path": "spain/jerez-cathedral",
+      "name": "Jerez Cathedral",
+      "km": 0.5
+    },
+    {
+      "path": "spain/church-of-san-miguel-jerez",
+      "name": "Church of San Miguel, Jerez",
+      "km": 0.6
+    }
+  ],
+  "spain/alcazar-de-los-reyes-cristianos": [
+    {
+      "path": "spain/mosque-cathedral-of-cordoba",
+      "name": "Mosque-Cathedral of Córdoba",
+      "km": 0.5
+    }
+  ],
+  "spain/alcazar-de-toledo": [
+    {
+      "path": "spain/toledo-cathedral",
+      "name": "Toledo Cathedral",
+      "km": 0.3
+    }
+  ],
+  "spain/alcazar-of-segovia": [
+    {
+      "path": "spain/segovia-cathedral",
+      "name": "Segovia Cathedral",
+      "km": 0.3
+    }
+  ],
+  "spain/alcazar-seville": [
+    {
+      "path": "spain/seville-cathedral",
+      "name": "Seville Cathedral",
+      "km": 0.4
+    },
+    {
+      "path": "spain/san-isidoro-del-campo-monastery",
+      "name": "Monastery of San Isidoro del Campo",
+      "km": 6.9
+    }
+  ],
+  "spain/alhambra-granada": [
+    {
+      "path": "spain/church-of-san-nicolas-granada",
+      "name": "Church of San Nicolás, Granada",
+      "km": 0.7
+    },
+    {
+      "path": "spain/royal-chapel-of-granada",
+      "name": "Royal Chapel of Granada",
+      "km": 1.0
+    },
+    {
+      "path": "spain/sacromonte-abbey",
+      "name": "Sacromonte Abbey",
+      "km": 1.2
+    }
+  ],
+  "spain/aljaferia-palace": [
+    {
+      "path": "spain/la-seo-cathedral-zaragoza",
+      "name": "La Seo Cathedral, Zaragoza",
+      "km": 1.8
+    }
+  ],
+  "spain/bellver-castle": [
+    {
+      "path": "spain/palma-cathedral",
+      "name": "Palma Cathedral",
+      "km": 1.6
+    },
+    {
+      "path": "spain/la-trapa-monastery-mallorca",
+      "name": "La Trapa Monastery, Mallorca",
+      "km": 23.4
+    }
+  ],
+  "spain/buen-amor-castle": [
+    {
+      "path": "spain/church-of-la-purisima-salamanca",
+      "name": "Church of La Purísima, Salamanca",
+      "km": 16.9
+    },
+    {
+      "path": "spain/salamanca-cathedral",
+      "name": "Salamanca Cathedral",
+      "km": 17.2
+    },
+    {
+      "path": "spain/las-duenas-convent-salamanca",
+      "name": "Las Dueñas Convent, Salamanca",
+      "km": 17.3
+    }
+  ],
+  "spain/castillo-de-gibralfaro": [
+    {
+      "path": "spain/malaga-cathedral",
+      "name": "Málaga Cathedral",
+      "km": 0.8
+    }
+  ],
+  "spain/ciudad-rodrigo-castle": [
+    {
+      "path": "spain/ciudad-rodrigo-cathedral",
+      "name": "Ciudad Rodrigo Cathedral",
+      "km": 0.2
+    }
+  ],
+  "spain/el-escorial": [
+    {
+      "path": "spain/valley-of-cuelgamuros",
+      "name": "Valley of Cuelgamuros",
+      "km": 5.7
+    }
+  ],
+  "spain/liria-palace": [
+    {
+      "path": "spain/comendadoras-de-santiago-monastery",
+      "name": "Comendadoras de Santiago Monastery",
+      "km": 0.1
+    },
+    {
+      "path": "spain/san-placido-monastery",
+      "name": "San Plácido Monastery",
+      "km": 0.6
+    },
+    {
+      "path": "spain/san-antonio-de-los-alemanes",
+      "name": "San Antonio de los Alemanes Church",
+      "km": 0.6
+    }
+  ],
+  "spain/monterrey-palace": [
+    {
+      "path": "spain/church-of-la-purisima-salamanca",
+      "name": "Church of La Purísima, Salamanca",
+      "km": 0.3
+    },
+    {
+      "path": "spain/las-duenas-convent-salamanca",
+      "name": "Las Dueñas Convent, Salamanca",
+      "km": 0.3
+    },
+    {
+      "path": "spain/convent-of-san-esteban-salamanca",
+      "name": "Convent of San Esteban, Salamanca",
+      "km": 0.4
+    }
+  ],
+  "spain/montjuic-castle": [
+    {
+      "path": "spain/barcelona-cathedral",
+      "name": "Barcelona Cathedral",
+      "km": 2.4
+    },
+    {
+      "path": "spain/santa-maria-del-mar-barcelona",
+      "name": "Santa Maria del Mar, Barcelona",
+      "km": 2.6
+    },
+    {
+      "path": "spain/sagrada-familia",
+      "name": "Sagrada Família",
+      "km": 4.5
+    }
+  ],
+  "spain/palacio-real-madrid": [
+    {
+      "path": "spain/almudena-cathedral",
+      "name": "Almudena Cathedral",
+      "km": 0.3
+    },
+    {
+      "path": "spain/san-placido-monastery",
+      "name": "San Plácido Monastery",
+      "km": 1.0
+    },
+    {
+      "path": "spain/san-antonio-de-los-alemanes",
+      "name": "San Antonio de los Alemanes Church",
+      "km": 1.0
+    }
+  ],
+  "spain/palacio-vela-de-los-cobos": [
+    {
+      "path": "spain/holy-chapel-of-the-savior",
+      "name": "Holy Chapel of the Savior",
+      "km": 2.3
+    },
+    {
+      "path": "spain/baeza-cathedral",
+      "name": "Baeza Cathedral",
+      "km": 7.8
+    }
+  ],
+  "spain/royal-palace-of-la-almudaina": [
+    {
+      "path": "spain/palma-cathedral",
+      "name": "Palma Cathedral",
+      "km": 0.1
+    },
+    {
+      "path": "spain/la-trapa-monastery-mallorca",
+      "name": "La Trapa Monastery, Mallorca",
+      "km": 24.8
+    }
+  ],
+  "spain/siguenza-castle": [
+    {
+      "path": "spain/siguenza-cathedral",
+      "name": "Sigüenza Cathedral",
+      "km": 0.8
+    }
+  ],
+  "spain/siurana-castle": [
+    {
+      "path": "spain/poblet-monastery",
+      "name": "Poblet Monastery",
+      "km": 18.5
+    }
+  ],
+  "spain/son-claret-castle": [
+    {
+      "path": "spain/la-trapa-monastery-mallorca",
+      "name": "La Trapa Monastery, Mallorca",
+      "km": 12.1
+    },
+    {
+      "path": "spain/palma-cathedral",
+      "name": "Palma Cathedral",
+      "km": 13.8
+    }
+  ],
+  "spain/son-vida-castle": [
+    {
+      "path": "spain/palma-cathedral",
+      "name": "Palma Cathedral",
+      "km": 5.5
+    },
+    {
+      "path": "spain/la-trapa-monastery-mallorca",
+      "name": "La Trapa Monastery, Mallorca",
+      "km": 20.5
+    }
+  ],
+  "turkey/dolmabahce-palace": [
+    {
+      "path": "turkey/hagia-sophia",
+      "name": "Hagia Sophia",
+      "km": 3.8
+    },
+    {
+      "path": "turkey/suleymaniye-mosque",
+      "name": "Süleymaniye Mosque",
+      "km": 4.0
+    },
+    {
+      "path": "turkey/blue-mosque",
+      "name": "Blue Mosque",
+      "km": 4.2
+    }
+  ],
+  "turkey/ortahisar-castle": [
+    {
+      "path": "turkey/keslik-monastery",
+      "name": "Keşlik Monastery",
+      "km": 13.6
+    }
+  ],
+  "turkey/topkapi-palace": [
+    {
+      "path": "turkey/hagia-sophia",
+      "name": "Hagia Sophia",
+      "km": 0.6
+    },
+    {
+      "path": "turkey/blue-mosque",
+      "name": "Blue Mosque",
+      "km": 1.1
+    },
+    {
+      "path": "turkey/suleymaniye-mosque",
+      "name": "Süleymaniye Mosque",
+      "km": 1.6
+    }
+  ],
+  "turkey/uchisar-castle": [
+    {
+      "path": "turkey/keslik-monastery",
+      "name": "Keşlik Monastery",
+      "km": 10.2
+    }
+  ],
+  "turkey/yedikule-fortress": [
+    {
+      "path": "turkey/hirami-ahmet-pasha-mosque",
+      "name": "Hirami Ahmet Pasha Mosque",
+      "km": 3.9
+    },
+    {
+      "path": "turkey/zeyrek-mosque-pantokrator",
+      "name": "Zeyrek Mosque (Pantokrator Church)",
+      "km": 3.9
+    },
+    {
+      "path": "turkey/chora-mosque",
+      "name": "Chora Mosque",
+      "km": 3.9
+    }
+  ]
+}

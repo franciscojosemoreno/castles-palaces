@@ -38,6 +38,11 @@ export default function AboutPage() {
           explains the sources we use, how we handle disagreements between them, and where our prices, locations and photos come from.
         </p>
         <p>
+          We also publish{' '}
+          <a href="https://www.sacred-landmarks.com" target="_blank" rel="noopener" className="text-[#1761a0] underline hover:text-[#c9a84c] transition-colors">Sacred Landmarks</a>,
+          a guide to visiting historic cathedrals, monasteries, mosques and temples around the world.
+        </p>
+        <p>
           This site uses affiliate links with GetYourGuide (tours and tickets) and Booking.com (castle hotels). When you book a tour or a stay through our links, we may earn a small commission at no additional cost to you. This is what keeps the site free and independent.
         </p>
 

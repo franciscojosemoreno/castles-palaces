@@ -21,6 +21,7 @@ import { inlineText } from '@/components/ui/InlineText';
 import { hasInlineMarkdown } from '@/lib/inline-markdown';
 import { resolveInternalLink } from '@/lib/internal-links';
 import { getCastleSources } from '@/lib/sources';
+import { getSacredSitesNearby, SACRED_LANDMARKS_URL } from '@/lib/sacred-sites';
 import { getToursVisitingCastle } from '@/lib/tours';
 import { formatMonthYear, getCastleLastModified } from '@/lib/lastmod';
 import { fillYear, guideYear } from '@/lib/year';
@@ -83,6 +84,7 @@ export default async function CastlePage({ params }: PageProps) {
   const nearbyHotels = getNearbyHotels(castle);
   const nearbyHotelIds = new Set(nearbyHotels.map((h) => h.castle.id));
   const nearby = getNearbyCastles(castle, 4, nearbyHotelIds);
+  const sacredSites = getSacredSitesNearby(castle.country, castle.id);
   const moreInCountry = getMoreCastlesInCountry(castle);
   const sources = getCastleSources(castle.id);
   const visitingTours = getToursVisitingCastle(castle.id);
@@ -408,6 +410,33 @@ export default async function CastlePage({ params }: PageProps) {
                     <CastleCard key={c.id} castle={c} variant="compact" distanceKm={distanceKm} />
                   ))}
                 </div>
+              </section>
+            )}
+
+            {/* Places of worship nearby, on our sister site: followed links, opened in a new tab to keep the booking page */}
+            {sacredSites.length > 0 && (
+              <section className="mb-10">
+                <h2 className="font-serif font-bold text-[#1761a0] text-2xl mb-4">Sacred sites nearby</h2>
+                <p className="text-sm text-stone-600 mb-4">
+                  Historic places of worship near {castle.name}, from our sister site Sacred Landmarks.
+                </p>
+                <ul className="space-y-2">
+                  {sacredSites.map((site) => (
+                    <li key={site.path}>
+                      <a
+                        href={`${SACRED_LANDMARKS_URL}/places/${site.path}`}
+                        target="_blank"
+                        rel="noopener"
+                        className="text-[#1761a0] hover:underline font-medium"
+                      >
+                        {site.name}
+                      </a>
+                      <span className="text-sm text-stone-500">
+                        {site.km < 1 ? ' · less than 1 km away' : ` · ${Math.max(1, Math.round(site.km))} km away`}
+                      </span>
+                    </li>
+                  ))}
+                </ul>
               </section>
             )}
 
