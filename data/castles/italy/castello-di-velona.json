@@ -11,8 +11,8 @@
   "region": "Tuscany (Val d'Orcia)",
   "nearest_city": "Montalcino, Tuscany",
   "address": "Località La Velona, 53024 Montalcino SI, Italy",
-  "lat": 42.9852,
-  "lng": 11.4927,
+  "lat": 42.9828,
+  "lng": 11.53624,
   "unesco": false,
   "year_built": 1150,
   "architectural_style": "Medieval hilltop castle of Sienese-Florentine border-territory origin, documented from approximately the 12th century on a commanding ridge above the Orcia and Asso valleys near Montalcino; the historic fortified structure was substantially restored and integrated into a luxury resort and thermal spa complex in the late 20th and early 21st centuries; the castle's towers, walls, and principal rooms are preserved and form the architectural core of the resort; the surrounding estate overlooks Val d'Orcia UNESCO landscape and the Brunello di Montalcino vineyards; the GetYourGuide day pass grants access to the resort's thermal pool and spa facilities, not to a heritage tour of historic interiors",
@@ -82,7 +82,8 @@
   "routes": [],
   "nearby_castles": [
     "monteriggioni",
-    "castel-di-poggio"
+    "castel-di-poggio",
+    "potentino-castle"
   ],
   "gyg_location_id": "5056",
   "gyg_direct_link_override": true,

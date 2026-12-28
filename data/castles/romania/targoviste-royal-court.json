@@ -11,8 +11,8 @@
   "region": "Dâmbovița County, Wallachia",
   "nearest_city": "Bucharest",
   "address": "Strada Justiției 7, Târgoviște 130024, Romania",
-  "lat": 44.9268,
-  "lng": 25.4564,
+  "lat": 44.93244,
+  "lng": 25.45818,
   "unesco": false,
   "year_built": 1400,
   "architectural_style": "Wallachian Princely Court — a complex of multiple construction phases from the late 14th through the 17th century; the primary surviving structure is the Chindia Tower (Turnul Chindiei, c. 1460), a 27-metre circular defensive and watchtower in late-Wallachian style; the ruins of the Princely Court church (Curtea Veche) preserve Gothic-Byzantine hybrid elements characteristic of 15th-century Wallachian religious architecture under the influence of both Orthodox tradition and Transylvanian Gothic; the archaeological ruins of the throne hall and residential wings complete the site",
@@ -86,7 +86,8 @@
   "routes": [],
   "nearby_castles": [
     "poenari-castle",
-    "bran-castle"
+    "bran-castle",
+    "peles-castle"
   ],
   "gyg_location_id": "2011",
   "gyg_search_query": "Vlad Impaler Targoviste day tour Bucharest",

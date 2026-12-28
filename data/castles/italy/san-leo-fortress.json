@@ -11,8 +11,8 @@
   "region": "Emilia-Romagna / Montefeltro",
   "nearest_city": "Rimini",
   "address": "Via Leopardi, 61018 San Leo RN, Italy",
-  "lat": 43.8928,
-  "lng": 12.3456,
+  "lat": 43.89623,
+  "lng": 12.34604,
   "unesco": false,
   "year_built": 1479,
   "architectural_style": "Late Renaissance military fortress, considered one of Francesco di Giorgio Martini's masterworks — the architect (1439–1501), a Sienese polymath who was painter, sculptor, architect, and military engineer simultaneously, designed San Leo's current fortress between 1479 and 1488 for Federico da Montefeltro and his successor; the fortress exemplifies the Italian transition from medieval tower castle to artillery-era bastion fort, with the compact, low-profile, angled-bastion design that would influence military architecture for two centuries; the exceptional position — a sheer sandstone rock rising 650m — is the defining element of the site, making it one of the most dramatically sited fortresses in Italy",
@@ -84,7 +84,8 @@
   "last_updated": "2026-12-12",
   "routes": [],
   "nearby_castles": [
-    "gradara-castle"
+    "gradara-castle",
+    "guaita-tower"
   ],
   "gyg_location_id": "189977",
   "gyg_search_query": "San Leo Fortress entry ticket Montefeltro Italy",

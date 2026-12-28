@@ -9,8 +9,8 @@
   "region": "Scottish Borders — Eddleston, near Peebles",
   "nearest_city": "Peebles",
   "address": "Old Manse Road, Eddleston, Scottish Borders EH45 8QW, Scotland",
-  "lat": 55.7275,
-  "lng": -3.2081,
+  "lat": 55.71279,
+  "lng": -3.21706,
   "unesco": false,
   "year_built": 1401,
   "architectural_style": "Early 15th-century peel tower, encased in 1536 by a Scots Baronial building known as 'Darnhall,' with a French/Jacobean façade added 1700–1715",
@@ -71,7 +71,8 @@
   "nearby_castles": [
     "neidpath-castle",
     "thirlestane-castle",
-    "aikwood-tower"
+    "aikwood-tower",
+    "cringletie-house"
   ],
   "gyg_location_id": null,
   "gyg_search_query": null,

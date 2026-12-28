@@ -10,8 +10,8 @@
   "region": "Umbria — Castel Ritaldi (San Giovanni della Botonta), Perugia Province",
   "nearest_city": "Spoleto",
   "address": "Via Albornoz, Castel San Giovanni, 06044 Castel Ritaldi PG, Italy",
-  "lat": 42.8167,
-  "lng": 12.6667,
+  "lat": 42.83511,
+  "lng": 12.70562,
   "unesco": false,
   "built_century": 14,
   "architectural_style": "14th-century fortress, originally called Castello Albornoz; \"Botonta\" derives from an old term meaning \"border place\" between Trevi and Spoleto",
@@ -64,7 +64,8 @@
   "last_updated": "2026-12-13",
   "routes": [],
   "nearby_castles": [
-    "cardaneto-castle"
+    "cardaneto-castle",
+    "postignano-castle"
   ],
   "gyg_location_id": null,
   "gyg_search_query": null,

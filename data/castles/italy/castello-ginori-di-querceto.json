@@ -11,8 +11,8 @@
   "region": "Tuscany, Pisa province — Montecatini Val di Cecina/Bibbona, near Bolgheri, coastal Maremma",
   "nearest_city": "Bolgheri",
   "address": "Querceto, 57020 Montecatini Val di Cecina, Italy",
-  "lat": 43.2542,
-  "lng": 10.6988,
+  "lat": 43.2945,
+  "lng": 10.72828,
   "unesco": false,
   "year_built": 1000,
   "architectural_style": "Neo-Medieval revival (1930s) over a medieval and Renaissance core — the site traces its origins to c.1000 AD as a frontier settlement belonging to the church of Massa Marittima; the 1577 villa built by the Lisci family was the estate's main residential building for over three and a half centuries before Marchese Lorenzo Ginori undertook a deliberate Neo-Medieval remodelling in the 1930s, giving the estate its current castle silhouette with towers, crenellations, and a fortified gate; the 250-hectare estate encompasses vineyards, olive groves, and cereal fields in the coastal Val di Cecina, distinct from the inland Chianti and Val d'Orcia wine-estate clusters",
@@ -85,7 +85,8 @@
   "nearby_castles": [
     "brolio-castle",
     "castello-tricerchi",
-    "castle-of-poppiano"
+    "castle-of-poppiano",
+    "castello-di-casole"
   ],
   "gyg_location_id": "109307",
   "gyg_search_query": "Castello Ginori Querceto wine tasting Bolgheri Tuscany",

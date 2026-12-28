@@ -11,8 +11,8 @@
   "region": "Brașov County, Transylvania",
   "nearest_city": "Brașov",
   "address": "Sat Viscri, 507242 Bunești, Brașov County, Romania",
-  "lat": 46.0686,
-  "lng": 25.3218,
+  "lat": 46.05486,
+  "lng": 25.08858,
   "unesco": true,
   "year_built": 1185,
   "architectural_style": "Romanesque foundation (12th century, pre-Saxon Székely chapel adapted); Gothic additions 13th–15th century; characteristic circular defensive walls with three small towers; whitewashed church interior with original wooden galleries and painted decoration",
@@ -90,7 +90,8 @@
     "sighisoara-citadel",
     "biertan-fortified-church",
     "prejmer-fortified-church",
-    "rasnov-fortress"
+    "rasnov-fortress",
+    "rupea-fortress"
   ],
   "gyg_location_id": "2003",
   "gyg_search_query": "Viscri fortified church UNESCO Saxon village Transylvania day trip Brașov",

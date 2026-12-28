@@ -10,8 +10,8 @@
   "region": "Thuringia — Ettersburg, near Weimar",
   "nearest_city": "Weimar",
   "address": "Schloss Ettersburg 1, 99439 Ettersburg, Germany",
-  "lat": 51.035,
-  "lng": 11.312,
+  "lat": 51.03253,
+  "lng": 11.27368,
   "unesco": true,
   "year_built": 1706,
   "architectural_style": "Three-winged building built 1706–1712 for Duke Wilhelm Ernst von Sachsen-Weimar, with a three-story \"New Castle\" added in 1722; part of the UNESCO \"Classical Weimar\" World Heritage ensemble",
@@ -70,7 +70,8 @@
   "routes": [],
   "nearby_castles": [
     "wartburg-castle",
-    "eyba-castle"
+    "eyba-castle",
+    "beichlingen-palace"
   ],
   "gyg_location_id": null,
   "gyg_search_query": null,

@@ -8,11 +8,11 @@
   "priority_score": 72,
   "annual_visitors": 25000,
   "country": "luxembourg",
-  "region": "Valley of the Seven Castles, Commune of Septfontaines, Luxembourg",
+  "region": "Valley of the Seven Castles, Commune of Helperknapp, Luxembourg",
   "nearest_city": "Luxembourg City",
   "address": "Château d'Ansembourg, L-8381 Ansembourg, Luxembourg",
-  "lat": 49.7183,
-  "lng": 6.1033,
+  "lat": 49.70068,
+  "lng": 6.04662,
   "unesco": false,
   "year_built": 1240,
   "architectural_style": "Twin-castle site: the medieval 'Old Castle' (13th century) occupies a rocky spur above the Eisch river valley — a ruined fortification with towers and curtain walls typical of Luxembourgish medieval military architecture; adjacent stands the 'New Castle,' a 17th-century Baroque manor built into and around the older structure with formal terraced gardens descending toward the river",
@@ -86,7 +86,8 @@
   "nearby_castles": [
     "vianden-castle",
     "beaufort-castle",
-    "larochette-castle"
+    "larochette-castle",
+    "useldange-castle"
   ],
   "gyg_location_id": "430",
   "gyg_search_query": "Valley Seven Castles Luxembourg private tour Ansembourg Eisch guided full day",

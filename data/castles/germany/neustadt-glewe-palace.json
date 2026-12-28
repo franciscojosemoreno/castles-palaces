@@ -10,8 +10,8 @@
   "region": "Mecklenburg-Vorpommern — Neustadt-Glewe, Landkreis Ludwigslust-Parchim",
   "nearest_city": "Ludwigslust",
   "address": "Schlossfreiheit 1, 19306 Neustadt-Glewe, Germany",
-  "lat": 53.398,
-  "lng": 11.598,
+  "lat": 53.38242,
+  "lng": 11.58806,
   "unesco": false,
   "year_built": 1619,
   "architectural_style": "Palace in Dutch late-Renaissance forms (Neues Schloss), begun in 1619 and completed 1712–1717, with Baroque stucco by the Italian Josef Mogia",
@@ -67,7 +67,8 @@
   "last_updated": "2026-12-13",
   "routes": [],
   "nearby_castles": [
-    "schwerin-castle"
+    "schwerin-castle",
+    "basthorst-castle"
   ],
   "gyg_location_id": null,
   "gyg_search_query": null,

@@ -11,8 +11,8 @@
   "region": "Calabria, Cosenza Province, Pollino-Calabria",
   "nearest_city": "Taranto",
   "address": "Via Castello, 87074 Rocca Imperiale CS, Italy",
-  "lat": 40.1187,
-  "lng": 16.5854,
+  "lat": 40.10941,
+  "lng": 16.57742,
   "unesco": false,
   "year_built": 1225,
   "architectural_style": "Hohenstaufen imperial castle built by Frederick II, Holy Roman Emperor, in 1225 — part of the network of defensive and administrative fortifications Frederick II constructed across southern Italy and Sicily during his reign; the castle sits on a ridge above the village of Rocca Imperiale in northern Calabria, on the Ionian coast at the border between Calabria and Basilicata; the structure follows the Frederician military design logic also evident in Castel del Monte and the other Hohenstaufen castles of the Mezzogiorno — a strategic hilltop position commanding the coastal plain and the inland routes, built to serve both administrative and defensive functions in the imperial management of the Kingdom of Sicily; the castle was expanded and modified under the Angevin dynasty that succeeded the Hohenstaufens in southern Italy after 1266, and underwent further changes under subsequent feudal lords; the village below the castle is a medieval hilltown whose urban structure follows the hillside in the pattern typical of the Norman-Swabian settlement pattern in Calabria; the area around Rocca Imperiale is known for its PGI-designated lemons (Limone di Rocca Imperiale IGP) — a specific local citrus cultivar of notable fragrance grown on the terraces below the castle",
@@ -82,7 +82,8 @@
   "routes": [],
   "nearby_castles": [
     "castel-del-monte",
-    "le-castella-fortress"
+    "le-castella-fortress",
+    "serragiumenta-castle"
   ],
   "gyg_location_id": "203322",
   "gyg_search_query": "Rocca Imperiale Castle Calabria tour",

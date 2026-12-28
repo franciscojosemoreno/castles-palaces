@@ -11,8 +11,8 @@
   "region": "Rhineland-Palatinate (Eifel)",
   "nearest_city": "Manderscheid",
   "address": "Niederburg, 54531 Manderscheid, Germany",
-  "lat": 50.0981,
-  "lng": 6.8042,
+  "lat": 50.09155,
+  "lng": 6.81752,
   "unesco": false,
   "year_built": 1130,
   "architectural_style": "12th-century medieval ruins on a ridge above the Lieser river valley in the Eifel highlands, constituting the lower of two castle ruins — Niederburg (Lower Castle) and Oberburg (Upper Castle) — positioned on opposite ridges of the valley with the town of Manderscheid between them; the twin-castle configuration was characteristic of divided inheritances within medieval noble families, with the Lords of Manderscheid holding both castles and different branches controlling each at various periods; the Niederburg fell into ruin after a 17th-century fire and was never rebuilt; the ruins include the remains of the keep, curtain walls, and gate structures on a dramatic forested ridge above the valley floor; guided access only on Sundays at 14:00 in German",
@@ -82,7 +82,8 @@
   "routes": [],
   "nearby_castles": [
     "reichsburg-cochem",
-    "eltz-castle"
+    "eltz-castle",
+    "lieser-castle"
   ],
   "gyg_location_id": "169009",
   "gyg_direct_link_override": true,

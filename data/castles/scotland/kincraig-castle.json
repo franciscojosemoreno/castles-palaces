@@ -9,8 +9,8 @@
   "region": "Highlands — Invergordon, Ross-shire",
   "nearest_city": "Inverness",
   "address": "Invergordon, Ross-shire IV18 0LF, Scotland",
-  "lat": 57.6889,
-  "lng": -4.1200,
+  "lat": 57.70923,
+  "lng": -4.19733,
   "unesco": false,
   "year_built": 1800,
   "architectural_style": "Scots Baronial mansion, built around 1800 and substantially remodelled in 1872 with the addition of a tower, corner bartizans and a new main entrance",
@@ -74,7 +74,8 @@
   "nearby_castles": [
     "dunrobin-castle",
     "inverness-castle",
-    "urquhart-castle"
+    "urquhart-castle",
+    "mansfield-castle"
   ],
   "gyg_location_id": null,
   "gyg_search_query": null,

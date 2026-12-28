@@ -11,8 +11,8 @@
   "region": "Bar Municipality — 5 km from the modern town of Bar and Adriatic port, at the foot of Mount Rumija",
   "nearest_city": "Bar",
   "address": "Stari Bar, 85000 Bar, Montenegro",
-  "lat": 42.0958,
-  "lng": 19.1197,
+  "lat": 42.09327,
+  "lng": 19.1353,
   "unesco": false,
   "year_built": 600,
   "architectural_style": "Layered fortified town — Byzantine 6th-century origins; Venetian curtain walls, towers, and the Lion of St. Mark gate; an Ottoman mosque (1662 Omerbašić Mosque) and hammam; residential quarters and churches; abandoned after the 1979 earthquake; partially restored open-air ruin complex",
@@ -93,7 +93,8 @@
   "routes": [],
   "nearby_castles": [
     "budva-citadel",
-    "kotor-city-walls"
+    "kotor-city-walls",
+    "zabljak-crnojevica"
   ],
   "gyg_location_id": "256994",
   "gyg_search_query": "Stari Bar fortress Montenegro Bar tour",

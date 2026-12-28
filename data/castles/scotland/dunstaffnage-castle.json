@@ -11,8 +11,8 @@
   "region": "Argyll",
   "nearest_city": "Oban",
   "address": "Dunstaffnage, Oban, Argyll, PA37 1PZ, Scotland",
-  "lat": 56.4615,
-  "lng": -5.4327,
+  "lat": 56.45472,
+  "lng": -5.4375,
   "unesco": false,
   "year_built": 1220,
   "architectural_style": "MacDougall clan curtain-wall castle on a promontory of conglomerate rock above Loch Etive, 3 km north of Oban; built c.1220–1250 by the MacDougall Lords of Lorn, probably on the site of an earlier fort and likely near the location of the ancient Dál Riata capital; one of the largest and earliest curtain-wall castles in Scotland, with walls up to 3 metres thick and rising to 18 metres; the original castle had round corner towers and a great hall against the inner wall; the MacDougalls lost the castle to Robert the Bruce in 1309 after the defeat of the MacDougall-English alliance at the Pass of Brander; castle passed to the Stewart family, then to the Campbells of Argyll; a chapel dating from the 13th century stands within the outer enclosure — one of the earliest ecclesiastical buildings in Argyll still partially standing; Flora MacDonald, who helped Bonnie Prince Charlie escape after Culloden in 1746, was briefly imprisoned at Dunstaffnage before transfer to London; Robert Stevenson, the lighthouse engineer and grandfather of Robert Louis Stevenson, used Dunstaffnage as a base while building lighthouses in the Firth of Lorn; managed by Historic Environment Scotland (HES)",
@@ -83,7 +83,8 @@
   "routes": [],
   "nearby_castles": [
     "kilchurn-castle",
-    "inveraray-castle"
+    "inveraray-castle",
+    "dunollie-castle"
   ],
   "gyg_location_id": "1011",
   "gyg_search_query": "Dunstaffnage Castle Oban Argyll Scotland day trip",

@@ -11,8 +11,8 @@
   "region": "Lazio",
   "nearest_city": "Anagni",
   "address": "Via Vittorio Emanuele, 03012 Anagni FR, Italy",
-  "lat": 41.7435,
-  "lng": 13.1553,
+  "lat": 41.74279,
+  "lng": 13.16061,
   "unesco": false,
   "year_built": 1296,
   "architectural_style": "Late medieval Italian Gothic palace built for the Caetani family, the dynastic house of Pope Boniface VIII, during his pontificate in the 1290s; the building occupies a prominent position in Anagni's historic centre, with pointed-arch windows and heavy stone construction typical of Lazio noble family palaces of the period; Anagni produced four medieval popes — Innocent III, Gregory IX, Alexander IV, and Boniface VIII — and the town's cathedral houses a celebrated cycle of 13th-century Romanesque crypt frescoes separate from the palace; the site is associated with the Anagni Outrage of 1303, when Guillaume de Nogaret and Sciarra Colonna seized Boniface VIII in the palace and held him captive for three days, an event that precipitated the pope's death weeks later and the Avignon papacy's 68-year transfer of the papal court to France",
@@ -81,7 +81,8 @@
   "routes": [],
   "nearby_castles": [
     "castel-gandolfo",
-    "palazzo-farnese-caprarola"
+    "palazzo-farnese-caprarola",
+    "boncompagni-castle"
   ],
   "gyg_location_id": "153518",
   "gyg_direct_link_override": true,

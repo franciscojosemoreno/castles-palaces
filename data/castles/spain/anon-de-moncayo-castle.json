@@ -10,8 +10,8 @@
   "region": "Añón, Province of Zaragoza, Aragon — Moncayo region, 5 km from the Monastery of Veruela",
   "nearest_city": "Tarazona",
   "address": "Plaza de la Iglesia, 6, 50590 Añón de Moncayo, Zaragoza, Spain",
-  "lat": 41.8500,
-  "lng": -1.7833,
+  "lat": 41.77852,
+  "lng": -1.72167,
   "unesco": false,
   "architectural_style": "A 13th-century castle of the Knights Hospitaller in the Moncayo region, converted into a rural guesthouse and run as a family business",
   "price_adult": null,
@@ -68,7 +68,8 @@
   "routes": [],
   "nearby_castles": [
     "grisel-castle",
-    "bulbuente-castle"
+    "bulbuente-castle",
+    "trasmoz-castle"
   ],
   "gyg_location_id": null,
   "gyg_search_query": null,

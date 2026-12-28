@@ -10,8 +10,8 @@
   "region": "Rhineland-Palatinate — Oberwesel, Rhine Gorge (UNESCO)",
   "nearest_city": "Oberwesel",
   "address": "Auf Schönburg, 55430 Oberwesel, Germany",
-  "lat": 50.1095,
-  "lng": 7.7255,
+  "lat": 50.10118,
+  "lng": 7.73225,
   "unesco": true,
   "year_built": 966,
   "architectural_style": "Medieval hill castle first documented in 966, burned by French troops in 1689 and substantially rebuilt during the 19th-century Romantic revival of the Rhine",
@@ -72,7 +72,8 @@
   "routes": [],
   "nearby_castles": [
     "stahleck-castle",
-    "marksburg-castle"
+    "marksburg-castle",
+    "gutenfels-castle"
   ],
   "gyg_location_id": null,
   "gyg_search_query": null,

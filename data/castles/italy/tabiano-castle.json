@@ -10,8 +10,8 @@
   "region": "Emilia-Romagna — Tabiano, Salsomaggiore Terme, Parma Province",
   "nearest_city": "Parma",
   "address": "Via Castello, 6, 43039 Tabiano PR, Italy",
-  "lat": 44.8167,
-  "lng": 10.0500,
+  "lat": 44.79229,
+  "lng": 10.02358,
   "unesco": false,
   "built_century": 11,
   "architectural_style": "Village that grew in the 11th century at the foot of the Pallavicino fortress, on the ruins of a Roman settlement; today a restored diffuse-hotel hamlet",
@@ -68,7 +68,8 @@
   "last_updated": "2026-12-12",
   "routes": [],
   "nearby_castles": [
-    "castello-di-torrechiara"
+    "castello-di-torrechiara",
+    "vigoleno-castle"
   ],
   "gyg_location_id": null,
   "gyg_search_query": null,

@@ -11,8 +11,8 @@
   "region": "Valencian Community / Alicante Province",
   "nearest_city": "Benidorm",
   "address": "Carrer Callosa, 03517 Guadalest, Alicante, Spain",
-  "lat": 38.6653,
-  "lng": -0.1953,
+  "lat": 38.67691,
+  "lng": -0.19812,
   "unesco": false,
   "year_built": 711,
   "architectural_style": "Moorish origin castle with subsequent Christian additions — the original fortress was built during the Moorish period on a natural rock pinnacle above the Guadalest Valley; after the Christian Reconquista, it was taken by Jaime I of Aragon in 1258 and incorporated into the Crown of Aragon defensive network; the current accessible structure is a rock-cut gateway, a partially reconstructed keep, and the walls of the fortified medieval village below; the upper fortress is extremely compact given the constraints of the pinnacle site, and the village retains a well-preserved historic urban fabric",
@@ -87,7 +87,8 @@
   "nearby_castles": [
     "santa-barbara-castle",
     "altamira-palace",
-    "calahorra-tower"
+    "calahorra-tower",
+    "gandia-ducal-palace"
   ],
   "gyg_location_id": "118135",
   "gyg_search_query": "Guadalest Castle Alicante Benidorm tour transfer",

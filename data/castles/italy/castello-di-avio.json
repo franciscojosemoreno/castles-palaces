@@ -11,8 +11,8 @@
   "region": "Trentino",
   "nearest_city": "Rovereto",
   "address": "Via al Castello 1, 38063 Sabbionara di Avio TN, Italy",
-  "lat": 45.7357,
-  "lng": 10.9414,
+  "lat": 45.74641,
+  "lng": 10.95191,
   "unesco": false,
   "year_built": 1000,
   "architectural_style": "Trentino medieval castle; early fortress documented from 1000 AD; expanded by the Castelbarco family in the 13th–14th centuries; the Guard's Tower contains a rare cycle of secular Gothic frescoes (14th century); FAI property since 1977",
@@ -81,7 +81,8 @@
     "scaligero-castle-sirmione",
     "buonconsiglio-castle",
     "thiene-castle",
-    "rocca-di-lonato"
+    "rocca-di-lonato",
+    "palazzo-maffei"
   ],
   "more_castles_in_country": [
     "castello-di-masino"

@@ -3,17 +3,17 @@
     {
       "path": "armenia/akhtala-monastery",
       "name": "Akhtala Monastery",
-      "km": 1.9
+      "km": 2.1
     },
     {
       "path": "armenia/haghpat-monastery",
       "name": "Haghpat Monastery",
-      "km": 6.3
+      "km": 9.1
     },
     {
       "path": "armenia/sanahin-monastery",
       "name": "Sanahin Monastery",
-      "km": 9.9
+      "km": 12.6
     }
   ],
   "austria/aggstein-castle": [
@@ -123,43 +123,43 @@
     {
       "path": "bulgaria/bachkovo-monastery",
       "name": "Bachkovo Monastery",
-      "km": 5.2
+      "km": 5.3
     }
   ],
   "croatia/st-johns-fortress-sibenik": [
     {
-      "path": "croatia/franciscan-monastery-sibenik",
-      "name": "Franciscan Monastery, Šibenik",
-      "km": 0.6
-    },
-    {
       "path": "croatia/sibenik-cathedral",
       "name": "Šibenik Cathedral",
-      "km": 0.6
+      "km": 0.7
+    },
+    {
+      "path": "croatia/franciscan-monastery-sibenik",
+      "name": "Franciscan Monastery, Šibenik",
+      "km": 0.8
     }
   ],
   "croatia/st-michaels-fortress-sibenik": [
     {
-      "path": "croatia/franciscan-monastery-sibenik",
-      "name": "Franciscan Monastery, Šibenik",
-      "km": 0.4
-    },
-    {
       "path": "croatia/sibenik-cathedral",
       "name": "Šibenik Cathedral",
-      "km": 0.7
+      "km": 0.2
+    },
+    {
+      "path": "croatia/franciscan-monastery-sibenik",
+      "name": "Franciscan Monastery, Šibenik",
+      "km": 0.5
     }
   ],
   "croatia/st-nicholas-fortress": [
     {
       "path": "croatia/sibenik-cathedral",
       "name": "Šibenik Cathedral",
-      "km": 2.8
+      "km": 3.2
     },
     {
       "path": "croatia/franciscan-monastery-sibenik",
       "name": "Franciscan Monastery, Šibenik",
-      "km": 3.0
+      "km": 3.3
     }
   ],
   "cyprus/kolossi-castle": [
@@ -239,7 +239,7 @@
     {
       "path": "united-kingdom/st-mary-redcliffe-bristol",
       "name": "St Mary Redcliffe, Bristol",
-      "km": 18.6
+      "km": 18.9
     }
   ],
   "england/tower-of-london": [
@@ -258,14 +258,7 @@
     {
       "path": "france/cluny-abbey",
       "name": "Cluny Abbey",
-      "km": 8.8
-    }
-  ],
-  "georgia/gremi-citadel": [
-    {
-      "path": "georgia/bodbe-monastery",
-      "name": "Bodbe Monastery of St. Nino",
-      "km": 20.6
+      "km": 10.2
     }
   ],
   "georgia/narikala-fortress": [
@@ -310,7 +303,7 @@
     {
       "path": "germany/augustinian-monastery-erfurt",
       "name": "Augustinian Monastery, Erfurt",
-      "km": 20.6
+      "km": 18.0
     }
   ],
   "germany/moritzburg-castle": [
@@ -338,7 +331,7 @@
     {
       "path": "greece/sanctuary-of-asclepius-epidaurus",
       "name": "Sanctuary of Asclepius, Epidaurus",
-      "km": 24.1
+      "km": 24.2
     }
   ],
   "hungary/buda-castle": [
@@ -376,7 +369,7 @@
     {
       "path": "hungary/esztergom-basilica",
       "name": "Esztergom Basilica",
-      "km": 18.6
+      "km": 18.2
     }
   ],
   "ireland/dublin-castle": [
@@ -474,7 +467,7 @@
     {
       "path": "italy/monte-oliveto-maggiore-abbey",
       "name": "Abbey of Monte Oliveto Maggiore",
-      "km": 20.0
+      "km": 9.0
     }
   ],
   "italy/doges-palace": [
@@ -524,12 +517,12 @@
     {
       "path": "italy/perugia-cathedral",
       "name": "Perugia Cathedral",
-      "km": 3.8
+      "km": 2.5
     },
     {
       "path": "italy/basilica-of-saint-francis-assisi",
       "name": "Basilica of Saint Francis of Assisi",
-      "km": 15.2
+      "km": 15.6
     }
   ],
   "italy/norman-swabian-castle-bari": [
@@ -901,7 +894,7 @@
     {
       "path": "poland/poznan-cathedral",
       "name": "Poznań Cathedral",
-      "km": 21.8
+      "km": 21.0
     }
   ],
   "poland/ksiaz-castle": [
@@ -934,7 +927,7 @@
     {
       "path": "poland/poznan-cathedral",
       "name": "Poznań Cathedral",
-      "km": 23.2
+      "km": 19.7
     }
   ],
   "poland/wawel-castle": [
@@ -1114,12 +1107,12 @@
     {
       "path": "serbia/zica-monastery",
       "name": "Žiča Monastery",
-      "km": 11.8
+      "km": 11.9
     },
     {
       "path": "serbia/studenica-monastery",
       "name": "Studenica Monastery",
-      "km": 14.0
+      "km": 14.2
     }
   ],
   "serbia/petrovaradin-fortress": [
@@ -1353,12 +1346,12 @@
     {
       "path": "spain/holy-chapel-of-the-savior",
       "name": "Holy Chapel of the Savior",
-      "km": 2.3
+      "km": 0.3
     },
     {
       "path": "spain/baeza-cathedral",
       "name": "Baeza Cathedral",
-      "km": 7.8
+      "km": 9.0
     }
   ],
   "spain/royal-palace-of-la-almudaina": [
@@ -1391,24 +1384,24 @@
     {
       "path": "spain/la-trapa-monastery-mallorca",
       "name": "La Trapa Monastery, Mallorca",
-      "km": 12.1
+      "km": 10.2
     },
     {
       "path": "spain/palma-cathedral",
       "name": "Palma Cathedral",
-      "km": 13.8
+      "km": 14.7
     }
   ],
   "spain/son-vida-castle": [
     {
       "path": "spain/palma-cathedral",
       "name": "Palma Cathedral",
-      "km": 5.5
+      "km": 5.2
     },
     {
       "path": "spain/la-trapa-monastery-mallorca",
       "name": "La Trapa Monastery, Mallorca",
-      "km": 20.5
+      "km": 20.2
     }
   ],
   "turkey/dolmabahce-palace": [
@@ -1456,7 +1449,7 @@
     {
       "path": "turkey/keslik-monastery",
       "name": "Keşlik Monastery",
-      "km": 10.2
+      "km": 17.6
     }
   ],
   "turkey/yedikule-fortress": [

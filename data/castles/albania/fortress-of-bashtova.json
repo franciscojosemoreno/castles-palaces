@@ -11,8 +11,8 @@
   "region": "Kavajë District",
   "nearest_city": "Durrës",
   "address": "Bashtovë, Kavajë, Albania",
-  "lat": 41.3245,
-  "lng": 19.8143,
+  "lat": 41.04693,
+  "lng": 19.49649,
   "unesco": false,
   "year_built": 1444,
   "architectural_style": "15th-century quadrangular Venetian-Ottoman fortress on the Albanian coastal plain at the mouth of the Shkumbin River; rectangular plan approximately 60 x 90 metres with fortified stone walls and towers rising up to 9 metres, built to guard the historic Via Egnatia trade route and control regional grain commerce; held successively by Venetian and Ottoman powers; one of Albania's most significant yet least-visited fortifications, now paired on guided tours with the Kavaja Ethnographic Museum",
@@ -81,7 +81,8 @@
   "nearby_castles": [
     "rozafa-castle",
     "kruje-castle",
-    "berat-castle"
+    "berat-castle",
+    "petrele-castle"
   ],
   "gyg_location_id": "207848",
   "gyg_search_query": "Fortress Bashtova Albania guided tour",

@@ -10,8 +10,8 @@
   "region": "Mecklenburg-Vorpommern — Gamehl, near Wismar",
   "nearest_city": "Wismar",
   "address": "Gamehl 26, 23970 Benz OT Gamehl, Germany",
-  "lat": 53.895,
-  "lng": 11.335,
+  "lat": 53.9180,
+  "lng": 11.6171,
   "unesco": false,
   "year_built": 1860,
   "built_century": 19,
@@ -69,7 +69,8 @@
   "routes": [],
   "nearby_castles": [
     "klink-castle",
-    "burg-schlitz-castle"
+    "burg-schlitz-castle",
+    "basthorst-castle"
   ],
   "gyg_location_id": null,
   "gyg_search_query": null,

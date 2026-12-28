@@ -10,8 +10,8 @@
   "region": "Kinnitty, County Offaly",
   "nearest_city": "Birr",
   "address": "Kinnitty, Birr, Co. Offaly, R42 AY44, Ireland",
-  "lat": 53.0910,
-  "lng": -7.7220,
+  "lat": 53.10239,
+  "lng": -7.69738,
   "unesco": false,
   "year_built": 1630,
   "architectural_style": "Gothic Revival castle expanded to its present form in 1811 by the architect brothers James and George Richard Pain, built on the site of a 1630 O'Carroll castle beside an Augustinian abbey",
@@ -69,7 +69,8 @@
   "routes": [],
   "nearby_castles": [
     "kilkenny-castle",
-    "rock-of-cashel"
+    "rock-of-cashel",
+    "kilkea-castle"
   ],
   "gyg_location_id": null,
   "gyg_search_query": null,

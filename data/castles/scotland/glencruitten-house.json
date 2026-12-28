@@ -9,8 +9,8 @@
   "region": "Argyll and Bute — Oban",
   "nearest_city": "Oban",
   "address": "Glencruitten Road, Oban, Argyll and Bute PA34 4QB, Scotland",
-  "lat": 56.4090,
-  "lng": -5.4560,
+  "lat": 56.41187,
+  "lng": -5.43805,
   "unesco": false,
   "year_built": 1897,
   "architectural_style": "Scottish Baronial mansion, built 1897 with later work by architect Sir Robert Lorimer",
@@ -70,7 +70,8 @@
   "nearby_castles": [
     "dunstaffnage-castle",
     "inveraray-castle",
-    "barcaldine-castle"
+    "barcaldine-castle",
+    "dunollie-castle"
   ],
   "gyg_location_id": null,
   "gyg_search_query": null,

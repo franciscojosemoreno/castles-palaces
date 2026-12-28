@@ -11,8 +11,8 @@
   "region": "Central Bohemia",
   "nearest_city": "Kokořín, near Mělník",
   "address": "277 02 Kokořín, Czech Republic",
-  "lat": 50.4205,
-  "lng": 14.5675,
+  "lat": 50.4404,
+  "lng": 14.57679,
   "unesco": false,
   "year_built": 1320,
   "architectural_style": "14th-century Gothic castle founded around 1320 by Hynek Berka of Dubá, a Bohemian noble; the castle occupies a sandstone ridge above the Kokořínský důl valley in the Kokořínsko Protected Landscape Area, approximately 40 km north of Prague; the original Gothic construction fell into disrepair during the 17th and 18th centuries before being purchased and systematically restored in the Romantic Gothic style between 1911 and 1925 by the Czech noble Václav Špaček; the restoration created the castle's current appearance — a tall circular keep (known as the Maidla tower), Gothic-detailed gate structures, and restored residential wings",
@@ -84,7 +84,8 @@
     "nelahozeves-castle",
     "prague-castle",
     "hruba-skala-chateau",
-    "rock-castle-sloup"
+    "rock-castle-sloup",
+    "liblice-castle"
   ],
   "gyg_location_id": "243147",
   "gyg_direct_link_override": true,

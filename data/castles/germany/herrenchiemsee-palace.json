@@ -11,8 +11,8 @@
   "region": "Bavaria",
   "nearest_city": "Prien am Chiemsee",
   "address": "Herreninsel, 83209 Herrenchiemsee, Germany",
-  "lat": 47.8403,
-  "lng": 12.3689,
+  "lat": 47.86039,
+  "lng": 12.40185,
   "unesco": false,
   "year_built": 1878,
   "architectural_style": "French Baroque Revival",
@@ -92,7 +92,8 @@
     "neuschwanstein-castle",
     "nymphenburg-palace",
     "linderhof-palace",
-    "munich-residenz"
+    "munich-residenz",
+    "fort-kniepass"
   ],
   "gyg_location_id": "26",
   "gyg_search_query": "Herrenchiemsee Palace tour Munich Bavaria",

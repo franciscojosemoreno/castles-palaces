@@ -11,8 +11,8 @@
   "region": "Lombardy — Province of Pavia, city of Pavia, on the Ticino River",
   "nearest_city": "Milan",
   "address": "Viale XI Febbraio, 35, 27100 Pavia PV, Italy",
-  "lat": 45.1881,
-  "lng": 9.1552,
+  "lat": 45.19058,
+  "lng": 9.1590,
   "unesco": false,
   "year_built": 1360,
   "architectural_style": "Gothic fortress (1360–1365) with late medieval features; quadrilateral plan originally with four corner towers (one wing destroyed by French military explosion in 1527); arcaded internal courtyard; red-brick construction in the Lombard medieval tradition; three surviving wings house the Civic Museums of Pavia including the Malaspina painting collection",
@@ -88,7 +88,8 @@
   ],
   "last_updated": "2026-09-02",
   "nearby_castles": [
-    "castello-sforzesco"
+    "castello-sforzesco",
+    "san-gaudenzio-castle"
   ],
   "gyg_location_id": "32384",
   "gyg_search_query": "Visconti Castle Pavia private tour Civic Museums",

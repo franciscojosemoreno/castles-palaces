@@ -10,9 +10,9 @@
   "country": "france",
   "region": "Burgundy (Châtillonnais)",
   "nearest_city": "Châtillon-sur-Seine",
-  "address": "Châtillonnais, Côte-d'Or, Burgundy, France",
-  "lat": 47.83,
-  "lng": 4.71,
+  "address": "21400 Aisey-sur-Seine, France",
+  "lat": 47.75041,
+  "lng": 4.58214,
   "unesco": false,
   "year_built": 1735,
   "architectural_style": "18th-century classical château built 1735–1744 for Charles de Saulx, Viscount of Tavannes; incorporates a 15th–16th-century staircase turret predating the main construction, creating a visible junction between the earlier medieval element and the classical 18th-century body; listed as a Historic Monument of France since 1988; the estate includes a working vineyard in the Burgundy-stone cellar tradition of the Châtillonnais, with owner-led visits covering the grounds, octroi pavilions, and the Burgundy-stone cellar",
@@ -80,7 +80,8 @@
   "last_updated": "2026-07-08",
   "routes": [],
   "nearby_castles": [
-    "chateau-de-saint-fargeau"
+    "chateau-de-saint-fargeau",
+    "chateau-de-chailly"
   ],
   "gyg_location_id": "132098",
   "gyg_direct_link_override": true,

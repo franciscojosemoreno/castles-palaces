@@ -10,8 +10,8 @@
   "region": "Piedmont — Alfiano Natta, Alessandria Province, Monferrato",
   "nearest_city": "Asti",
   "address": "Strada Gessi 2, Frazione Casarello, 15021 Alfiano Natta AL, Italy",
-  "lat": 45.0500,
-  "lng": 8.2500,
+  "lat": 45.04042,
+  "lng": 8.19999,
   "unesco": false,
   "year_built": 1697,
   "architectural_style": "A noble manor arranged around an inner courtyard dating to 1697; acquired by the Olearo family in 1968 from the Caligaris family; the old coaching inn at the heart of the estate was built centuries ago",
@@ -67,7 +67,8 @@
   "last_updated": "2026-12-12",
   "routes": [],
   "nearby_castles": [
-    "castle-of-cisterna-d-asti"
+    "castle-of-cisterna-d-asti",
+    "govone-castle"
   ],
   "gyg_location_id": null,
   "gyg_search_query": null,

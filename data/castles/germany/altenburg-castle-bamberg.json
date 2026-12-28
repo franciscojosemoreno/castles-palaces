@@ -11,8 +11,8 @@
   "region": "Upper Franconia, Bavaria — Bamberg, on the Altenburg hill, 390m above city level",
   "nearest_city": "Bamberg",
   "address": "Altenburg 1, 96049 Bamberg, Bavaria, Germany",
-  "lat": 49.882,
-  "lng": 10.883,
+  "lat": 49.88051,
+  "lng": 10.86922,
   "unesco": false,
   "year_built": 1109,
   "architectural_style": "Romanesque and Gothic fortification on the highest of Bamberg's seven hills — the castle's core structures date from the 12th century (the keep and earliest curtain walls), with significant rebuilding after the Thirty Years' War destruction and subsequent restoration by the Alter Burgverein (Old Castle Club) from the 19th century onward; the current complex includes the medieval keep (Bergfried), the Pallas residential building (partially reconstructed in the 19th century), a Romanesque chapel with medieval frescoes, a deep well, and a circuit of defensive walls; the castle is notable for combining genuine medieval fabric (particularly in the chapel and keep) with sensitive 19th-century restoration rather than wholesale reconstruction — the castle reads as a stratified historic monument rather than a theme-park recreation",
@@ -82,7 +82,8 @@
   "last_updated": "2026-12-12",
   "routes": [],
   "nearby_castles": [
-    "nuremberg-castle"
+    "nuremberg-castle",
+    "weissenstein-castle"
   ],
   "gyg_location_id": "2537",
   "gyg_search_query": "Altenburg Castle Bamberg guided tour",

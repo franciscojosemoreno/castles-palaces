@@ -11,8 +11,8 @@
   "region": "Warmia-Masuria",
   "nearest_city": "Olsztyn",
   "address": "ul. Zamkowa 2, 10-074 Olsztyn, Poland",
-  "lat": 53.7784,
-  "lng": 20.4801,
+  "lat": 53.77771,
+  "lng": 20.47439,
   "unesco": false,
   "year_built": 1346,
   "architectural_style": "Gothic brick castle; constructed 1346–1378 by the Warmian Chapter on a promontory above the River Łyna; rectangular courtyard plan with a surviving square tower (Bergfried); the arcaded courtyard gallery is one of the finest examples of late Gothic brickwork in Warmia; partially destroyed and rebuilt through the 17th–19th centuries; the main wing now houses the Museum of Warmia and Mazury",
@@ -83,7 +83,8 @@
   ],
   "last_updated": "2026-12-12",
   "nearby_castles": [
-    "malbork-castle"
+    "malbork-castle",
+    "nidzica-castle"
   ],
   "gyg_location_id": "99630",
   "gyg_search_query": "Olsztyn castle walking tour Warmia",

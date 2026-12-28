@@ -9,8 +9,8 @@
   "region": "South Lanarkshire — Coulter, near Biggar",
   "nearest_city": "Biggar",
   "address": "Coulter, Biggar, South Lanarkshire ML12 6QE, Scotland",
-  "lat": 55.5847,
-  "lng": -3.5900,
+  "lat": 55.60119,
+  "lng": -3.55992,
   "unesco": false,
   "year_built": 1851,
   "architectural_style": "French Renaissance-style château designed by architect William Leiper, replacing an earlier farmhouse-scale mansion built around 1840 by the Bruce Campbell family",
@@ -70,7 +70,8 @@
   "nearby_castles": [
     "stirling-castle",
     "crossbasket-castle",
-    "dundonald-castle"
+    "dundonald-castle",
+    "neidpath-castle"
   ],
   "gyg_location_id": null,
   "gyg_search_query": null,

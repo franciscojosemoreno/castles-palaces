@@ -11,8 +11,8 @@
   "region": "Limburg",
   "nearest_city": "Arcen, near Venlo",
   "address": "Lingsforterweg 26, 5944 AB Arcen, Netherlands",
-  "lat": 51.4778,
-  "lng": 6.1825,
+  "lat": 51.47135,
+  "lng": 6.18493,
   "unesco": false,
   "year_built": 1709,
   "architectural_style": "Baroque manor house and courtyard complex built in 1709 on an earlier medieval fortified site near the Maas river in Limburg; the original medieval castle was replaced by a brick manor structure that served as the principal house of the Arcen estate; Allied bombardment in 1944 destroyed the interior of the castle while leaving the exterior shell largely intact; the castle exterior and courtyard now form the architectural centrepiece and entrance structure for the Kasteeltuinen Arcen, the themed castle gardens developed from 1988 and spanning approximately 19 hectares; the gardens contain a Japanese garden, Mediterranean terraces, rose garden, kitchen garden, tropical greenhouses, and water features, making them among the most visited garden attractions in the Netherlands",
@@ -81,7 +81,8 @@
   "last_updated": "2026-12-12",
   "routes": [],
   "nearby_castles": [
-    "hoensbroek-castle"
+    "hoensbroek-castle",
+    "hertefeld-castle"
   ],
   "gyg_location_id": "212955",
   "gyg_direct_link_override": true,

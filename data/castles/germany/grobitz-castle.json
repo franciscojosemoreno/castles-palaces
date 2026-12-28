@@ -10,8 +10,8 @@
   "region": "Saxony-Anhalt — Gröbitz (Teuchern municipality), Burgenlandkreis, Saale-Unstrut region",
   "nearest_city": "Naumburg",
   "address": "Marx-Engels-Platz 5, 06682 Teuchern OT Gröbitz, Germany",
-  "lat": 51.1500,
-  "lng": 12.0200,
+  "lat": 51.13345,
+  "lng": 11.9246,
   "unesco": false,
   "year_built": 1512,
   "architectural_style": "Former Rittergut (manorial estate); irregular main building with a projecting stair tower",
@@ -68,7 +68,8 @@
   "last_updated": "2026-12-13",
   "routes": [],
   "nearby_castles": [
-    "zingst-castle-nebra"
+    "zingst-castle-nebra",
+    "schkopau-castle"
   ],
   "gyg_location_id": null,
   "gyg_search_query": null,

@@ -1,0 +1,241 @@
+slug,lat_actual,lng_actual,lat_nueva,lng_nueva,distancia_m,decision,fuente_1,fuente_2,nota
+albania/fortress-of-bashtova,41.3245,19.8143,41.04693,19.49649,40742,corregir con otra,https://www.openstreetmap.org/node/10034121710,https://www.wikidata.org/wiki/Q65349 (19 m),la ficha estaba en otra zona del país
+albania/himara-castle,40.1009,19.7433,,,,dudosa,https://www.openstreetmap.org/node/11717269842,,"OSM y Wikidata se contradicen por 2 km. OSM (casco antiguo, junto a la iglesia de Todos los Santos) parece el bueno; falta una tercera fuente"
+armenia/aramyants-castle,41.1333,44.7667,41.15229,44.78878,2807,aplicar,https://www.openstreetmap.org/way/1502726286,,solo OSM: el objeto es el propio edificio; municipio comprobado con geocodificación inversa
+austria/hohenwerfen-castle,47.4779,13.2001,47.48292,13.18851,1035,aplicar,https://www.wikidata.org/wiki/Q877023,https://www.openstreetmap.org/relation/1324604 (27 m),
+bosnia/srebrenik-fortress,44.7127,18.4865,44.70364,18.53137,3686,aplicar,https://www.wikidata.org/wiki/Q3396162,https://www.openstreetmap.org/relation/20681514 (22 m),
+bulgaria/asens-fortress,41.9814,24.8847,41.98667,24.87333,1108,aplicar,https://www.wikidata.org/wiki/Q2991256,https://www.openstreetmap.org/way/297002890 (12 m),
+bulgaria/balchik-palace,43.418,28.157,43.40444,28.14694,1713,aplicar,https://www.wikidata.org/wiki/Q3334309,https://www.openstreetmap.org/way/141244680 (37 m),
+bulgaria/kaliakra-fortress,43.355,28.462,43.36389,28.46581,1035,corregir con otra,https://www.wikidata.org/wiki/Q126372112,OSM: murallas way/846122433 (95 m),el punto del CSV era el cabo
+bulgaria/krakra-fortress,42.5984,23.0366,42.59405,23.01762,1627,aplicar,https://www.openstreetmap.org/way/1282114593,https://www.wikidata.org/wiki/Q12283982 (86 m),
+bulgaria/tsari-mali-grad,42.3783,23.6483,42.35483,23.38289,21961,aplicar,https://www.openstreetmap.org/node/11107463004,https://www.wikidata.org/wiki/Q40780238 (134 m),
+croatia/fort-george-vis,43.0621,16.1822,43.07394,16.19672,1768,aplicar,https://www.openstreetmap.org/way/1079875626,https://www.wikidata.org/wiki/Q112686578 (25 m),
+croatia/st-johns-fortress-sibenik,43.7385,15.896,43.74078,15.89398,301,aplicar,https://www.openstreetmap.org/way/164252296,https://www.wikidata.org/wiki/Q12644027 (113 m),
+croatia/st-michaels-fortress-sibenik,43.7335,15.8968,43.73757,15.88961,734,aplicar,https://www.openstreetmap.org/way/33149524,https://www.wikidata.org/wiki/Q17284821 (12 m),
+croatia/st-nicholas-fortress,43.7286,15.8553,43.72161,15.85453,780,aplicar,https://www.wikidata.org/wiki/Q7590832,https://www.openstreetmap.org/way/164431391 (24 m),
+croatia/trsat-fortress,45.3303,14.4444,45.33249,14.45546,898,aplicar,https://www.openstreetmap.org/way/280996731,https://www.wikidata.org/wiki/Q4795731 (65 m),
+croatia/veliki-tabor,46.0111,15.9333,46.15469,15.65108,26995,aplicar,https://www.wikidata.org/wiki/Q606233,https://www.openstreetmap.org/way/220072407 (34 m),
+croatia/vitturi-castle,43.5592,16.3839,43.55066,16.36398,1865,corregir con otra,OSM: Muzej Grada Kaštela,"Web del museo (Dvorac Vitturi, Lušiško Brce 5): https://muzej-grada-kastela.hr/radno-vrijeme-i-lokacije/",Wikidata estaba a 600 m
+croatia/walls-of-ston,42.8358,17.6946,42.83692,17.69677,216,ya correcta,https://www.openstreetmap.org/way/180367431 (Veliki Kaštio),https://www.wikidata.org/wiki/Q3434339,monumento lineal; la ficha ya cae dentro de las murallas
+cyprus/limassol-castle,34.6712,33.0447,34.67225,33.04167,301,aplicar,https://www.openstreetmap.org/way/175830695,https://www.wikidata.org/wiki/Q2247315 (8 m),
+cyprus/st-hilarion-castle,35.3222,33.275,35.3122,33.28107,1241,aplicar,https://www.openstreetmap.org/relation/2740924,https://www.wikidata.org/wiki/Q2302532 (7 m),
+czech-republic/cervena-lhota-castle,49.135,15.225,49.24611,14.88528,27607,aplicar,https://www.wikidata.org/wiki/Q1969206,https://www.openstreetmap.org/relation/151843 (49 m),
+czech-republic/kokorin-castle,50.4205,14.5675,50.4404,14.57679,2309,aplicar,https://www.wikidata.org/wiki/Q1012711,https://www.openstreetmap.org/way/27389477 (7 m),
+czech-republic/rock-castle-sloup,50.7342,14.5697,50.7359,14.58058,789,aplicar,https://www.openstreetmap.org/way/26789982,https://www.wikidata.org/wiki/Q499095 (38 m),
+england/cave-castle,53.771,-0.596,53.76788,-0.61059,1020,corregir con otra,Historic England NHLE 1281684 https://historicengland.org.uk/listing/the-list/list-entry/1281684,https://www.openstreetmap.org/way/87418540 (hotel); https://www.wikidata.org/wiki/Q26570704,el punto del CSV era el campo de golf
+england/rowton-castle,52.7180,-2.8930,52.7087,-2.92068,2132,aplicar,https://www.wikidata.org/wiki/Q7372300,https://www.openstreetmap.org/node/14481571622 (3 m),
+england/swinton-castle,54.2280,-1.6390,54.2128,-1.67666,2975,aplicar,https://www.wikidata.org/wiki/Q17536369,https://www.openstreetmap.org/node/871201688 (56 m),
+england/thornbury-castle,51.6103,-2.5240,51.61418,-2.53027,611,aplicar,https://www.wikidata.org/wiki/Q7796332,https://www.openstreetmap.org/way/23600122 (24 m),
+england/walworth-castle,54.5730,-1.6060,54.56417,-1.64391,2634,corregir con otra,Historic England NHLE 1121175 https://historicengland.org.uk/listing/the-list/list-entry/1121175,https://www.openstreetmap.org/relation/9991140 (10 m),Wikidata estaba a unos 800 m
+estonia/sagadi-manor,59.5736,25.8861,59.53687,26.08402,11876,corregir con otra,"https://www.wikidata.org/wiki/Q50822306 (edificio principal, registro estonio)",https://www.openstreetmap.org/way/78044002 (1 m),"el punto del CSV era otro, a 1,4 km"
+estonia/viljandi-castle,58.3664,25.593,58.359,25.59519,833,aplicar,https://www.openstreetmap.org/node/965862920,https://www.wikidata.org/wiki/Q373326 (19 m),
+france/chateau-d-argens,43.4667,6.4833,43.46437,6.47799,501,aplicar,https://www.openstreetmap.org/node/11146109878,Web oficial (106 Place du Château) y BAN: Place du Château (39 m),
+france/chateau-de-beauvois,47.4167,0.5167,47.39708,0.52396,2249,aplicar,https://www.openstreetmap.org/way/70026851,,solo OSM: el objeto es el propio edificio; municipio comprobado con geocodificación inversa
+france/chateau-de-berne,43.5,6.3667,43.51522,6.36577,1694,corregir con otra,Web oficial https://www.chateauberne.com/,OSM: aparcamiento del château node/2519034307 (212 m),el edificio está en Flayosc
+france/chateau-de-chissay,47.3333,1.15,47.33693,1.13627,1111,aplicar,https://www.openstreetmap.org/way/517372304,,solo OSM: el objeto es el propio edificio; municipio comprobado con geocodificación inversa
+france/chateau-de-citeaux,46.9667,4.7667,46.97728,4.77291,1267,aplicar,https://www.openstreetmap.org/way/118384204,https://www.wikidata.org/wiki/Q78654104 (243 m),
+france/chateau-de-codignat,45.7667,3.4667,45.78134,3.41558,4286,aplicar,https://www.openstreetmap.org/way/107676871,"BAN: Codignat, Bort-l'Étang (78 m)",
+france/chateau-de-damigny,49.2667,-0.7000,49.24725,-0.65471,3935,aplicar,https://www.openstreetmap.org/node/10015242619,Web oficial (Chemin du Bois Gentil) y BAN (28 m),
+france/chateau-de-fere,49.1833,3.5167,49.22179,3.53364,4453,aplicar,https://www.openstreetmap.org/node/4755869183,Mérimée PA00115670 (72 m),
+france/chateau-de-hommes,47.4000,0.2833,47.42722,0.28504,3030,aplicar,https://www.openstreetmap.org/node/1239636916,Mérimée PA00097774 (57 m),
+france/chateau-de-la-caze,44.3333,3.3833,44.33547,3.35907,1942,aplicar,https://www.openstreetmap.org/way/118191092,Mérimée PA00103837 (3 m),
+france/chateau-de-la-greffiere,46.4286,4.7742,46.35619,4.72907,8764,aplicar,https://www.openstreetmap.org/node/4533952889,,solo OSM: el objeto es el propio edificio; municipio comprobado con geocodificación inversa (IGN: La Roche-Vineuse)
+france/chateau-de-la-rozelle,47.5167,1.4167,47.52259,1.38757,2283,aplicar,https://www.openstreetmap.org/way/1570930694,Web oficial (6 m),
+france/chateau-de-lacypierre,44.8516,1.338,44.9591,1.2776,12865,aplicar,https://www.openstreetmap.org/way/290304586,https://www.wikidata.org/wiki/Q2968982 (3 m),
+france/chateau-de-lalande,45.2167,0.6167,45.17,0.57405,6175,aplicar,https://www.openstreetmap.org/way/64129902,Web oficial (22 m); BAN (223 m),
+france/chateau-de-launay,49.1667,-0.0500,,,,dudosa,https://www.openstreetmap.org/way/338394305,,"nadie sitúa el château: OSM solo tiene el lugar ""Launay"" (49.12678, -0.07729)"
+france/chateau-de-luc,43.187,2.822,43.17764,2.78472,3197,corregir con otra,https://www.openstreetmap.org/node/2768554379 (Château de Luc),"BAN: Rue du Château, Luc-sur-Orbieu (38 m)",
+france/chateau-de-noirieux,47.55,-0.4667,47.57536,-0.46868,2824,aplicar,https://www.openstreetmap.org/way/235705487,Web oficial (34 m),
+france/chateau-de-pierry,49.011,3.932,49.01619,3.93418,599,corregir con otra,Web oficial https://www.chateau-de-pierry.fr/ (45 rue Léon Bourgeois),BAN (base nacional de direcciones): 45 Rue Léon Bourgeois,la dirección de la ficha no es la oficial
+france/chateau-de-reignac,44.921,-0.49,44.90172,-0.42053,5876,aplicar,https://www.openstreetmap.org/node/4978050750,BAN: Château Reignac (2 m),
+france/chateau-de-saint-paterne,48.45,0.0667,48.41438,0.10972,5076,aplicar,https://www.openstreetmap.org/way/157069253,Web oficial (4 rue de la Gaieté) y BAN (60 m),
+france/chateau-de-tavannes,47.83,4.71,47.75041,4.58214,13022,aplicar,https://www.openstreetmap.org/way/183701652,https://www.wikidata.org/wiki/Q20083820 (3 m),
+france/chateau-de-trigance,43.7333,6.45,43.76191,6.4441,3216,aplicar,https://www.openstreetmap.org/way/117553393,Web oficial (1400 Route de Breis) y BAN (69 m),
+france/chateau-de-vaugrignon,47.2833,0.7833,47.28631,0.78028,405,aplicar,https://www.openstreetmap.org/node/12054069380,Web oficial (2 rue de Tours) y BAN (211 m),
+france/chateau-des-briottieres,47.6167,-0.45,47.68815,-0.58925,13112,aplicar,https://www.openstreetmap.org/way/235678435,https://www.wikidata.org/wiki/Q24936562 (6 m),
+france/chateau-des-charmes,46.1500,4.7500,46.10674,4.78699,5591,corregir con otra,https://www.wikidata.org/wiki/Q78653930,BAN: 363 Rue des Peupliers (23 m),
+france/chateau-des-forges,47.4667,-0.55,47.50167,-0.56375,4023,aplicar,https://www.openstreetmap.org/way/126917774,Web oficial (3 m),
+france/chateau-des-reves,48.7280,0.5450,48.83951,0.51242,12627,corregir con otra,https://www.openstreetmap.org/way/328817593 (Château de La Ferté-Frênel),https://www.wikidata.org/wiki/Q22997312 (3 m); web oficial https://chateaudelafertefresnel.com,"mismo edificio: marqués de Montaut, arquitecto Storez, 1865-1867 (Mérimée PA61000001)"
+france/chateau-du-breuil-touraine,47.3833,0.3833,47.38625,0.44408,4588,aplicar,https://www.openstreetmap.org/way/180978615,,solo OSM: el objeto es el propio edificio; municipio comprobado con geocodificación inversa
+france/chateau-du-moulin-a-vent,46.198,4.72,46.20505,4.72489,870,aplicar,https://www.wikidata.org/wiki/Q2971746,https://www.openstreetmap.org/way/250721334 (7 m); web oficial (4 rue des Thorins) y BAN (20 m),
+france/chateau-hotel-de-bourron,48.3333,2.7000,48.34061,2.69614,861,aplicar,https://www.openstreetmap.org/way/148465661,https://www.wikidata.org/wiki/Q2968638 (3 m),
+france/chateau-la-bainerie,47.6167,-0.4667,47.64274,-0.38868,6524,aplicar,https://www.openstreetmap.org/node/2250704276,"https://www.cybevasion.fr/chambres-hotes-chateau-la-bainerie-tierce-eh7411616.html (directorio, a unos 10 m)",solo OSM: el objeto es el propio edificio; municipio comprobado con geocodificación inversa
+france/chateau-la-cheneviere,49.2833,-0.7,49.33228,-0.75515,6756,corregir con otra,https://www.openstreetmap.org/way/818047652 (hotel),https://www.wikidata.org/wiki/Q111412117 (40 m); web oficial (173 m),
+france/chateau-la-gordonne,43.2283,6.1517,,,,dudosa,,,no aparece en ninguna fuente
+france/chateau-la-thuiliere,45.0167,0.3167,45.05687,0.34761,5084,aplicar,https://www.openstreetmap.org/way/360409524,Web oficial (11 m),
+france/chateau-le-fresne,47.4333,-0.5833,47.41554,-0.61649,3183,aplicar,https://www.openstreetmap.org/node/10583331075,BAN: 2 Rue des Frères Gasnier (48 m),
+france/chateau-mangot,44.8733,-0.0567,,,,dudosa,https://www.openstreetmap.org/relation/93552,,"solo hay lugares llamados ""Mangot"" cerca de 44.884, -0.076; falta el edificio"
+france/chateau-picque-caillou,44.843,-0.67,44.82143,-0.641,3314,aplicar,https://www.openstreetmap.org/way/164168406,,solo OSM: el objeto es el propio edificio; municipio comprobado con geocodificación inversa
+france/chateau-royal-de-benays,47.3,0.15,47.29506,0.21404,4860,aplicar,https://www.openstreetmap.org/way/312439835,https://www.wikidata.org/wiki/Q22941235 (6 m),
+france/chateau-saint-ahon,44.9052,-0.6334,44.92759,-0.63193,2492,aplicar,https://www.openstreetmap.org/way/119257798,Web oficial (289 m),
+france/chateau-saint-jean,46.3333,2.6,46.32333,2.60496,1172,corregir con otra,"Web oficial, mapa de https://www.chateau-saint-jean.com/acces-contact/",https://www.openstreetmap.org/way/77792926 (17 m),
+france/chateau-saint-martin,43.7167,7.1167,43.73104,7.10619,1804,aplicar,https://www.openstreetmap.org/way/129684415,BAN: Avenue des Templiers (49 m); OSM da el nº 2490,
+france/chateaux-des-vigiers,44.7833,0.3167,44.79174,0.28646,2564,aplicar,https://www.openstreetmap.org/way/471468153,"https://www.wikidata.org/wiki/Q18015236 (golf de la misma finca, 118 m)",
+france/domaine-des-etangs,45.85,0.7333,45.77588,0.64269,10828,aplicar,https://www.openstreetmap.org/node/9661631797,BAN: Domaine des Etangs (197 m),
+france/domaine-des-thomeaux,47.45,1.05,47.45467,1.09822,3663,aplicar,https://www.openstreetmap.org/way/301921760,BAN: 12 Rue des Thômeaux (58 m),
+france/domaine-les-crayeres,49.245,4.045,49.24125,4.05173,642,aplicar,https://www.openstreetmap.org/node/3640201131,https://www.wikidata.org/wiki/Q83722053 (12 m),
+france/ferme-du-chateau-anthenay,49.1167,3.75,49.14164,3.73507,2978,aplicar,https://www.openstreetmap.org/node/7714355337,"BAN: Rue du Château, Anthenay (32 m)",
+france/fleckenstein-castle,49.0083,7.7308,49.04472,7.77194,5040,aplicar,https://www.wikidata.org/wiki/Q1011752,https://www.openstreetmap.org/relation/12979767 (9 m),
+france/genoese-tower,42.265,8.6992,42.26774,8.69153,701,aplicar,https://www.openstreetmap.org/way/596664036,https://www.wikidata.org/wiki/Q3379478 (21 m),
+france/les-sources-de-cheverny,47.5,1.4667,47.47769,1.43201,3598,aplicar,https://www.openstreetmap.org/way/107250329,,"punto del château (Château du Breuil), no la entrada de la finca"
+georgia/gremi-citadel,41.7289,45.7461,42.00194,45.66014,31184,aplicar,https://www.openstreetmap.org/way/690449229,"https://www.wikidata.org/wiki/Q64446784 (torre real de Gremi, 20 m)",
+georgia/petra-fortress,41.6481,41.6822,41.76829,41.75367,14622,aplicar,https://www.openstreetmap.org/relation/14482579,https://www.wikidata.org/wiki/Q1519037 (28 m),
+georgia/rabati-castle,41.6381,42.9964,41.64289,42.97815,1607,aplicar,https://www.wikidata.org/wiki/Q16534749,https://www.openstreetmap.org/relation/9448437 (111 m),
+germany/altenburg-castle-bamberg,49.882,10.883,49.88051,10.86922,1001,aplicar,https://www.openstreetmap.org/node/11598173458,"https://www.wikidata.org/wiki/Q98585214 (muralla del castillo, 8 m)",
+germany/altenhausen-castle,52.15,11.25,52.26285,11.25342,12551,aplicar,https://www.openstreetmap.org/node/4396510536,https://www.wikidata.org/wiki/Q1111495 (40 m),
+germany/althornitz-castle,50.885,14.755,50.89919,14.75444,1578,aplicar,https://www.openstreetmap.org/node/551633738,https://www.wikidata.org/wiki/Q2240010 (20 m),
+germany/ettersburg-palace,51.035,11.312,51.03253,11.27368,2694,aplicar,https://www.openstreetmap.org/way/55893693,https://www.wikidata.org/wiki/Q1725605 (27 m),
+germany/eyba-castle,50.598,11.398,50.60713,11.33861,4313,aplicar,https://www.openstreetmap.org/way/949581495,https://www.wikidata.org/wiki/Q125351736 (106 m),
+germany/gamehl-castle,53.895,11.335,53.918,11.6171,18655,aplicar,https://www.wikidata.org/wiki/Q1614058,https://www.openstreetmap.org/way/498018426 (8 m),
+germany/grobitz-castle,51.1500,12.0200,51.13345,11.9246,6905,aplicar,https://www.openstreetmap.org/way/131857388,https://www.wikidata.org/wiki/Q56809153 (12 m),
+germany/herrenchiemsee-palace,47.8403,12.3689,47.86039,12.40185,3322,aplicar,https://www.openstreetmap.org/way/4605747,https://www.wikidata.org/wiki/Q118618 (26 m),
+germany/hertefeld-castle,51.522,6.193,51.62847,6.20153,11854,aplicar,https://www.wikidata.org/wiki/Q1590204,https://www.openstreetmap.org/way/130177717 (3 m),
+germany/hopferau-castle,47.596,10.698,47.61371,10.63313,5247,aplicar,https://www.openstreetmap.org/way/204275458,https://www.wikidata.org/wiki/Q2241647 (10 m),
+germany/manderscheid-lower-castle,50.0981,6.8042,50.09155,6.81752,1197,aplicar,https://www.openstreetmap.org/way/138708050,https://www.wikidata.org/wiki/Q881754 (93 m),
+germany/marksburg-castle,50.2647,7.6134,50.27195,7.64916,2666,aplicar,https://www.openstreetmap.org/way/384992046,https://www.wikidata.org/wiki/Q257210 (21 m),
+germany/neustadt-glewe-palace,53.398,11.598,53.38242,11.58806,1854,aplicar,https://www.openstreetmap.org/way/202611496,https://www.wikidata.org/wiki/Q1304309 (19 m),
+germany/podelwitz-castle,51.1450,12.7650,51.1528,12.83364,4866,aplicar,https://www.openstreetmap.org/node/7997287510,https://www.wikidata.org/wiki/Q2551459 (22 m),
+germany/reichsburg-cochem,50.1466,7.1668,50.1422,7.16694,489,aplicar,https://www.wikidata.org/wiki/Q506465,https://www.openstreetmap.org/way/185586738 (4 m),
+germany/schkopau-castle,51.383,11.933,51.39327,11.9848,3771,aplicar,https://www.openstreetmap.org/node/3731563109,https://www.wikidata.org/wiki/Q111851683 (112 m),
+germany/schlemmin-castle,54.1200,12.6300,54.2225,12.6792,11839,aplicar,https://www.wikidata.org/wiki/Q2243382,https://www.openstreetmap.org/way/182011843 (10 m),
+germany/schoenburg-castle,50.1095,7.7255,50.10118,7.73225,1043,aplicar,https://www.openstreetmap.org/way/85388188,https://www.wikidata.org/wiki/Q895595 (3 m),
+germany/staufeneck-castle,48.7280,9.7280,48.69156,9.76634,4933,aplicar,https://www.openstreetmap.org/way/76979664,https://www.wikidata.org/wiki/Q1014073 (29 m),
+germany/steinburg-castle,49.7690,9.9770,49.80614,9.91397,6126,aplicar,https://www.wikidata.org/wiki/Q111389966,https://www.openstreetmap.org/way/205612169 (4 m),
+germany/weilburg-castle,50.4830,8.2560,50.4854,8.2611,449,aplicar,https://www.wikidata.org/wiki/Q2244006,https://www.openstreetmap.org/relation/1781190 (49 m),
+germany/westerburg-castle,51.9330,10.9500,52.01407,10.86603,10693,corregir con otra,https://www.openstreetmap.org/relation/1273433 (Burg Westerburg),https://www.wikidata.org/wiki/Q1014563 (unos 15 m),el punto del CSV era la aldea
+germany/weyberhofe-castle,50.0330,9.2560,50.00549,9.24351,3186,aplicar,https://www.openstreetmap.org/node/6709558108,https://www.wikidata.org/wiki/Q2244111 (71 m),
+germany/wilkinghege-castle,51.9720,7.5800,51.98795,7.58582,1818,aplicar,https://www.openstreetmap.org/node/6871994925,https://www.wikidata.org/wiki/Q111852765 (60 m),
+germany/wolfsbrunnen-castle,51.197,10.035,51.20365,10.10698,5069,aplicar,https://www.openstreetmap.org/node/4031611090,https://www.wikidata.org/wiki/Q1691867 (18 m),
+greece/palamidi-fortress,37.574,22.803,37.5611,22.80375,1436,aplicar,https://www.openstreetmap.org/relation/3734604,https://www.wikidata.org/wiki/Q606341 (101 m),
+greece/spinalonga-island-fortress,35.2875,25.7421,35.29778,25.73804,1201,aplicar,https://www.openstreetmap.org/relation/853266,https://www.wikidata.org/wiki/Q916136 (87 m),
+hungary/visegrad-castle,47.7878,18.9853,47.79359,18.98041,740,aplicar,https://www.openstreetmap.org/way/121239989,https://www.wikidata.org/wiki/Q1460281 (11 m),
+ireland/ballyseede-castle,52.2680,-9.6210,52.25674,-9.64677,2155,aplicar,https://www.openstreetmap.org/way/92656856,NIAH 21302913 (25 m),
+ireland/castlemartyr-resort,51.9080,-8.0480,51.91115,-8.06317,1098,corregir con otra,NIAH 20825002 (Castlemartyr House),Web oficial https://www.castlemartyrresort.ie (22 m),
+ireland/fitzpatrick-castle,53.2680,-6.1170,53.26945,-6.11281,322,aplicar,https://www.openstreetmap.org/way/33684811,https://www.wikidata.org/wiki/Q111650579 (50 m),
+ireland/kilronan-castle,54.0633,-8.1816,54.06323,-8.18141,15,ya correcta,Kilronan Castle: https://www.openstreetmap.org/way/1085443567,NIAH 31801007,el error era de Wikidata
+ireland/kinnitty-castle,53.0910,-7.7220,53.10239,-7.69738,2075,corregir con otra,https://www.openstreetmap.org/way/120717987 (hotel),NIAH 14936011 (26 m),"Wikidata redondeada, a 318 m"
+ireland/wilton-castle,52.477,-6.559,52.45915,-6.61318,4172,aplicar,https://www.openstreetmap.org/way/1220395773,NIAH 15702561 (21 m); web oficial (30 m),
+italy/baccaresca-castle,43.2667,12.5667,43.29194,12.70103,11231,corregir con otra,https://www.openstreetmap.org/way/483778145,Web oficial https://www.castellodibaccaresca.it/ (49 m),
+italy/banfi-castle,42.941,11.455,42.980301,11.398498,6343,corregir con otra,https://www.wikidata.org/wiki/Q102762257,https://www.openstreetmap.org/relation/19427840 (castillo Poggio alle Mura),"el punto del CSV era la localidad, a unos 60 m"
+italy/boncompagni-castle,41.68,13.594,41.68022,13.57387,1672,aplicar,https://www.openstreetmap.org/relation/2991172,https://www.wikidata.org/wiki/Q3662308 (19 m),
+italy/boniface-viii-palace,41.7435,13.1553,41.74279,13.16061,448,aplicar,https://www.openstreetmap.org/way/163990621,https://www.wikidata.org/wiki/Q27989523 (15 m),
+italy/calatabiano-castle,37.8667,15.2167,37.80153,15.24656,7706,aplicar,https://www.openstreetmap.org/way/80725639,https://www.wikidata.org/wiki/Q113562891 (83 m),
+italy/cardaneto-castle,43.3703,12.3342,,,,dudosa,,,no aparece en ninguna fuente
+italy/castel-pietraio,43.3900,11.1750,43.37894,11.17746,1246,aplicar,https://www.wikidata.org/wiki/Q30889796,https://www.openstreetmap.org/node/460478275 (12 m),
+italy/castel-rundegg,46.67,11.165,46.6697,11.1757,817,aplicar,https://www.wikidata.org/wiki/Q1712486,https://www.openstreetmap.org/node/5078677176 (16 m),
+italy/castello-del-gallo,42.0281,12.9083,42.02862,12.92288,1206,aplicar,https://www.wikidata.org/wiki/Q113585045,https://www.openstreetmap.org/way/634477531 Castello di Mandela (11 m),
+italy/castello-del-nero,43.535,11.165,43.55211,11.18781,2646,aplicar,https://www.openstreetmap.org/node/1313203730,,solo OSM: el objeto es el propio edificio; municipio comprobado con geocodificación inversa
+italy/castello-di-avio,45.7357,10.9414,45.74641,10.95191,1443,aplicar,https://www.wikidata.org/wiki/Q3662477,https://www.openstreetmap.org/way/72233080 (22 m),
+italy/castello-di-casole,43.367,11.033,43.3249,11.08416,6247,aplicar,https://www.openstreetmap.org/way/654958903,"https://www.wikidata.org/wiki/Q113550405 (Castello di Querceto, 39 m)",
+italy/castello-di-cassano-d-adda,45.5333,9.5167,45.52562,9.52477,1060,aplicar,https://www.openstreetmap.org/relation/2607828,https://www.wikidata.org/wiki/Q84458592 (22 m),
+italy/castello-di-semivicoli,42.3167,14.2167,42.27731,14.21403,4385,aplicar,https://www.openstreetmap.org/relation/9880142,"Web oficial: Via San Nicola 24, la calle del punto; iglesia de San Nicola Q55115569 (20 m)",
+italy/castello-di-spaltenna,43.4667,11.4333,43.46555,11.42993,301,aplicar,https://www.openstreetmap.org/way/1277598997,"https://www.wikidata.org/wiki/Q3904831 (iglesia contigua, 34 m); misma dirección Via Spaltenna 13 en OSM",
+italy/castello-di-tornano,43.4667,11.4167,43.42441,11.4083,4751,aplicar,https://www.wikidata.org/wiki/Q24332373,"Web oficial, mapa (21 m)",
+italy/castello-di-velona,42.9852,11.4927,42.9828,11.53624,3552,aplicar,https://www.openstreetmap.org/way/1274506480,"Web oficial: 42°58'58"" N, 11°32'11"" E (12 m)",
+italy/castello-di-vicarello,42.8667,11.3667,42.88274,11.30789,5113,aplicar,https://www.wikidata.org/wiki/Q3662955,https://www.openstreetmap.org/node/1757024090 (15 m),
+italy/castello-ginori-di-querceto,43.2542,10.6988,43.2945,10.72828,5077,aplicar,https://www.openstreetmap.org/way/267093762,https://www.wikidata.org/wiki/Q113546428 (32 m),
+italy/castello-tricerchi,43.003,11.472,43.10607,11.48641,11521,aplicar,https://www.openstreetmap.org/relation/2630230,"https://www.wikidata.org/wiki/Q113550409 (Castello Altesi, 19 m)",
+italy/castle-of-cisterna-d-asti,44.7989,8.1061,44.82677,8.00501,8555,aplicar,https://www.openstreetmap.org/way/338494041,https://www.wikidata.org/wiki/Q113374959 (1 m),
+italy/chigi-palace,41.7211,12.6717,41.72159,12.67226,72,corregir con otra,https://www.openstreetmap.org/way/238469132,"https://www.wikidata.org/wiki/Q133310937 (museo del palacio, 17 m)","Wikidata del palacio está mal, a 6,7 km"
+italy/fortresses-of-lucignano,43.2833,11.7000,,,,dudosa,,,"el Cassero no está en OSM ni en Wikidata; la ""Fortezza medicea"" de OSM es otro edificio"
+italy/fosdinovo-castle,44.1333,10.0167,44.13579,10.02122,455,aplicar,https://www.openstreetmap.org/relation/16127043,https://www.wikidata.org/wiki/Q3662332 (13 m),
+italy/giomici-castle,43.1500,12.5500,43.19295,12.61088,6869,aplicar,https://www.openstreetmap.org/way/250817649,,solo OSM: el objeto es el propio edificio; municipio comprobado con geocodificación inversa
+italy/gropparello-castle,44.7833,9.7000,44.83444,9.73577,6348,aplicar,https://www.wikidata.org/wiki/Q3662631,https://www.openstreetmap.org/way/183659460 (89 m),
+italy/lambardi-tower-of-magione,43.1407,12.2068,,,,dudosa,https://www.openstreetmap.org/way/26310758,,"OSM (43.14568, 12.20469) y Wikidata (43.14768, 12.20198) a 312 m; falta una tercera fuente"
+italy/le-castella-fortress,38.9919,17.0183,38.90662,17.02153,9487,corregir con otra,https://www.openstreetmap.org/way/267697998,https://www.wikidata.org/wiki/Q110694487 (55 m),
+italy/limatola-castle,41.15,14.3667,41.13912,14.39132,2390,aplicar,https://www.openstreetmap.org/relation/11488037,https://www.wikidata.org/wiki/Q113441412 (181 m),
+italy/monferrato-castle,44.5614,8.5214,44.63918,8.66939,14563,aplicar,https://www.openstreetmap.org/way/268621762,https://www.wikidata.org/wiki/Q67013822 (0 m),
+italy/montalto-in-chianti-castle,43.3494,11.4794,43.36815,11.54702,5851,aplicar,https://www.wikidata.org/wiki/Q3662718,https://www.openstreetmap.org/node/504188920 (154 m),
+italy/monterado-castle,43.6167,13.1333,43.6981,13.0909,9673,aplicar,https://www.wikidata.org/wiki/Q130644318,"OSM: Piazza Roma, la dirección de la ficha (33 m); iglesia vecina way/267257527",
+italy/monteriggioni,43.3914,11.2222,43.39007,11.22317,167,ya correcta,https://www.openstreetmap.org/relation/19237169 (murallas),https://www.wikidata.org/wiki/Q91228 / centro del recinto,el punto del CSV era el municipio
+italy/monterone-castle,43.087,12.42,43.10744,12.41932,2273,aplicar,https://www.openstreetmap.org/way/255060449,https://www.wikidata.org/wiki/Q742533 (3 m),
+italy/pavone-canavese-castle,45.4667,7.9,45.43585,7.85567,4871,aplicar,https://www.wikidata.org/wiki/Q3662787,https://www.openstreetmap.org/way/1565226387 (3 m),
+italy/postignano-castle,42.85,12.85,42.86703,12.91563,5675,aplicar,https://www.wikidata.org/wiki/Q112323163,OSM: borgo de Postignano node/1863021038 (23 m); el castillo es el borgo,
+italy/potentino-castle,42.8833,11.4167,42.92355,11.54296,11216,aplicar,https://www.wikidata.org/wiki/Q3662428,https://www.openstreetmap.org/relation/4422410 (10 m),
+italy/razzano-castle,45.0500,8.2500,45.04042,8.19999,4071,aplicar,https://www.openstreetmap.org/relation/5477105,https://www.wikidata.org/wiki/Q140148598 (54 m),
+italy/rocca-albornoz-narni,42.5197,12.5178,42.51405,12.52056,668,aplicar,https://www.openstreetmap.org/way/101088337,https://www.wikidata.org/wiki/Q21328997 (19 m),
+italy/rocca-di-albornoz,43.43,12.8622,43.4357,12.85722,751,aplicar,https://www.openstreetmap.org/way/331389253,https://www.wikidata.org/wiki/Q113571637 (3 m),
+italy/rocca-grimalda-castle,44.6667,8.4667,44.67058,8.64703,14267,aplicar,https://www.openstreetmap.org/way/191925463,https://www.wikidata.org/wiki/Q55385780 (30 m),
+italy/rocca-imperiale-castle,40.1187,16.5854,40.10941,16.57742,1236,aplicar,https://www.openstreetmap.org/relation/13510137,https://www.wikidata.org/wiki/Q16538198 (26 m),
+italy/san-gaudenzio-castle,45.1167,9.05,45.04719,9.00464,8510,aplicar,https://www.openstreetmap.org/way/170087875,https://www.wikidata.org/wiki/Q110205838 (25 m),
+italy/san-leo-fortress,43.8928,12.3456,43.89623,12.34604,383,aplicar,https://www.wikidata.org/wiki/Q1753598,https://www.openstreetmap.org/relation/1558885 (58 m),
+italy/san-ruffino-castle,43.5667,10.5667,,,,dudosa,https://www.openstreetmap.org/node/495237060,,"solo aparece el pueblo de San Ruffino, no el edificio"
+italy/sanseverino-castle,40.7781,14.8875,40.79102,14.75314,11403,corregir con otra,https://www.openstreetmap.org/way/143779273,https://www.wikidata.org/wiki/Q30898032 (13 m); web oficial (8 m),el punto del CSV era la calle
+italy/sarna-castle,43.7000,11.9500,,,,dudosa,https://www.wikidata.org/wiki/Q113459588,,"solo Wikidata (43.6826, 11.87356), a 200 m de la aldea"
+italy/scaligero-castle-sirmione,45.4956,10.605,45.49203,10.60826,471,aplicar,https://www.openstreetmap.org/way/119364356,https://www.wikidata.org/wiki/Q3662370 (32 m),
+italy/serragiumenta-castle,39.7500,16.1167,39.70838,16.22491,10347,aplicar,https://www.wikidata.org/wiki/Q112018496,https://www.openstreetmap.org/way/1083085693 (2 m),
+italy/tabiano-castle,44.8167,10.0500,44.79229,10.02358,3422,aplicar,https://www.openstreetmap.org/way/182264659,https://www.wikidata.org/wiki/Q24934093 (66 m),
+italy/taormina-castle,37.8593,15.2946,37.8545,15.28456,1030,aplicar,https://www.openstreetmap.org/way/473229104,https://www.wikidata.org/wiki/Q55831443 (0 m),
+italy/torre-della-botonta,42.8167,12.6667,42.83511,12.70562,3777,aplicar,https://www.openstreetmap.org/node/5319219889,"https://www.wikidata.org/wiki/Q113584520 (castillo de Castel San Giovanni, 34 m)",
+italy/valenzano-castle,43.6667,11.8333,43.62888,11.88192,5744,aplicar,https://www.openstreetmap.org/relation/2106877,,solo OSM: el objeto es el propio edificio; municipio comprobado con geocodificación inversa
+italy/visconti-castle-pavia,45.1881,9.1552,45.19058,9.159,406,aplicar,https://www.wikidata.org/wiki/Q3183228,https://www.openstreetmap.org/way/616948975 (21 m),
+jersey/elizabeth-castle,49.1764,-2.1182,49.17721,-2.12514,512,corregir con otra,https://www.openstreetmap.org/way/167087489,"https://www.wikidata.org/wiki/Q2500961 (245 m, redondeada)",
+jersey/mont-orgueil-castle,49.1966,-2.0219,49.19952,-2.01919,380,aplicar,https://www.openstreetmap.org/way/166410471,https://www.wikidata.org/wiki/Q1313383 (20 m),
+kosovo/prizren-fortress,42.2155,20.7394,42.20947,20.74558,842,aplicar,https://www.openstreetmap.org/way/136001313,https://www.wikidata.org/wiki/Q3078443 (6 m),
+lithuania/raudondvaris-manor,54.9656,23.7319,54.94314,23.78449,4185,aplicar,https://www.openstreetmap.org/relation/4524895,https://www.wikidata.org/wiki/Q2970344 (74 m),
+luxembourg/ansembourg-castle,49.7183,6.1033,49.70068,6.04662,4522,corregir con otra,https://www.openstreetmap.org/relation/21252828 (castillo nuevo),https://www.wikidata.org/wiki/Q2240075 (6 m),"el recinto que se visita, con los jardines; el viejo está a 690 m"
+montenegro/stari-bar,42.0958,19.1197,42.09327,19.1353,1318,corregir con otra,https://www.openstreetmap.org/way/210722592,https://www.wikidata.org/wiki/Q1190321 (115 m),Q115276 estaba en la ciudad nueva
+netherlands/arcen-castle,51.4778,6.1825,51.47135,6.18493,737,aplicar,https://www.openstreetmap.org/way/49951795,https://www.wikidata.org/wiki/Q2098661 (14 m),
+northern-ireland/castle-ward,54.3633,-5.5713,54.36768,-5.58055,772,corregir con otra,https://www.openstreetmap.org/way/194259942 (Castle Ward House),https://www.wikidata.org/wiki/Q3663083 (20 m),el punto del CSV era Old Castle Ward
+poland/karpniki-castle,50.8465,15.8499,50.84647,15.84992,4,ya correcta,https://www.openstreetmap.org/relation/4649810,https://www.wikidata.org/wiki/Q2241006; web oficial,
+poland/kornik-castle,52.2408,17.1061,52.24392,17.09084,1095,aplicar,https://www.wikidata.org/wiki/Q524338,https://www.openstreetmap.org/way/134633044 (3 m),
+poland/lublin-castle,51.2473,22.5678,51.25024,22.57272,473,aplicar,https://www.wikidata.org/wiki/Q30100901,https://www.openstreetmap.org/way/48500136 (33 m),
+poland/olsztyn-castle-warmia,53.7784,20.4801,53.77771,20.47439,383,aplicar,https://www.wikidata.org/wiki/Q9386527,https://www.openstreetmap.org/way/104285296 (1 m),
+poland/pieskowa-skala-castle,50.2197,19.8006,50.24418,19.78008,3089,aplicar,https://www.openstreetmap.org/way/1329687872,https://www.wikidata.org/wiki/Q1780430 (6 m),
+poland/rogalin-palace,52.2053,17.0014,52.23458,16.92969,5871,aplicar,https://www.wikidata.org/wiki/Q16587087,https://www.openstreetmap.org/way/240978210 (35 m),
+portugal/bacalhoa-palace,38.5222,-8.9278,38.52558,-8.99247,5638,aplicar,https://www.openstreetmap.org/relation/6823342,https://www.wikidata.org/wiki/Q2123275 (60 m),
+romania/biertan-fortified-church,46.1294,24.5208,46.13516,24.52145,642,aplicar,https://www.openstreetmap.org/way/248435811,https://www.wikidata.org/wiki/Q16743875 (12 m),
+romania/harman-fortified-church,45.7347,25.6908,45.71554,25.68498,2178,corregir con otra,https://www.wikidata.org/wiki/Q18537974,https://www.openstreetmap.org/node/903735896 (13 m),
+romania/prejmer-fortified-church,45.7213,25.7907,45.722,25.77374,1319,aplicar,https://www.openstreetmap.org/way/266834556,https://www.wikidata.org/wiki/Q16745669 (24 m),
+romania/targoviste-royal-court,44.9268,25.4564,44.93244,25.45818,643,aplicar,https://www.wikidata.org/wiki/Q12726116,https://www.openstreetmap.org/way/267363952 (49 m),
+romania/viscri-fortified-church,46.0686,25.3218,46.05486,25.08858,18059,aplicar,https://www.openstreetmap.org/node/441159206,https://www.wikidata.org/wiki/Q16749640 (18 m),
+san-marino/cesta-tower,43.9369,12.4478,43.9328,12.4515,544,aplicar,https://www.wikidata.org/wiki/Q2592701,https://www.openstreetmap.org/way/59329686 (21 m),
+scotland/aikwood-tower,55.4900,-2.9500,55.52466,-2.92017,4287,aplicar,https://www.wikidata.org/wiki/Q4696989,Historic Environment Scotland LB15195 (0 m),
+scotland/atholl-palace,56.7048,-3.7241,56.70185,-3.71942,435,aplicar,https://www.openstreetmap.org/way/136713469,https://www.wikidata.org/wiki/Q755692 (14 m),
+scotland/barony-castle,55.7275,-3.2081,55.71279,-3.21706,1729,aplicar,https://www.openstreetmap.org/node/7014050695,https://www.wikidata.org/wiki/Q4920326 (8 m),
+scotland/black-watch-castle,56.4019,-3.4487,56.40337,-3.43698,739,aplicar,https://www.openstreetmap.org/relation/5451333,https://www.wikidata.org/wiki/Q4850823 (17 m),
+scotland/cornhill-castle,55.5847,-3.5900,55.60119,-3.55992,2633,aplicar,https://www.openstreetmap.org/way/219876920,"https://www.wikidata.org/wiki/Q17848260 (dependencias de Cornhill House, 51 m)",
+scotland/cringletie-house,55.6822,-3.1857,55.688,-3.21858,2160,aplicar,https://www.wikidata.org/wiki/Q5185742,https://www.openstreetmap.org/way/358698756 (18 m),
+scotland/dalmunzie-castle,56.8354,-3.4457,56.82367,-3.49055,3024,aplicar,https://www.openstreetmap.org/node/1259951239,"Web oficial, mapa (25 m)",
+scotland/dollarbeg-castle,56.1544,-3.6825,56.14967,-3.65692,1669,aplicar,https://www.openstreetmap.org/way/795678233,https://www.wikidata.org/wiki/Q17778171 (3 m),
+scotland/doune-castle,56.1882,-4.0534,56.18516,-4.05025,390,aplicar,https://www.wikidata.org/wiki/Q1252715,https://www.openstreetmap.org/relation/1420892 (10 m),
+scotland/dunstaffnage-castle,56.4615,-5.4327,56.45472,-5.4375,810,aplicar,https://www.openstreetmap.org/relation/1271336,https://www.wikidata.org/wiki/Q178522 (35 m),
+scotland/glencruitten-house,56.4090,-5.4560,56.41187,-5.43805,1149,aplicar,https://www.openstreetmap.org/node/5688510721,Historic Environment Scotland LB11984 (17 m),
+scotland/kincraig-castle,57.6889,-4.1200,57.70923,-4.19733,5121,aplicar,https://www.openstreetmap.org/way/713681101,https://www.wikidata.org/wiki/Q56621107 (1 m),
+scotland/mansfield-castle,57.8145,-4.0567,57.8075,-4.06121,823,aplicar,https://www.openstreetmap.org/way/895041947,https://www.wikidata.org/wiki/Q17829873 (14 m),
+scotland/sherbrooke-castle,55.8324,-4.2809,55.84316,-4.29705,1565,aplicar,https://www.openstreetmap.org/way/231253498,https://www.wikidata.org/wiki/Q17813684 (7 m),
+serbia/maglic-fortress,43.5912,20.6285,43.61371,20.55231,6626,aplicar,https://www.openstreetmap.org/way/174929135,"Wikimedia Commons: fotos del castillo geolocalizadas (7-30 m); Wikidata está a 1,2 km",
+serbia/ram-fortress,44.8072,21.3867,44.81272,21.33025,4495,corregir con otra,https://www.openstreetmap.org/relation/11114156,https://www.wikidata.org/wiki/Q3396212 (21 m),el punto del CSV era el yacimiento de Lederata
+serbia/studenica-monastery,43.4833,20.5333,43.48654,20.53165,384,aplicar,https://www.openstreetmap.org/way/206182687,https://www.wikidata.org/wiki/Q143042 (20 m),
+slovakia/cerveny-kamen-castle,48.4275,17.5325,48.39167,17.33556,15072,aplicar,https://www.wikidata.org/wiki/Q1014752,https://www.openstreetmap.org/relation/397312 (10 m),
+spain/alvarado-palace,43.1667,-3.3500,43.03798,-3.48362,17960,corregir con otra,https://www.openstreetmap.org/way/181033129 (Torre-Palacio de los Alvarado),CartoCiudad (IGN): Calle Palacio 16 (8 m),el punto del CSV era otra aldea
+spain/anon-de-moncayo-castle,41.8500,-1.7833,41.77852,-1.72167,9448,aplicar,https://www.openstreetmap.org/node/12199973575,https://www.wikidata.org/wiki/Q5757129 (62 m),
+spain/cap-rocat,39.4667,2.6167,39.47562,2.72471,9324,aplicar,https://www.openstreetmap.org/way/1180097273,https://www.wikidata.org/wiki/Q8963011 (55 m),
+spain/casa-mur-de-alujan,42.4667,0.1167,42.375,0.25186,15069,corregir con otra,https://www.openstreetmap.org/way/669020634 (Casa Mur),https://www.wikidata.org/wiki/Q5754371 (152 m),
+spain/castellar-castle,36.3167,-5.5000,36.31875,-5.45311,4207,aplicar,https://www.openstreetmap.org/way/31746671,https://www.wikidata.org/wiki/Q1049150 (5 m),
+spain/castillo-de-luna-alburquerque,39.2167,-7.0167,39.21735,-7.00234,1239,corregir con otra,https://www.openstreetmap.org/way/35778263,"https://www.wikidata.org/wiki/Q18629193 (19 m); IGN, topónimo Castillo de Luna (22 m)",el punto del CSV era un hotel de carretera
+spain/castle-of-la-mota-de-benavente,42.0000,-5.6667,41.99795,-5.68101,1204,aplicar,https://www.openstreetmap.org/way/932203768,https://www.wikidata.org/wiki/Q111388734 (37 m),
+spain/castle-of-la-zuda,40.8167,0.5167,40.81532,0.52421,650,aplicar,https://www.wikidata.org/wiki/Q111388993,https://www.openstreetmap.org/way/586323505 (1 m),
+spain/castle-of-ponferrada,42.5467,-6.5911,42.54403,-6.59349,356,aplicar,https://www.openstreetmap.org/way/47131623,https://www.wikidata.org/wiki/Q1049270 (18 m),
+spain/curiel-castle,41.6167,-4.1167,41.6409,-4.10144,2975,aplicar,https://www.openstreetmap.org/way/483123224,https://www.wikidata.org/wiki/Q8342299 (2 m),
+spain/gorraiz-castle,42.8500,-1.5833,42.82153,-1.579,3185,aplicar,https://www.openstreetmap.org/way/200422089,https://www.wikidata.org/wiki/Q111388915 (50 m),
+spain/guadalest-castle,38.6653,-0.1953,38.67691,-0.19812,1314,corregir con otra,https://www.openstreetmap.org/node/817304736,https://www.wikidata.org/wiki/Q9705260 (30 m),el punto del CSV era el municipio
+spain/hondarribia-castle,43.3667,-1.7833,43.36348,-1.79139,746,aplicar,https://www.wikidata.org/wiki/Q111389101,https://www.openstreetmap.org/relation/3323973 (30 m),
+spain/la-torre-del-visco,40.9167,0.1667,40.85845,0.07634,9983,dudosa,https://www.openstreetmap.org/way/597482658,,el objeto de OSM cae en Ráfales y la dirección de la ficha es Fuentespalda; sin cambiar
+spain/lachar-castle,37.2,-3.8667,37.19652,-3.83554,2787,aplicar,https://www.wikidata.org/wiki/Q5757415,CartoCiudad (IGN): Castillo de Láchar (3 m); OSM way/1579449513,
+spain/monte-la-reina-castle,41.4667,-5.4000,41.51507,-5.50264,10100,aplicar,https://www.openstreetmap.org/way/826103104,,solo OSM: el objeto es el propio edificio; municipio comprobado con geocodificación inversa
+spain/monterrei-castle,41.9333,-7.4833,41.94698,-7.44932,3196,aplicar,https://www.openstreetmap.org/way/505670215,https://www.wikidata.org/wiki/Q3393690 (20 m),
+spain/morella-castle,40.6236,-0.0957,40.6197,-0.10174,669,aplicar,https://www.wikidata.org/wiki/Q4896127,https://www.openstreetmap.org/node/2095539557 (58 m),
+spain/palacio-vela-de-los-cobos,37.9904,-3.3799,38.00895,-3.36911,2269,aplicar,https://www.wikidata.org/wiki/Q9054412,https://www.openstreetmap.org/relation/3459915 (2 m),
+spain/royal-palace-of-la-granja,40.9,-4.016,40.8975,-4.00458,999,aplicar,https://www.wikidata.org/wiki/Q1540732,https://www.openstreetmap.org/relation/1253415 (22 m),
+spain/son-claret-castle,39.6167,2.5000,39.59234,2.4795,3228,corregir con otra,https://www.openstreetmap.org/way/216822098,https://www.wikidata.org/wiki/Q56612552 (1 m),
+spain/son-vida-castle,39.6,2.6,39.59181,2.59597,974,aplicar,https://www.wikidata.org/wiki/Q114841778,https://www.openstreetmap.org/way/121698394 (21 m),
+spain/torre-fuerte-castle,42.5333,-2.8000,42.51201,-2.94544,12152,corregir con otra,https://www.wikidata.org/wiki/Q112011787,CartoCiudad (IGN): Calle Mayor 8 (9 m),el punto del CSV era el municipio
+spain/valdes-salas-castle,43.3833,-6.2500,43.40903,-6.26161,3011,aplicar,https://www.openstreetmap.org/way/275128629,https://www.wikidata.org/wiki/Q6058219 (7 m),
+spain/zafra-castle,38.4167,-6.4167,38.42413,-6.41674,826,aplicar,https://www.wikidata.org/wiki/Q6058409,https://www.openstreetmap.org/relation/20420547 (19 m),
+sweden/solliden-royal-palace,56.8764,16.6589,56.8654,16.63457,1919,aplicar,https://www.openstreetmap.org/way/174079702,https://www.wikidata.org/wiki/Q1640555 (16 m),
+switzerland/castel-grande,46.1971,9.0225,46.1929,9.02175,471,aplicar,https://www.openstreetmap.org/node/3256406527,https://www.wikidata.org/wiki/Q664376 (60 m),
+turkey/uchisar-castle,38.5319,34.8278,38.63044,34.80532,11130,aplicar,https://www.openstreetmap.org/node/707408836,https://www.wikidata.org/wiki/Q112865630 (24 m),
+wales/brynkir-tower,52.995,-4.261,52.96779,-4.20084,5037,aplicar,https://www.openstreetmap.org/way/264644146,https://www.wikidata.org/wiki/Q29484005 (0 m),
+wales/chateau-rhianfa,53.226,-4.158,53.23819,-4.14397,1646,corregir con otra,"Web oficial, mapa de https://chateaurhianfa.co.uk/",https://www.openstreetmap.org/way/536874003 (24 m),
+wales/st-pierre-country-club,51.6280,-2.6980,51.611,-2.70153,1906,aplicar,https://www.openstreetmap.org/way/280767411,https://www.wikidata.org/wiki/Q17744234 (101 m),

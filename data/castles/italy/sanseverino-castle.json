@@ -11,8 +11,8 @@
   "region": "Mercato San Severino, Province of Salerno, Campania — Irno Valley, inland from Salerno",
   "nearest_city": "Salerno",
   "address": "Castello Medievale dei Sanseverino, Via Castello, 84085 Mercato San Severino SA, Italy",
-  "lat": 40.7781,
-  "lng": 14.8875,
+  "lat": 40.79102,
+  "lng": 14.75314,
   "unesco": false,
   "year_built": 1100,
   "architectural_style": "Norman and Angevin multi-phase fortress complex, now a Regional Natural Park — the castle was founded on a commanding hilltop above the Irno Valley in the Norman period (late 11th–12th century) and substantially expanded under the Sanseverino family across the Angevin and Aragonese periods; the site covers a large area of hilltop terrain incorporating multiple towers, curtain wall circuits of different periods, palace structures, and a medieval church; a large section of the original medieval town walls is integrated into the complex; the site is managed as the Parco Regionale del Castello Medievale dei Sanseverino, combining the archaeological and architectural fabric of the castle with a naturalistic landscape of Mediterranean scrub and myrtle forest; ongoing archaeological excavations continue to reveal new sections of the complex",
@@ -87,7 +87,8 @@
   "routes": [],
   "nearby_castles": [
     "castel-dell-ovo",
-    "royal-palace-of-caserta"
+    "royal-palace-of-caserta",
+    "montesarchio-castle"
   ],
   "gyg_location_id": "260323",
   "gyg_search_query": "Sanseverino Castle Mercato San Severino Salerno guided tour",

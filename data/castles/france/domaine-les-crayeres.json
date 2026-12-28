@@ -10,8 +10,8 @@
   "region": "Champagne — Reims, Marne (Saint-Nicaise hill, UNESCO)",
   "nearest_city": "Reims",
   "address": "64 Boulevard Henry Vasnier, 51100 Reims, France",
-  "lat": 49.245,
-  "lng": 4.045,
+  "lat": 49.24125,
+  "lng": 4.05173,
   "unesco": false,
   "year_built": 1904,
   "architectural_style": "Built in 1902-1904 for Louise Pommery, Marquise de Polignac, in pure Mansart style; partly destroyed in the First World War and rebuilt identically in 1920",
@@ -68,7 +68,8 @@
   "last_updated": "2026-12-12",
   "routes": [],
   "nearby_castles": [
-    "chateau-de-pierry"
+    "chateau-de-pierry",
+    "ferme-du-chateau-anthenay"
   ],
   "gyg_location_id": null,
   "gyg_search_query": null,

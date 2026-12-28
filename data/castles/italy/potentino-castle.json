@@ -10,8 +10,8 @@
   "region": "Tuscany — Seggiano, Grosseto Province, Monte Amiata, Maremma",
   "nearest_city": "Grosseto",
   "address": "Località Potentino 3, 58038 Seggiano GR, Italy",
-  "lat": 42.8833,
-  "lng": 11.4167,
+  "lat": 42.92355,
+  "lng": 11.54296,
   "unesco": false,
   "architectural_style": "Medieval origin, under the Bishop of Chiusi for nearly two centuries; later held by several noble Sienese families; restored since 2000 by the Greene family after near-total ruin",
   "price_adult": null,
@@ -67,7 +67,8 @@
   "routes": [],
   "nearby_castles": [
     "castello-di-vicarello",
-    "banfi-castle"
+    "banfi-castle",
+    "castello-di-velona"
   ],
   "gyg_location_id": null,
   "gyg_search_query": null,

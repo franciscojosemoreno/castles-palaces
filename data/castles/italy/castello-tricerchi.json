@@ -11,8 +11,8 @@
   "region": "Tuscany — Montalcino, Siena Province, Val d'Orcia",
   "nearest_city": "Montalcino",
   "address": "Località Altesi, 53024 Montalcino SI, Italy",
-  "lat": 43.003,
-  "lng": 11.472,
+  "lat": 43.10607,
+  "lng": 11.48641,
   "unesco": false,
   "year_built": 1200,
   "architectural_style": "13th-century medieval castle with Templar foundations — a compact fortress on a hilltop site in the Montalcino territory, built on a position that the Knights Templar used as a strategic stronghold in the Val d'Orcia area; the castle has the characteristic small-scale construction of the Tuscan hilltop fortification tradition: thick stone walls, a central tower, and a compact residential block within the defensive perimeter; the surrounding landscape — the Brunello di Montalcino vineyard territory, the Val d'Orcia UNESCO landscape (inscribed 2004), and the Orcia River valley — is part of the heritage setting of the castle; the estate has been developed as a working wine property producing Brunello di Montalcino DOCG and Sangiovese IGT, with the castle and its agricultural identity inseparable from each other",
@@ -88,7 +88,8 @@
   "nearby_castles": [
     "palazzo-delle-papesse",
     "brolio-castle",
-    "castello-ginori-di-querceto"
+    "castello-ginori-di-querceto",
+    "castello-di-velona"
   ],
   "gyg_location_id": "5056",
   "gyg_search_query": "Castello Tricerchi Montalcino Brunello wine tasting lunch",

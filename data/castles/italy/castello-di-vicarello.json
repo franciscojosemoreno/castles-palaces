@@ -10,8 +10,8 @@
   "region": "Tuscany — Poggi del Sasso, Cinigiano, Grosseto Province, Maremma",
   "nearest_city": "Grosseto",
   "address": "Loc. Vicarello 1, Poggi del Sasso, 58044 Cinigiano GR, Italy",
-  "lat": 42.8667,
-  "lng": 11.3667,
+  "lat": 42.88274,
+  "lng": 11.30789,
   "unesco": false,
   "year_built": 1100,
   "architectural_style": "Historic 12th-century residence; restored from the 1980s by the Baccheschi Berti family; opened as a hotel in 2003, reopened with new suites in 2024",
@@ -67,7 +67,8 @@
   "last_updated": "2026-12-12",
   "routes": [],
   "nearby_castles": [
-    "castello-di-velona"
+    "castello-di-velona",
+    "banfi-castle"
   ],
   "gyg_location_id": null,
   "gyg_search_query": null,

@@ -11,8 +11,8 @@
   "region": "Liberec Region — Sloup v Čechách, Česká Lípa District, Northern Bohemia",
   "nearest_city": "Česká Lípa",
   "address": "Skalní hrad Sloup, Sloup v Čechách 1, 471 52 Sloup v Čechách, Czech Republic",
-  "lat": 50.7342,
-  "lng": 14.5697,
+  "lat": 50.7359,
+  "lng": 14.58058,
   "unesco": false,
   "year_built": 1340,
   "architectural_style": "Medieval rock castle carved directly into a massive sandstone formation — the castle was built into and on top of a large free-standing sandstone rock in the centre of Sloup v Čechách, with rooms, passages, and defensive elements carved from the living rock; the sandstone is Cretaceous-era sedimentary rock approximately 100 million years old, deposited as seabed sediment and subsequently exposed by erosion into the free-standing massive that forms the castle's entire physical fabric; the rock rises approximately 30 metres from the surrounding valley floor; medieval construction added wooden elements, iron fittings, and later masonry components to the carved interiors, but the rock itself is both the building material and the building; the rock castle typology — carved rather than constructed — is characteristic of Northern Bohemia's Cretaceous sandstone landscape and found in several other sites in the region",
@@ -86,7 +86,8 @@
   "last_updated": "2026-07-31",
   "routes": [],
   "nearby_castles": [
-    "kokorin-castle"
+    "kokorin-castle",
+    "althornitz-castle"
   ],
   "gyg_location_id": "10",
   "gyg_search_query": "Rock Castle Sloup Northern Bohemia guided tour Prague",

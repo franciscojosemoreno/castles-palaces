@@ -11,8 +11,8 @@
   "region": "Salzburg",
   "nearest_city": "Werfen",
   "address": "Burgstraße 2, 5450 Werfen, Austria",
-  "lat": 47.4779,
-  "lng": 13.2001,
+  "lat": 47.48292,
+  "lng": 13.18851,
   "unesco": false,
   "year_built": 1077,
   "architectural_style": "Romanesque origins 1077; substantially rebuilt 1533–1560 under Archbishop Matthäus Lang; the castle rises 155 metres above the Salzach valley floor on a sheer rock; headquarters of the Falconer School (Greifvogelwarte) with daily falconry demonstrations; featured filming location for The Sound of Music (1965)",
@@ -80,7 +80,8 @@
   "nearby_castles": [
     "hohensalzburg-fortress",
     "schloss-ambras",
-    "fort-kniepass"
+    "fort-kniepass",
+    "saalhof-castle"
   ],
   "gyg_location_id": "4776",
   "gyg_search_query": "Hohenwerfen Castle tour",

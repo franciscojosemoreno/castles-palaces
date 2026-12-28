@@ -10,8 +10,8 @@
   "region": "Lombardy — Cassano d'Adda, Metropolitan City of Milan",
   "nearest_city": "Milan",
   "address": "Piazza Giuseppe Garibaldi, 20062 Cassano d'Adda MI, Italy",
-  "lat": 45.5333,
-  "lng": 9.5167,
+  "lat": 45.52562,
+  "lng": 9.52477,
   "unesco": false,
   "year_built": 1261,
   "architectural_style": "Built 1261-1295 under Archbishop Ottone Visconti; expanded in the 14th century by Bernabò Visconti",
@@ -68,7 +68,8 @@
   "last_updated": "2026-12-12",
   "routes": [],
   "nearby_castles": [
-    "castello-sforzesco"
+    "castello-sforzesco",
+    "palazzo-moroni-bergamo"
   ],
   "gyg_location_id": null,
   "gyg_search_query": null,

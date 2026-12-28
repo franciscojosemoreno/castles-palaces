@@ -11,8 +11,8 @@
   "region": "Comunitat Valenciana — Castellón Province, Els Ports comarca, walled hilltop city of Morella",
   "nearest_city": "Castellón de la Plana",
   "address": "Castillo de Morella, 12300 Morella, Castellón, Spain",
-  "lat": 40.6236,
-  "lng": -0.0957,
+  "lat": 40.6197,
+  "lng": -0.10174,
   "unesco": false,
   "year_built": 1232,
   "architectural_style": "Medieval Reconquista fortress crowning a 1,072-metre hilltop; Roman and Visigothic occupation from antiquity; Moorish fortification through the 11th century; Aragonese castle completed under James I in 1232; Gothic church of Sant Miquel within the upper walls; surrounded by 2.5 km of intact medieval walls with six surviving gatehouses",
@@ -87,7 +87,8 @@
   "last_updated": "2026-09-03",
   "routes": [],
   "nearby_castles": [
-    "peniscola-castle"
+    "peniscola-castle",
+    "ulldecona-castle"
   ],
   "gyg_location_id": "181753",
   "gyg_search_query": "Morella Castle audio guide Comunitat Valenciana",

@@ -11,8 +11,8 @@
   "region": "Piedmont — Asti Province, Cisterna d'Asti, Monferrato hills",
   "nearest_city": "Asti",
   "address": "Piazza del Castello, 14010 Cisterna d'Asti AT, Italy",
-  "lat": 44.7989,
-  "lng": 8.1061,
+  "lat": 44.82677,
+  "lng": 8.00501,
   "unesco": false,
   "built_century": 13,
   "architectural_style": "Medieval Piedmontese hilltop fortress (13th century); three-storey stone tower with courtyard; ethnographic museum occupying all three floors and panoramic terrace; typical of the defensive towers erected by the lords of the Asti Province and Monferrato marchesato across the hill country between Asti and the Langhe",
@@ -87,7 +87,8 @@
   "last_updated": "2026-09-02",
   "nearby_castles": [
     "castello-di-masino",
-    "castello-di-manta"
+    "castello-di-manta",
+    "govone-castle"
   ],
   "gyg_location_id": "220486",
   "gyg_search_query": "Castello Cisterna d'Asti guided visit museum Piedmont",
