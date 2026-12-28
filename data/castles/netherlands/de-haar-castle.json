@@ -11,8 +11,8 @@
   "region": "Utrecht Province",
   "nearest_city": "Utrecht",
   "address": "Kasteellaan 1, 3455 RR Haarzuilens, Netherlands",
-  "lat": 52.1167,
-  "lng": 4.805,
+  "lat": 52.12143,
+  "lng": 4.98635,
   "unesco": false,
   "year_built": 1892,
   "architectural_style": "Neo-Gothic / Romantic",
@@ -87,9 +87,7 @@
     "lofen-palace",
     "royal-palace-amsterdam",
     "muiderslot",
-    "loevestein-castle"
-  ],
-  "more_castles_in_country": [
+    "loevestein-castle",
     "hoensbroek-castle"
   ],
   "gyg_location_id": "32279",

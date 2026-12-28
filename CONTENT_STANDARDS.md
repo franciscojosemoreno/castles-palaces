@@ -150,6 +150,10 @@ One sentence, under 20 words (see standard A, B or C). Should be the single most
 
 ---
 
+## `lat` / `lng` fields
+
+Take the coordinates from Wikidata or OpenStreetMap, for the building itself and not for the town or municipality, with 4 decimals or more, and check that they match the address. Never estimate them.
+
 ## Tour data rules (REGLA #3)
 
 - ≤1 reviews → `rating: null`, `reviews: 0`, `is_top_pick: false`

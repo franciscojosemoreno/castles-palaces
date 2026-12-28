@@ -11,8 +11,8 @@
   "region": "Lower Silesia Province — Czocha village, near Leśna, ~140km from Wrocław",
   "nearest_city": "Leśna",
   "address": "Sucha 43, 59-820 Leśna, Lower Silesia Province, Poland",
-  "lat": 51.082,
-  "lng": 15.271,
+  "lat": 51.03056,
+  "lng": 15.30361,
   "unesco": false,
   "year_built": 1329,
   "architectural_style": "Medieval castle of Bohemian origin with extensive Neo-Gothic reconstruction of 1909–1914 — the original 14th-century fortification was built by the Bohemian Crown on a rocky promontory above the Kwisa River; after centuries of modification, the castle underwent a substantial Neo-Gothic reconstruction between 1909 and 1914 by the German landowner Ernst von Gütschow, who purchased it in 1909 and hired the Berlin architect Bodo Ebhardt (the most prominent German castle restoration architect of the period) to restore and expand it; the result is a romantic interpretation of the medieval castle in the tradition of 19th-century historicist castle architecture — towers, battlements, and a picturesque silhouette that makes the castle appear older and more coherent than its layered construction history would suggest; it now sits above the artificial Lake Leśniańskie (created in 1905 by the damming of the Kwisa River), giving it the island-like lake promontory appearance that makes it one of the most photographed castle sites in Silesia",
@@ -82,7 +82,8 @@
   "last_updated": "2026-12-12",
   "routes": [],
   "nearby_castles": [
-    "ksiaz-castle"
+    "ksiaz-castle",
+    "brunow-castle"
   ],
   "gyg_location_id": "2035",
   "gyg_search_query": "Czocha Castle Lower Silesia Wrocław day trip",

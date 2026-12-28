@@ -11,8 +11,8 @@
   "region": "Abruzzo",
   "nearest_city": "Civitella del Tronto",
   "address": "Via della Fortezza, 64010 Civitella del Tronto TE, Italy",
-  "lat": 42.8236,
-  "lng": 13.6677,
+  "lat": 42.77314,
+  "lng": 13.66764,
   "unesco": false,
   "year_built": 1564,
   "architectural_style": "One of the largest fortresses in Europe by footprint, extending approximately 500 metres along a narrow ridge above the village of Civitella del Tronto; the definitive bastioned form was established by Spanish military engineers in the 16th–17th centuries under the Viceroyalty of Naples, incorporating the angled bastion system designed to deflect artillery fire; the fortress includes barracks, magazines, cisterns, a governor's residence, and a church within its walls; the hilltop village of Civitella del Tronto is partly enclosed within and beneath the fortress perimeter, creating an inhabited military-civic complex unusual among Italian fortifications",
@@ -80,7 +80,8 @@
   "last_updated": "2026-12-12",
   "routes": [],
   "nearby_castles": [
-    "rocca-calascio"
+    "rocca-calascio",
+    "castel-di-luco"
   ],
   "gyg_location_id": "99681",
   "gyg_direct_link_override": true,

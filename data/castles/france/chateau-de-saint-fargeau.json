@@ -11,8 +11,8 @@
   "region": "Saint-Fargeau, Yonne, Burgundy",
   "nearest_city": "Auxerre",
   "address": "Château de Saint-Fargeau, 89170 Saint-Fargeau, Yonne, France",
-  "lat": 47.64,
-  "lng": 3.183,
+  "lat": 47.63944,
+  "lng": 3.07194,
   "unesco": false,
   "year_built": 1472,
   "architectural_style": "Late medieval and Renaissance château — originally a fortified 10th-century stronghold, the current structure was substantially rebuilt from 1472 by Antoine de Chabannes from a Gothic fortress into a more refined residential château of five towers arranged around a central courtyard; further modifications in the 17th century during the period of Anne Marie Louise d'Orléans (la Grande Mademoiselle), who was exiled here by Louis XIV; the building preserves its medieval tower plan while the interior and courtyard reflect early modern French residential taste; the château also hosts France's largest historical spectacle — the Spectacle de Saint-Fargeau — a summer outdoor show with 600 volunteer performers, 50 horsemen, and pyrotechnics, staged in the castle's natural terrain",
@@ -85,7 +85,8 @@
   "last_updated": "2026-09-02",
   "routes": [],
   "nearby_castles": [
-    "chateau-de-tavannes"
+    "chateau-de-tavannes",
+    "buranlure-castle"
   ],
   "gyg_location_id": "280612",
   "gyg_search_query": "Saint-Fargeau château Spectacle Bourgogne",

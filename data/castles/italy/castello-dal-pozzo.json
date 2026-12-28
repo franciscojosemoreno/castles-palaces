@@ -10,8 +10,8 @@
   "region": "Piedmont — Oleggio Castello, near Lake Maggiore",
   "nearest_city": "Novara",
   "address": "Via Sempione, 8, 28040 Oleggio Castello NO, Italy",
-  "lat": 45.7333,
-  "lng": 8.6167,
+  "lat": 45.75077,
+  "lng": 8.53178,
   "unesco": false,
   "year_built": 1000,
   "architectural_style": "Origins in a Roman castrum; first medieval Visconti fortress from around 1000; restored as a noble residence in the 16th century; redesigned in Neo-Gothic Revival style in the 19th century by British architect Richard Popplewell Pullan",
@@ -69,7 +69,8 @@
   "routes": [],
   "nearby_castles": [
     "palazzo-borromeo-isola-bella",
-    "castelli-di-cannero"
+    "castelli-di-cannero",
+    "rocca-di-angera"
   ],
   "gyg_location_id": null,
   "gyg_search_query": null,

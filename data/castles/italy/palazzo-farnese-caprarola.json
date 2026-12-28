@@ -11,8 +11,8 @@
   "region": "Lazio, Caprarola, Cimini Hills — ~50km north of Rome",
   "nearest_city": "Viterbo",
   "address": "Piazza Farnese 1, 01032 Caprarola VT, Italy",
-  "lat": 42.3266,
-  "lng": 12.1373,
+  "lat": 42.32863,
+  "lng": 12.23701,
   "unesco": false,
   "year_built": 1559,
   "architectural_style": "Mannerist pentagonal fortress-palace — Jacopo Barozzi da Vignola's 1559–1573 conversion of Antonio da Sangallo the Elder's unfinished pentagonal fortress into a private cardinal's residence is one of the purest examples of late-Renaissance Mannerism in architecture; Vignola retained the five-bastioned pentagon of the original fortress shell but excavated a circular central courtyard within it — the juxtaposition of an angular military perimeter and a perfectly circular domestic interior is the palace's defining spatial idea; the Scala Regia, a double-helix spiral ramp wide enough for horses, litters, and mounted riders, replaces any conventional stair from the piano terreno to the piano nobile; the state rooms are frescoed floor to ceiling by Taddeo Zuccari (who died before completion) and Federico Zuccari, including one of the finest 16th-century painted cartographic programs in Italy; the Italian Renaissance garden behind the palace climbs the hillside in three formal terraced gardens with grottoes, fountains, and a casino del piacere at the summit",
@@ -86,7 +86,8 @@
     "castel-santangelo",
     "palazzo-barberini",
     "palazzo-venezia",
-    "boniface-viii-palace"
+    "boniface-viii-palace",
+    "ruspoli-castle"
   ],
   "gyg_location_id": "168448",
   "gyg_search_query": "Palazzo Farnese Caprarola guided tour private",

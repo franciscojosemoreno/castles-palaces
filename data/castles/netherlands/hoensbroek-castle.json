@@ -11,8 +11,8 @@
   "region": "South Limburg",
   "nearest_city": "Heerlen",
   "address": "Klinkertstraat 1, 6431 NS Hoensbroek, Netherlands",
-  "lat": 50.9218,
-  "lng": 5.9397,
+  "lat": 50.91658,
+  "lng": 5.91824,
   "unesco": false,
   "year_built": 1000,
   "architectural_style": "Medieval moated castle built in three phases (13th, 16th, and 17th centuries); double water moat; largely 17th-century Baroque residential character overlaid on medieval defensive core; largest medieval castle in the Netherlands",
@@ -80,11 +80,11 @@
     "borgharen-castle",
     "fort-st-pieter",
     "arcen-castle",
-    "castle-helmond"
+    "castle-helmond",
+    "de-haar-castle"
   ],
   "more_castles_in_country": [
-    "muiderslot",
-    "de-haar-castle"
+    "muiderslot"
   ],
   "gyg_location_id": "151321",
   "gyg_search_query": "Hoensbroek Castle Limburg tour",

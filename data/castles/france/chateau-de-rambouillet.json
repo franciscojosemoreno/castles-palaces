@@ -11,8 +11,8 @@
   "region": "Île-de-France",
   "nearest_city": "Rambouillet",
   "address": "Place de la Libération, 78120 Rambouillet, France",
-  "lat": 48.6465,
-  "lng": -1.8189,
+  "lat": 48.64556,
+  "lng": 1.81778,
   "unesco": false,
   "year_built": 1375,
   "architectural_style": "Medieval origin (14th century); transformed by Louis XVI; the François I Tower (1530) is the only Renaissance survival; current château primarily 18th century with round towers; official French presidential summer residence since 1896",
@@ -77,14 +77,10 @@
   "last_updated": "2026-06-27",
   "routes": [],
   "nearby_castles": [
-    "mont-saint-michel",
-    "chateau-du-nessay",
-    "chateau-de-la-ballue",
-    "elizabeth-castle"
-  ],
-  "more_castles_in_country": [
+    "chateau-de-villiers-le-mahieu",
     "palace-of-versailles",
-    "chateau-de-fontainebleau"
+    "chateau-de-vincennes",
+    "chateau-de-vaux-le-vicomte"
   ],
   "gyg_location_id": "102978",
   "gyg_search_query": "Chateau de Rambouillet tour",

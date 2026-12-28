@@ -11,8 +11,8 @@
   "region": "Jurbarkas District, Nemunas River, near Smalininkai",
   "nearest_city": "Jurbarkas",
   "address": "Panemunėlis, Jurbarkas District, Lithuania",
-  "lat": 55.1817,
-  "lng": 22.5639,
+  "lat": 55.09926,
+  "lng": 22.98642,
   "unesco": false,
   "year_built": 1313,
   "architectural_style": "Renaissance-Baroque nobleman's residence built 1604 by Dutch architect Peter Nonhardt, over the site of the Teutonic Order's Christmemel fortress; the building's main block combines Renaissance structural proportions with Baroque ornamental elements added in later phases, particularly the 1759-1783 renovations by Antanas Anupras Gelgaudas; subsequent Neo-Classical refinements reflect the Classicist taste of the late 18th century; the overall character is that of a relatively intimate Polish-Lithuanian nobleman's country seat rather than a grand palace — a scale appropriate to the provincial nobility of the western Lithuanian borderland; the castle is now operated by the Vilnius Academy of Arts as an arts and culture venue",
@@ -90,10 +90,10 @@
     "raudone-castle",
     "raudondvaris-manor",
     "kaunas-castle",
-    "gizycko-castle"
+    "gizycko-castle",
+    "trakai-island-castle"
   ],
   "more_castles_in_country": [
-    "trakai-island-castle",
     "gediminas-tower"
   ],
   "gyg_location_id": "280038",

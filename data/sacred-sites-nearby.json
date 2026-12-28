@@ -20,7 +20,7 @@
     {
       "path": "austria/melk-abbey",
       "name": "Melk Abbey",
-      "km": 10.4
+      "km": 11.6
     }
   ],
   "austria/artstetten-castle": [
@@ -51,41 +51,41 @@
     {
       "path": "austria/melk-abbey",
       "name": "Melk Abbey",
-      "km": 23.2
+      "km": 23.5
     }
   ],
   "austria/hofburg-palace": [
     {
       "path": "austria/st-stephens-cathedral-vienna",
       "name": "St Stephen's Cathedral",
-      "km": 0.0
+      "km": 0.6
     },
     {
       "path": "austria/karlskirche",
       "name": "Karlskirche",
-      "km": 1.1
+      "km": 1.0
     },
     {
       "path": "austria/klosterneuburg-abbey",
       "name": "Klosterneuburg Abbey",
-      "km": 11.5
+      "km": 11.6
     }
   ],
   "austria/kreuzenstein-castle": [
     {
       "path": "austria/klosterneuburg-abbey",
       "name": "Klosterneuburg Abbey",
-      "km": 9.0
+      "km": 8.1
     },
     {
       "path": "austria/st-stephens-cathedral-vienna",
       "name": "St Stephen's Cathedral",
-      "km": 20.4
+      "km": 19.6
     },
     {
       "path": "austria/karlskirche",
       "name": "Karlskirche",
-      "km": 21.5
+      "km": 20.6
     }
   ],
   "austria/mitterhart-castle": [
@@ -99,7 +99,7 @@
     {
       "path": "austria/hofkirche-innsbruck",
       "name": "Court Church, Innsbruck",
-      "km": 2.4
+      "km": 3.2
     }
   ],
   "austria/schonbrunn-palace": [
@@ -166,7 +166,7 @@
     {
       "path": "cyprus/holy-cross-monastery-omodos",
       "name": "Holy Cross Monastery, Omodos",
-      "km": 22.6
+      "km": 23.4
     }
   ],
   "czech-republic/prague-castle": [
@@ -180,7 +180,7 @@
     {
       "path": "united-kingdom/gloucester-cathedral",
       "name": "Gloucester Cathedral",
-      "km": 23.7
+      "km": 24.6
     }
   ],
   "england/blenheim-palace": [
@@ -206,14 +206,14 @@
     {
       "path": "united-kingdom/york-minster",
       "name": "York Minster",
-      "km": 20.8
+      "km": 21.1
     }
   ],
   "england/cliffords-tower": [
     {
       "path": "united-kingdom/york-minster",
       "name": "York Minster",
-      "km": 0.4
+      "km": 0.7
     }
   ],
   "england/hampton-court-palace": [
@@ -259,18 +259,6 @@
       "path": "france/cluny-abbey",
       "name": "Cluny Abbey",
       "km": 8.8
-    }
-  ],
-  "georgia/ananuri-fortress": [
-    {
-      "path": "georgia/samtavro-monastery",
-      "name": "Samtavro Monastery",
-      "km": 24.3
-    },
-    {
-      "path": "georgia/svetitskhoveli-cathedral",
-      "name": "Svetitskhoveli Cathedral",
-      "km": 24.8
     }
   ],
   "georgia/gremi-citadel": [
@@ -329,7 +317,7 @@
     {
       "path": "germany/frauenkirche-dresden",
       "name": "Frauenkirche, Dresden",
-      "km": 12.6
+      "km": 13.6
     }
   ],
   "germany/pillnitz-castle": [
@@ -369,7 +357,7 @@
     {
       "path": "hungary/esztergom-basilica",
       "name": "Esztergom Basilica",
-      "km": 0.8
+      "km": 0.1
     }
   ],
   "hungary/vajdahunyad-castle": [
@@ -522,19 +510,14 @@
     {
       "path": "italy/scrovegni-chapel",
       "name": "Scrovegni Chapel",
-      "km": 22.3
+      "km": 17.1
     }
   ],
   "italy/modanella-castle": [
     {
       "path": "italy/monte-oliveto-maggiore-abbey",
       "name": "Abbey of Monte Oliveto Maggiore",
-      "km": 17.2
-    },
-    {
-      "path": "italy/siena-cathedral",
-      "name": "Siena Cathedral",
-      "km": 18.0
+      "km": 14.9
     }
   ],
   "italy/monterone-castle": [
@@ -688,7 +671,7 @@
     {
       "path": "italy/basilica-of-superga",
       "name": "Basilica of Superga",
-      "km": 11.7
+      "km": 12.9
     }
   ],
   "italy/rocca-paolina": [
@@ -707,19 +690,19 @@
     {
       "path": "italy/monte-oliveto-maggiore-abbey",
       "name": "Abbey of Monte Oliveto Maggiore",
-      "km": 11.3
+      "km": 11.9
     },
     {
       "path": "italy/siena-cathedral",
       "name": "Siena Cathedral",
-      "km": 13.3
+      "km": 11.9
     }
   ],
   "italy/san-pelagio-castle": [
     {
       "path": "italy/scrovegni-chapel",
       "name": "Scrovegni Chapel",
-      "km": 18.3
+      "km": 11.8
     }
   ],
   "italy/turin-royal-palace": [
@@ -764,7 +747,7 @@
     {
       "path": "lithuania/vilnius-cathedral",
       "name": "Vilnius Cathedral",
-      "km": 23.4
+      "km": 23.1
     }
   ],
   "malta/fort-st-angelo": [
@@ -873,19 +856,19 @@
     {
       "path": "netherlands/sint-janskerk-gouda",
       "name": "Sint-Janskerk, Gouda",
-      "km": 13.4
+      "km": 22.5
     }
   ],
   "netherlands/muiderslot": [
     {
       "path": "netherlands/oude-kerk-amsterdam",
       "name": "Oude Kerk, Amsterdam",
-      "km": 12.3
+      "km": 12.6
     },
     {
       "path": "netherlands/nieuwe-kerk-amsterdam",
       "name": "Nieuwe Kerk, Amsterdam",
-      "km": 12.7
+      "km": 13.0
     }
   ],
   "netherlands/royal-palace-amsterdam": [
@@ -925,19 +908,19 @@
     {
       "path": "poland/church-of-peace-swidnica",
       "name": "Church of Peace, Świdnica",
-      "km": 14.4
+      "km": 14.0
     },
     {
       "path": "poland/church-of-peace-jawor",
       "name": "Church of Peace, Jawor",
-      "km": 22.4
+      "km": 24.6
     }
   ],
   "poland/olsztyn-castle": [
     {
       "path": "poland/jasna-gora-monastery",
       "name": "Jasna Góra Monastery",
-      "km": 11.8
+      "km": 14.3
     }
   ],
   "poland/poznan-imperial-castle": [
@@ -975,7 +958,7 @@
     {
       "path": "portugal/convent-of-christ-tomar",
       "name": "Convent of Christ",
-      "km": 25.0
+      "km": 16.0
     }
   ],
   "portugal/belem-tower": [
@@ -1023,7 +1006,7 @@
     {
       "path": "portugal/sanctuary-of-fatima",
       "name": "Sanctuary of Fátima",
-      "km": 22.5
+      "km": 21.8
     }
   ],
   "portugal/national-palace-of-ajuda": [
@@ -1095,17 +1078,17 @@
     {
       "path": "romania/peoples-salvation-cathedral",
       "name": "People's Salvation Cathedral",
-      "km": 16.5
+      "km": 13.4
     },
     {
       "path": "romania/stavropoleos-monastery",
       "name": "Stavropoleos Monastery",
-      "km": 16.6
+      "km": 13.6
     },
     {
       "path": "romania/tiganesti-monastery",
       "name": "Țigănești Monastery",
-      "km": 20.5
+      "km": 23.5
     }
   ],
   "scotland/edinburgh-castle": [
@@ -1157,7 +1140,7 @@
     {
       "path": "slovakia/blue-church-bratislava",
       "name": "Blue Church, Bratislava",
-      "km": 11.3
+      "km": 10.8
     }
   ],
   "spain/alcazaba-de-almeria": [
@@ -1183,12 +1166,12 @@
     {
       "path": "spain/jerez-cathedral",
       "name": "Jerez Cathedral",
-      "km": 0.5
+      "km": 0.2
     },
     {
       "path": "spain/church-of-san-miguel-jerez",
       "name": "Church of San Miguel, Jerez",
-      "km": 0.6
+      "km": 0.3
     }
   ],
   "spain/alcazar-de-los-reyes-cristianos": [
@@ -1209,7 +1192,7 @@
     {
       "path": "spain/segovia-cathedral",
       "name": "Segovia Cathedral",
-      "km": 0.3
+      "km": 0.6
     }
   ],
   "spain/alcazar-seville": [
@@ -1252,29 +1235,29 @@
     {
       "path": "spain/palma-cathedral",
       "name": "Palma Cathedral",
-      "km": 1.6
+      "km": 2.5
     },
     {
       "path": "spain/la-trapa-monastery-mallorca",
       "name": "La Trapa Monastery, Mallorca",
-      "km": 23.4
+      "km": 22.5
     }
   ],
   "spain/buen-amor-castle": [
     {
       "path": "spain/church-of-la-purisima-salamanca",
       "name": "Church of La Purísima, Salamanca",
-      "km": 16.9
+      "km": 21.4
     },
     {
       "path": "spain/salamanca-cathedral",
       "name": "Salamanca Cathedral",
-      "km": 17.2
+      "km": 21.8
     },
     {
       "path": "spain/las-duenas-convent-salamanca",
       "name": "Las Dueñas Convent, Salamanca",
-      "km": 17.3
+      "km": 21.8
     }
   ],
   "spain/castillo-de-gibralfaro": [
@@ -1288,7 +1271,7 @@
     {
       "path": "spain/ciudad-rodrigo-cathedral",
       "name": "Ciudad Rodrigo Cathedral",
-      "km": 0.2
+      "km": 0.3
     }
   ],
   "spain/el-escorial": [
@@ -1302,17 +1285,17 @@
     {
       "path": "spain/comendadoras-de-santiago-monastery",
       "name": "Comendadoras de Santiago Monastery",
-      "km": 0.1
+      "km": 0.3
     },
     {
       "path": "spain/san-placido-monastery",
       "name": "San Plácido Monastery",
-      "km": 0.6
+      "km": 0.9
     },
     {
       "path": "spain/san-antonio-de-los-alemanes",
       "name": "San Antonio de los Alemanes Church",
-      "km": 0.6
+      "km": 0.9
     }
   ],
   "spain/monterrey-palace": [
@@ -1394,14 +1377,14 @@
     {
       "path": "spain/siguenza-cathedral",
       "name": "Sigüenza Cathedral",
-      "km": 0.8
+      "km": 0.5
     }
   ],
   "spain/siurana-castle": [
     {
       "path": "spain/poblet-monastery",
       "name": "Poblet Monastery",
-      "km": 18.5
+      "km": 18.4
     }
   ],
   "spain/son-claret-castle": [
@@ -1478,19 +1461,19 @@
   ],
   "turkey/yedikule-fortress": [
     {
-      "path": "turkey/hirami-ahmet-pasha-mosque",
-      "name": "Hirami Ahmet Pasha Mosque",
-      "km": 3.9
-    },
-    {
       "path": "turkey/zeyrek-mosque-pantokrator",
       "name": "Zeyrek Mosque (Pantokrator Church)",
-      "km": 3.9
+      "km": 4.1
+    },
+    {
+      "path": "turkey/hirami-ahmet-pasha-mosque",
+      "name": "Hirami Ahmet Pasha Mosque",
+      "km": 4.3
     },
     {
       "path": "turkey/chora-mosque",
       "name": "Chora Mosque",
-      "km": 3.9
+      "km": 4.4
     }
   ]
 }

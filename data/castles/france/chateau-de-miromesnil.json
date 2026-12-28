@@ -11,8 +11,8 @@
   "region": "Normandy",
   "nearest_city": "Dieppe",
   "address": "Château de Miromesnil, 76550 Tourville-sur-Arques, Seine-Maritime, France",
-  "lat": 49.905,
-  "lng": 1.073,
+  "lat": 49.861,
+  "lng": 1.0821,
   "unesco": false,
   "year_built": 1590,
   "architectural_style": "French Renaissance / Louis XIII",
@@ -90,10 +90,10 @@
     "chateau-du-breuil",
     "chateau-de-launay",
     "bodiam-castle",
-    "chateau-de-montvillargenne"
+    "chateau-de-montvillargenne",
+    "chateau-de-pierrefonds"
   ],
   "more_castles_in_country": [
-    "chateau-de-pierrefonds",
     "chateau-de-guise",
     "mont-saint-michel"
   ],

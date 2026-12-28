@@ -10,8 +10,8 @@
   "region": "Saxony — Chemnitz (Rabenstein district)",
   "nearest_city": "Chemnitz",
   "address": "Thomas-Müntzer-Höhe 14, 09117 Chemnitz, Germany",
-  "lat": 50.773,
-  "lng": 12.836,
+  "lat": 50.83342,
+  "lng": 12.81633,
   "unesco": false,
   "year_built": 1776,
   "architectural_style": "Baroque manor house built in 1776 by Johann Georg Siegert, restored and reopened as a hotel in 2012, in the Rabenstein district of Chemnitz",
@@ -69,7 +69,8 @@
   "routes": [],
   "nearby_castles": [
     "albrechtsburg-castle",
-    "moritzburg-castle"
+    "moritzburg-castle",
+    "lichtenwalde-castle"
   ],
   "gyg_location_id": null,
   "gyg_search_query": null,

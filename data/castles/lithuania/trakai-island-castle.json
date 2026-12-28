@@ -11,8 +11,8 @@
   "region": "Trakai County",
   "nearest_city": "Vilnius",
   "address": "Pilies sala 4, Trakai 21104, Lithuania",
-  "lat": 54.6379,
-  "lng": 24.9339,
+  "lat": 54.6525,
+  "lng": 24.93306,
   "unesco": false,
   "year_built": 1409,
   "architectural_style": "Gothic brick",
@@ -85,9 +85,7 @@
     "gediminas-tower",
     "kaunas-castle",
     "raudondvaris-manor",
-    "raudone-castle"
-  ],
-  "more_castles_in_country": [
+    "raudone-castle",
     "panemune-castle"
   ],
   "gyg_location_id": "245",

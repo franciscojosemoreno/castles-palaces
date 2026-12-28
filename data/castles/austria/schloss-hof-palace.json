@@ -11,8 +11,8 @@
   "region": "Lower Austria (Niederösterreich) — Engelhartstetten, Marchfeld, near the Slovak/Hungarian border",
   "nearest_city": "Vienna",
   "address": "Schloss Hof, 2294 Engelhartstetten, Lower Austria, Austria",
-  "lat": 48.2936,
-  "lng": 16.9556,
+  "lat": 48.2139,
+  "lng": 16.9372,
   "unesco": false,
   "year_built": 1725,
   "architectural_style": "High Baroque palace and estate complex, 1725–1770s, Austria's largest baroque palace complex outside Vienna — originally a hunting lodge in the Marchfeld, acquired by Prince Eugene of Savoy in 1725 and expanded by the Viennese court architect Johann Lukas von Hildebrandt into a substantial baroque country seat; after Eugene's death in 1736, the estate was purchased by Empress Maria Theresa in 1755 and further expanded into the current seven-wing complex, the largest baroque country residence in Austria after Schönbrunn; the seven terraced baroque gardens descend from the palace toward the March River (the Slovak border); the working estate farm (Meierhof) — a major baroque agricultural compound — was also expanded under Maria Theresa and today houses heritage animal breeds; the interiors include ceremonial state halls, royal apartments, and exhibitions on Habsburg lifestyle, hunting culture, and court ceremony",
@@ -89,7 +89,8 @@
   "nearby_castles": [
     "schonbrunn-palace",
     "belvedere-palace",
-    "hofburg-palace"
+    "hofburg-palace",
+    "devin-castle"
   ],
   "gyg_location_id": "7",
   "gyg_search_query": "Schloss Hof Palace guided tour Vienna",

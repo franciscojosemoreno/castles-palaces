@@ -11,8 +11,8 @@
   "region": "Vysočina Region — Lipnice nad Sázavou, Havlíčkův Brod District",
   "nearest_city": "Havlíčkův Brod",
   "address": "Hrad Lipnice, Lipnice nad Sázavou, 582 32, Czech Republic",
-  "lat": 49.6656,
-  "lng": 15.4347,
+  "lat": 49.61403,
+  "lng": 15.41328,
   "unesco": false,
   "year_built": 1310,
   "architectural_style": "Early 14th-century Bohemian Gothic castle, now partially ruined — founded in the early 14th century by the Lichtenburk family as one of the most ambitious royal-quality castle projects in Bohemia; the complex includes the large Samson Tower (Samsonova věž), one of the best-preserved parts of the fortification, named after a carved Samson relief; the original Gothic fortress incorporated a great hall, residential palaces, and a sophisticated gate system; much of the complex was damaged in the 15th century during the Hussite wars and progressive later ruination left large sections as picturesque ruin; the Samson Tower and parts of the curtain wall circuit have been stabilised for visitor access, with panoramic views from the tower over the Vysočina countryside and the Sázava river valley",
@@ -86,7 +86,8 @@
   "last_updated": "2026-07-31",
   "routes": [],
   "nearby_castles": [
-    "konopiste-castle"
+    "konopiste-castle",
+    "svetla-nad-sazavou-castle"
   ],
   "gyg_location_id": "10",
   "gyg_search_query": "Lipnice Castle Prague day trip guided tour",

@@ -11,8 +11,8 @@
   "region": "Centre-Val de Loire, Cher — near Sancerre and Henrichemont, Berry",
   "nearest_city": "Bourges",
   "address": "Château de Buranlure, 18250 Henrichemont, France",
-  "lat": 47.285,
-  "lng": 2.576,
+  "lat": 47.4106,
+  "lng": 2.8877,
   "unesco": false,
   "year_built": 1610,
   "architectural_style": "Early 17th-century French manor château — a compact noble residence in the local Berry limestone vernacular, with a central corps-de-logis flanked by round towers and a formal courtyard; the building has been in continuous possession of the same family since 1769 and has not undergone significant architectural alteration since the 18th century; the estate includes formal gardens, cellars, and a working wine/spirits production area; the château's most distinctive feature as a visitor experience is not its architecture (modest by Loire standards) but the fact that visits are personally conducted by a family descendant of the 1769 owners — a continuity of family identity with the estate spanning 8–9 generations",
@@ -82,7 +82,8 @@
   "last_updated": "2026-12-12",
   "routes": [],
   "nearby_castles": [
-    "chateau-de-valencay"
+    "chateau-de-valencay",
+    "chateau-de-saint-fargeau"
   ],
   "gyg_location_id": "287803",
   "gyg_search_query": "Château Buranlure Berry Sancerre guided tour cellar",
