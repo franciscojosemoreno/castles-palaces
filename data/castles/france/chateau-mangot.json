@@ -10,9 +10,9 @@
   "country": "france",
   "region": "Bordeaux — Gironde, Saint-Émilion Grand Cru Classé, Saint-Étienne-de-Lisse",
   "nearest_city": "Saint-Émilion",
-  "address": "Saint-Étienne-de-Lisse, 33330 Saint-Étienne-de-Lisse, Gironde, France",
-  "lat": 44.8733,
-  "lng": -0.0567,
+  "address": "1333 Route de Savoie, 33330 Saint-Étienne-de-Lisse, Gironde, France",
+  "lat": 44.88448,
+  "lng": -0.07952,
   "unesco": false,
   "year_built": 1550,
   "architectural_style": "16th-century right-bank wine estate on the limestone plateau east of Saint-Émilion — the original stone construction from the estate's foundation survives in the tasting room, whose pale limestone walls are typical of the oldest working wine structures on the Gironde's right bank; the chai and barrel rooms represent the estate's working agricultural architecture, functional rather than palatial; the open limestone plateau setting of Saint-Étienne-de-Lisse, away from the more enclosed elevated terrain of Saint-Émilion town, gives the estate a different visual character from the most touristically developed classified properties at the appellation's centre; the biodynamic farming approach has had a visible effect on vineyard management — cover crops and hedgerows maintained as part of the biodynamic soil-health programme differentiate the estate's vine rows from those of its more conventionally farmed neighbours",
@@ -87,7 +87,8 @@
   "routes": [],
   "nearby_castles": [
     "chateau-saint-ahon",
-    "chateau-du-taillan"
+    "chateau-du-taillan",
+    "chateau-grand-barrail"
   ],
   "gyg_location_id": "256793",
   "gyg_search_query": "Château Mangot Saint-Émilion wine tour biodynamic",

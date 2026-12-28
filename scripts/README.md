@@ -163,6 +163,24 @@ is a remote castle with nothing within 150 km but something within 500 km: at mo
 A castle with no `nearby_castles` gets its block from the coordinates at render time (same
 150 km cap, and its 2 nearest if nothing is within 150 km), so there is nothing to check.
 
+## check-text-distances.mjs
+
+Warns, without failing the build, when a distance written next to a link to another castle
+("[X](/castles/…) (about 50 km west …)") is shorter than the straight line between the two castles, with a margin
+of 2 km or 10 %. Part of prebuild.
+
+```sh
+npm run check:text-distances
+```
+
+How to write a distance: the straight line from the current `lat`/`lng`, rounded to the kilometre up to 20 km and to
+multiples of 5 above that, with "about", one of the 8 compass directions and "in a straight line" the first time it
+appears in a field: "about 55 km north in a straight line". Both castles of a pair give the same figure. If the
+coordinates of a castle change, run the check and correct its texts and those of the castles that link to it.
+
+A false positive (the distance belongs to another place named after the link) goes in `IGNORE`, at the top of the
+script. Distances in sentences without a link to the castle are not checked.
+
 ## check-markdown.mjs
 
 Fails the build when copy has Markdown the page cannot render as intended. Plain-text fields

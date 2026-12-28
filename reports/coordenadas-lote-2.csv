@@ -1,6 +1,6 @@
 slug,lat_actual,lng_actual,lat_nueva,lng_nueva,distancia_m,decision,fuente_1,fuente_2,nota
 albania/fortress-of-bashtova,41.3245,19.8143,41.04693,19.49649,40742,corregir con otra,https://www.openstreetmap.org/node/10034121710,https://www.wikidata.org/wiki/Q65349 (19 m),la ficha estaba en otra zona del país
-albania/himara-castle,40.1009,19.7433,,,,dudosa,https://www.openstreetmap.org/node/11717269842,,"OSM y Wikidata se contradicen por 2 km. OSM (casco antiguo, junto a la iglesia de Todos los Santos) parece el bueno; falta una tercera fuente"
+albania/himara-castle,40.1009,19.7433,40.11798,19.73163,2143,aplicar,Google Maps,https://www.openstreetmap.org/node/11717269842,lote 3: localizada por nombre y municipio
 armenia/aramyants-castle,41.1333,44.7667,41.15229,44.78878,2807,aplicar,https://www.openstreetmap.org/way/1502726286,,solo OSM: el objeto es el propio edificio; municipio comprobado con geocodificación inversa
 austria/hohenwerfen-castle,47.4779,13.2001,47.48292,13.18851,1035,aplicar,https://www.wikidata.org/wiki/Q877023,https://www.openstreetmap.org/relation/1324604 (27 m),
 bosnia/srebrenik-fortress,44.7127,18.4865,44.70364,18.53137,3686,aplicar,https://www.wikidata.org/wiki/Q3396162,https://www.openstreetmap.org/relation/20681514 (22 m),
@@ -43,7 +43,7 @@ france/chateau-de-la-greffiere,46.4286,4.7742,46.35619,4.72907,8764,aplicar,http
 france/chateau-de-la-rozelle,47.5167,1.4167,47.52259,1.38757,2283,aplicar,https://www.openstreetmap.org/way/1570930694,Web oficial (6 m),
 france/chateau-de-lacypierre,44.8516,1.338,44.9591,1.2776,12865,aplicar,https://www.openstreetmap.org/way/290304586,https://www.wikidata.org/wiki/Q2968982 (3 m),
 france/chateau-de-lalande,45.2167,0.6167,45.17,0.57405,6175,aplicar,https://www.openstreetmap.org/way/64129902,Web oficial (22 m); BAN (223 m),
-france/chateau-de-launay,49.1667,-0.0500,,,,dudosa,https://www.openstreetmap.org/way/338394305,,"nadie sitúa el château: OSM solo tiene el lugar ""Launay"" (49.12678, -0.07729)"
+france/chateau-de-launay,49.1667,-0.0500,49.12669,-0.07713,4867,aplicar,Google Maps,"Web oficial (GPS 49.126643, -0.076562): https://www.launayfrance.com/fr-co.html",lote 3: localizada por nombre y municipio
 france/chateau-de-luc,43.187,2.822,43.17764,2.78472,3197,corregir con otra,https://www.openstreetmap.org/node/2768554379 (Château de Luc),"BAN: Rue du Château, Luc-sur-Orbieu (38 m)",
 france/chateau-de-noirieux,47.55,-0.4667,47.57536,-0.46868,2824,aplicar,https://www.openstreetmap.org/way/235705487,Web oficial (34 m),
 france/chateau-de-pierry,49.011,3.932,49.01619,3.93418,599,corregir con otra,Web oficial https://www.chateau-de-pierry.fr/ (45 rue Léon Bourgeois),BAN (base nacional de direcciones): 45 Rue Léon Bourgeois,la dirección de la ficha no es la oficial
@@ -61,10 +61,10 @@ france/chateau-du-moulin-a-vent,46.198,4.72,46.20505,4.72489,870,aplicar,https:/
 france/chateau-hotel-de-bourron,48.3333,2.7000,48.34061,2.69614,861,aplicar,https://www.openstreetmap.org/way/148465661,https://www.wikidata.org/wiki/Q2968638 (3 m),
 france/chateau-la-bainerie,47.6167,-0.4667,47.64274,-0.38868,6524,aplicar,https://www.openstreetmap.org/node/2250704276,"https://www.cybevasion.fr/chambres-hotes-chateau-la-bainerie-tierce-eh7411616.html (directorio, a unos 10 m)",solo OSM: el objeto es el propio edificio; municipio comprobado con geocodificación inversa
 france/chateau-la-cheneviere,49.2833,-0.7,49.33228,-0.75515,6756,corregir con otra,https://www.openstreetmap.org/way/818047652 (hotel),https://www.wikidata.org/wiki/Q111412117 (40 m); web oficial (173 m),
-france/chateau-la-gordonne,43.2283,6.1517,,,,dudosa,,,no aparece en ninguna fuente
+france/chateau-la-gordonne,43.2283,6.1517,43.22588,6.12663,2049,aplicar,Google Maps,,lote 3: localizada por nombre y municipio
 france/chateau-la-thuiliere,45.0167,0.3167,45.05687,0.34761,5084,aplicar,https://www.openstreetmap.org/way/360409524,Web oficial (11 m),
 france/chateau-le-fresne,47.4333,-0.5833,47.41554,-0.61649,3183,aplicar,https://www.openstreetmap.org/node/10583331075,BAN: 2 Rue des Frères Gasnier (48 m),
-france/chateau-mangot,44.8733,-0.0567,,,,dudosa,https://www.openstreetmap.org/relation/93552,,"solo hay lugares llamados ""Mangot"" cerca de 44.884, -0.076; falta el edificio"
+france/chateau-mangot,44.8733,-0.0567,44.88448,-0.07952,2186,aplicar,Google Maps,,lote 3: localizada por nombre y municipio
 france/chateau-picque-caillou,44.843,-0.67,44.82143,-0.641,3314,aplicar,https://www.openstreetmap.org/way/164168406,,solo OSM: el objeto es el propio edificio; municipio comprobado con geocodificación inversa
 france/chateau-royal-de-benays,47.3,0.15,47.29506,0.21404,4860,aplicar,https://www.openstreetmap.org/way/312439835,https://www.wikidata.org/wiki/Q22941235 (6 m),
 france/chateau-saint-ahon,44.9052,-0.6334,44.92759,-0.63193,2492,aplicar,https://www.openstreetmap.org/way/119257798,Web oficial (289 m),
@@ -120,7 +120,7 @@ italy/banfi-castle,42.941,11.455,42.980301,11.398498,6343,corregir con otra,http
 italy/boncompagni-castle,41.68,13.594,41.68022,13.57387,1672,aplicar,https://www.openstreetmap.org/relation/2991172,https://www.wikidata.org/wiki/Q3662308 (19 m),
 italy/boniface-viii-palace,41.7435,13.1553,41.74279,13.16061,448,aplicar,https://www.openstreetmap.org/way/163990621,https://www.wikidata.org/wiki/Q27989523 (15 m),
 italy/calatabiano-castle,37.8667,15.2167,37.80153,15.24656,7706,aplicar,https://www.openstreetmap.org/way/80725639,https://www.wikidata.org/wiki/Q113562891 (83 m),
-italy/cardaneto-castle,43.3703,12.3342,,,,dudosa,,,no aparece en ninguna fuente
+italy/cardaneto-castle,43.3703,12.3342,,,,ya correcta,Google Maps,,el punto de la ficha ya estaba bien
 italy/castel-pietraio,43.3900,11.1750,43.37894,11.17746,1246,aplicar,https://www.wikidata.org/wiki/Q30889796,https://www.openstreetmap.org/node/460478275 (12 m),
 italy/castel-rundegg,46.67,11.165,46.6697,11.1757,817,aplicar,https://www.wikidata.org/wiki/Q1712486,https://www.openstreetmap.org/node/5078677176 (16 m),
 italy/castello-del-gallo,42.0281,12.9083,42.02862,12.92288,1206,aplicar,https://www.wikidata.org/wiki/Q113585045,https://www.openstreetmap.org/way/634477531 Castello di Mandela (11 m),
@@ -137,11 +137,11 @@ italy/castello-ginori-di-querceto,43.2542,10.6988,43.2945,10.72828,5077,aplicar,
 italy/castello-tricerchi,43.003,11.472,43.10607,11.48641,11521,aplicar,https://www.openstreetmap.org/relation/2630230,"https://www.wikidata.org/wiki/Q113550409 (Castello Altesi, 19 m)",
 italy/castle-of-cisterna-d-asti,44.7989,8.1061,44.82677,8.00501,8555,aplicar,https://www.openstreetmap.org/way/338494041,https://www.wikidata.org/wiki/Q113374959 (1 m),
 italy/chigi-palace,41.7211,12.6717,41.72159,12.67226,72,corregir con otra,https://www.openstreetmap.org/way/238469132,"https://www.wikidata.org/wiki/Q133310937 (museo del palacio, 17 m)","Wikidata del palacio está mal, a 6,7 km"
-italy/fortresses-of-lucignano,43.2833,11.7000,,,,dudosa,,,"el Cassero no está en OSM ni en Wikidata; la ""Fortezza medicea"" de OSM es otro edificio"
+italy/fortresses-of-lucignano,43.2833,11.7000,43.27408,11.74481,3770,aplicar,Google Maps,"Teatro Rosini, instalado en el Cassero: https://visitlucignano.it/contenuti/3403158/cassero-logge",lote 3: localizada por nombre y municipio
 italy/fosdinovo-castle,44.1333,10.0167,44.13579,10.02122,455,aplicar,https://www.openstreetmap.org/relation/16127043,https://www.wikidata.org/wiki/Q3662332 (13 m),
 italy/giomici-castle,43.1500,12.5500,43.19295,12.61088,6869,aplicar,https://www.openstreetmap.org/way/250817649,,solo OSM: el objeto es el propio edificio; municipio comprobado con geocodificación inversa
 italy/gropparello-castle,44.7833,9.7000,44.83444,9.73577,6348,aplicar,https://www.wikidata.org/wiki/Q3662631,https://www.openstreetmap.org/way/183659460 (89 m),
-italy/lambardi-tower-of-magione,43.1407,12.2068,,,,dudosa,https://www.openstreetmap.org/way/26310758,,"OSM (43.14568, 12.20469) y Wikidata (43.14768, 12.20198) a 312 m; falta una tercera fuente"
+italy/lambardi-tower-of-magione,43.1407,12.2068,43.14564,12.20473,574,aplicar,Google Maps,,lote 3: localizada por nombre y municipio
 italy/le-castella-fortress,38.9919,17.0183,38.90662,17.02153,9487,corregir con otra,https://www.openstreetmap.org/way/267697998,https://www.wikidata.org/wiki/Q110694487 (55 m),
 italy/limatola-castle,41.15,14.3667,41.13912,14.39132,2390,aplicar,https://www.openstreetmap.org/relation/11488037,https://www.wikidata.org/wiki/Q113441412 (181 m),
 italy/monferrato-castle,44.5614,8.5214,44.63918,8.66939,14563,aplicar,https://www.openstreetmap.org/way/268621762,https://www.wikidata.org/wiki/Q67013822 (0 m),
@@ -159,9 +159,9 @@ italy/rocca-grimalda-castle,44.6667,8.4667,44.67058,8.64703,14267,aplicar,https:
 italy/rocca-imperiale-castle,40.1187,16.5854,40.10941,16.57742,1236,aplicar,https://www.openstreetmap.org/relation/13510137,https://www.wikidata.org/wiki/Q16538198 (26 m),
 italy/san-gaudenzio-castle,45.1167,9.05,45.04719,9.00464,8510,aplicar,https://www.openstreetmap.org/way/170087875,https://www.wikidata.org/wiki/Q110205838 (25 m),
 italy/san-leo-fortress,43.8928,12.3456,43.89623,12.34604,383,aplicar,https://www.wikidata.org/wiki/Q1753598,https://www.openstreetmap.org/relation/1558885 (58 m),
-italy/san-ruffino-castle,43.5667,10.5667,,,,dudosa,https://www.openstreetmap.org/node/495237060,,"solo aparece el pueblo de San Ruffino, no el edificio"
+italy/san-ruffino-castle,43.5667,10.5667,43.56265,10.61173,3656,aplicar,Google Maps,,lote 3: localizada por nombre y municipio
 italy/sanseverino-castle,40.7781,14.8875,40.79102,14.75314,11403,corregir con otra,https://www.openstreetmap.org/way/143779273,https://www.wikidata.org/wiki/Q30898032 (13 m); web oficial (8 m),el punto del CSV era la calle
-italy/sarna-castle,43.7000,11.9500,,,,dudosa,https://www.wikidata.org/wiki/Q113459588,,"solo Wikidata (43.6826, 11.87356), a 200 m de la aldea"
+italy/sarna-castle,43.7000,11.9500,43.68393,11.87176,6539,aplicar,Google Maps,,lote 3: localizada por nombre y municipio
 italy/scaligero-castle-sirmione,45.4956,10.605,45.49203,10.60826,471,aplicar,https://www.openstreetmap.org/way/119364356,https://www.wikidata.org/wiki/Q3662370 (32 m),
 italy/serragiumenta-castle,39.7500,16.1167,39.70838,16.22491,10347,aplicar,https://www.wikidata.org/wiki/Q112018496,https://www.openstreetmap.org/way/1083085693 (2 m),
 italy/tabiano-castle,44.8167,10.0500,44.79229,10.02358,3422,aplicar,https://www.openstreetmap.org/way/182264659,https://www.wikidata.org/wiki/Q24934093 (66 m),
@@ -221,7 +221,7 @@ spain/curiel-castle,41.6167,-4.1167,41.6409,-4.10144,2975,aplicar,https://www.op
 spain/gorraiz-castle,42.8500,-1.5833,42.82153,-1.579,3185,aplicar,https://www.openstreetmap.org/way/200422089,https://www.wikidata.org/wiki/Q111388915 (50 m),
 spain/guadalest-castle,38.6653,-0.1953,38.67691,-0.19812,1314,corregir con otra,https://www.openstreetmap.org/node/817304736,https://www.wikidata.org/wiki/Q9705260 (30 m),el punto del CSV era el municipio
 spain/hondarribia-castle,43.3667,-1.7833,43.36348,-1.79139,746,aplicar,https://www.wikidata.org/wiki/Q111389101,https://www.openstreetmap.org/relation/3323973 (30 m),
-spain/la-torre-del-visco,40.9167,0.1667,40.85845,0.07634,9983,dudosa,https://www.openstreetmap.org/way/597482658,,el objeto de OSM cae en Ráfales y la dirección de la ficha es Fuentespalda; sin cambiar
+spain/la-torre-del-visco,40.9167,0.1667,40.84393,0.10849,9456,aplicar,Google Maps,,lote 3: localizada por nombre y municipio
 spain/lachar-castle,37.2,-3.8667,37.19652,-3.83554,2787,aplicar,https://www.wikidata.org/wiki/Q5757415,CartoCiudad (IGN): Castillo de Láchar (3 m); OSM way/1579449513,
 spain/monte-la-reina-castle,41.4667,-5.4000,41.51507,-5.50264,10100,aplicar,https://www.openstreetmap.org/way/826103104,,solo OSM: el objeto es el propio edificio; municipio comprobado con geocodificación inversa
 spain/monterrei-castle,41.9333,-7.4833,41.94698,-7.44932,3196,aplicar,https://www.openstreetmap.org/way/505670215,https://www.wikidata.org/wiki/Q3393690 (20 m),
