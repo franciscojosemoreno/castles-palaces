@@ -6,7 +6,7 @@
   "status": "published",
   "featured": false,
   "priority_score": 78,
-  "annual_visitors": 1500000,
+  "annual_visitors": 2000000,
   "country": "serbia",
   "region": "Belgrade",
   "nearest_city": "Belgrade",
@@ -14,8 +14,9 @@
   "lat": 44.8231,
   "lng": 20.4497,
   "unesco": false,
-  "year_built": 279,
-  "architectural_style": "Roman, Byzantine, Medieval, Ottoman",
+  "year_built": null,
+  "built_label": "Roman camp from the 1st century AD; present form mainly 18th century",
+  "architectural_style": "18th-century bastioned fortress with Roman and medieval remains",
   "opening_hours": {
     "monday": "Open 24 hours",
     "tuesday": "Open 24 hours",
@@ -24,57 +25,71 @@
     "friday": "Open 24 hours",
     "saturday": "Open 24 hours",
     "sunday": "Open 24 hours",
-    "seasonal_note": "Park grounds are free and open at all hours."
+    "seasonal_note": "Grounds open at all hours, free. Paid sites: 11:00–19:00 from 15 April to 15 October, 10:00–17:00 the rest of the year; closed Mondays (Nebojša Tower also Tuesdays)."
   },
   "price_adult": 0,
   "price_child": 0,
   "booking_required": false,
   "official_tickets_url": "https://www.beogradskatvrdjava.co.rs/?lang=en",
-  "visit_duration": "1.5–3 hours",
-  "best_season": "April to October — the park is lively and the river views are at their best at sunset",
-  "accessibility": "The park paths and upper terrace are largely accessible. Underground tours and medieval stairways are not wheelchair accessible. The outer park areas are suitable for all visitors.",
+  "visit_duration": "1–4 hours",
+  "best_season": "April to October, at sunset",
+  "accessibility": "Main park paths and much of the Upper Town are broad and fairly level, with some cobbles. The Roman Well and the bunker have stairs; the way to the Lower Town is steep.",
   "booking_advance_days": 0,
-  "tagline": "At the confluence of two rivers, where every empire came — and none could hold for long",
+  "summary": "Belgrade Fortress, also known as Kalemegdan, is a free, open-air fortress above the meeting point of the Sava and Danube rivers in central Belgrade, Serbia. It began as a Roman military camp, and most of what you see today dates from the 18th century. The grounds never close; the museums and underground sites charge a small fee.",
+  "tagline": "Roman camp, Serbian capital and Ottoman stronghold above two rivers, now the park where Belgrade watches the sunset",
   "highlights": [
-    "Commanding position at the confluence of the Sava and Danube rivers — one of the most strategically critical sites in European history, destroyed and rebuilt over 40 times",
-    "The Roman well, an 18th-century Austrian engineering marvel drilled 60 metres into bedrock — Alfred Hitchcock's favourite spot in Belgrade",
-    "The Cold War army bunker from Tito's Yugoslavia, accessible only by guided underground tour",
-    "The Military Museum within the fortress complex, with exhibits spanning Roman legions to the 20th century",
-    "The sunset view from the upper terrace over the two rivers — one of the great urban panoramas of the Balkans"
+    "The Victor and the river terrace — Ivan Meštrović's 14-metre monument, unveiled in 1928 for the tenth anniversary of the breakthrough on the Salonika Front; stand beside it to see the Sava join the Danube, ideally in the last hour of daylight.",
+    "The Roman Well — not Roman at all, but an 18th-century work finished in 1731, during Austrian rule; two spiral stairways run down inside the shaft for about 35 metres, so expect damp air, many steps and a strange, echoing silence.",
+    "The Cold War bunker — a gun position hidden under the lawn opposite the Victor, with the date October 1953 scratched into the wall of its stairs; an exhibition explains the fortress's last years as a military site, between 1945 and 1955.",
+    "The Big Gunpowder Magazine — dug into the rock by the Austrians between 1718 and 1720 to keep powder safe from artillery; its first hall now holds Roman sarcophagi, altars and tombstones from Belgrade, Kosmaj and Kostolac.",
+    "Nebojša Tower — a cannon tower built around 1460 to guard the river port, later an Ottoman prison where the Greek revolutionary Rigas Feraios was killed in 1798; four levels of exhibitions tell his story and that of the First Serbian Uprising.",
+    "Ružica Church — an ivy-covered chapel that was a gunpowder store in the 18th century, became a military church after 1867 and was rebuilt in 1925; the smaller chapel of St Petka, built over a spring, stands just beside it."
   ],
-  "description": "Belgrade Fortress has been fought over more than any other site in Europe. Historians estimate the fortress has been destroyed and rebuilt more than 40 times across its 2,300-year history, changing hands between Romans, Byzantines, Bulgars, Hungarians, Ottomans, Habsburgs, Serbs and others in a cycle of conquest and reconquest that reflects the site's extraordinary strategic value. The ridge at the confluence of the Sava and Danube is the natural gateway between Central Europe and the Balkans.\n\nToday the fortress is Kalemegdan Park — one of the great urban parks of southeast Europe, where Belgradians walk, play chess, kiss, and watch the sunset over the two rivers. The military tension is gone but the physical evidence is everywhere: Roman foundations beneath the Ottoman walls, Habsburg inscriptions beside medieval Serbian towers, Cold War bunkers beneath 18th-century ramparts.\n\nThe park divides into the Upper Town (main residential buildings, church, military museum) and the Lower Town (inner defensive ring, closer to the rivers). Between them, a series of underground passages, Roman wells, gunpowder warehouses and military bunkers tell the story of the fortress's long life. Most of this underground world is accessible only through guided tours — the most vivid way to understand what Kalemegdan actually is beneath its pastoral surface.",
-  "history": "The site was first fortified by the Celtic Scordisci tribe in the 3rd century BC, but the first permanent Roman installation dates to around 279 AD — the establishment of Singidunum, a legionary fortress at the Danube crossing that became a city of perhaps 50,000 people.\n\nWith Rome's decline, the fortress passed successively to Byzantium, the Ostrogoths, the Avars, and the Bulgarian First Empire before the medieval Serbian state consolidated control in the 13th century. The Despot Stefan Lazarević transformed Kalemegdan into one of the finest medieval fortresses in the Balkans in the early 15th century, building the great towers and walls that form the core of what survives today.\n\nThe Ottomans captured Belgrade in 1521 under Suleiman the Magnificent and held it for most of the next three centuries. The Habsburgs took the fortress twice — in 1688 and again in 1717 under Prince Eugene of Savoy — and during their occupations built the Roman well, the ammunition magazines, and the inner fortifications that give the site much of its current form.\n\nSerbia recovered Belgrade in 1867 and the fortress became a symbol of national identity. In the 20th century, it was bombarded by Austria-Hungary in 1914 (among the first shots of World War I were fired at Belgrade from across the river) and occupied by Nazi Germany in 1941. The Cold War era added the military bunker accessible today on underground guided tours.",
-  "how_to_visit": "**Getting there:** The fortress is in central Belgrade, accessible on foot from most central hotels. From Knez Mihailova Street (Belgrade's main pedestrian street), it is a 10-minute walk to the main entrance. Taxis and ride-sharing are cheap and widely available.\n\n**Underground tours:** The most distinctive experience at Kalemegdan is the underground guided tour, giving access to the Roman well, the Cold War military bunker and the Austrian gunpowder warehouse. Tours run daily in summer (typically from 11:00, last tour around 17:00) and take about 2.5 hours. Book in advance through GetYourGuide or at the tour operator's desk at the fortress entrance.\n\n**Military Museum:** The Military Museum inside the fortress (small entry fee) covers Serbian and Yugoslav military history comprehensively. The outdoor exhibition of tanks, artillery and aircraft in the courtyard is free to view.\n\n**Sunset:** The terrace above the river confluence — called 'the lips' by locals — is one of the best sunset spots in Belgrade. Come an hour before sunset, particularly in summer when the light on the two rivers is extraordinary.\n\n**Tickets:** Free entry. The GetYourGuide tour — Belgrade — offers a guided visit; book in advance.\n\n**Practical tips:** April to October — the park is lively and the river views are at their best at sunset.\n\n**Combine with:** [Golubac Fortress](/castles/serbia/golubac-fortress), [Smederevo Fortress](/castles/serbia/smederevo-fortress).",
+  "description": "Late in the day, people drift along Knez Mihailova Street, cross the park and stop at a low stone wall. Below them the Sava slides into the Danube, the light turns orange over the flat land beyond, and someone is usually playing music. You are standing on a rampart, but it feels like the city's balcony.\n\nThe view explains the fortress. Whoever held this ridge controlled two rivers and the road between Central Europe and the Balkans, so Romans, Byzantines, Hungarians, Serbs, Ottomans and Austrians all fought for it and rebuilt it to suit themselves. Little is left of the medieval castle. The brick gates, broad ditches and angled bastions around you belong mostly to the 18th century, when Austrian and Ottoman engineers were preparing for cannon fire.\n\nA good route starts at the Stambol Gate and passes the tanks and guns lined up outside the Military Museum. Go under the Clock Tower into the Upper Town, a wide lawn where the castle once stood. Here you find the Roman Well, the entrance to a Cold War bunker and the Victor, the bronze figure on a tall column that has become the symbol of Belgrade. From the terrace beside him you look straight down on the meeting of the rivers.\n\nThen go downhill, which many visitors skip. Behind the walls on the north-east side stands the small Ružica Church, a former gunpowder store covered in ivy. Further down, in the Lower Town, are the Big Gunpowder Magazine, cut into the rock and filled with Roman tombstones and altars, and the Nebojša Tower, a cannon tower by the water that later served as a prison.\n\nYou can walk in at any hour without a ticket, and an hour is enough for the ramparts and the view. Give it half a day if you want to go underground, see the museum and reach the river. The paid sites close on Mondays, so choose another day if they matter to you, and leave the terrace for last.",
+  "history": "Celtic settlers reached this stretch of the Danube around 279 BC, but the ridge itself became a stronghold under Rome. A first military camp was probably set up here in the early years of the 1st century AD, and by the early 2nd century Singidunum was the base of the Fourth Flavian Legion. After the invasions that broke the frontier, Emperor Justinian had the walls rebuilt shortly before 535. The Slavic name Belgrade first appears in a letter from Pope John VIII dated 16 April 878.\n\nThe city's first great moment as a Serbian capital came by way of a defeat. In 1402 Stefan Lazarević fought at the Battle of Angora, received the title of despot from the Byzantine emperor, and was given charge of Belgrade by the Hungarian king Sigismund. He found it ruined and neglected. By 1404 it was his capital, with new walls and a castle that held his court, a library and a treasury. When he died in 1427, the city went back to Hungary.\n\nIt now stood in the path of the Ottoman advance. An attack failed in 1440, and so did the great campaign of Sultan Mehmed II in 1456, after fighting on the rivers and at the walls. The third siege succeeded: Suleiman the Magnificent took Belgrade in 1521.\n\nThe worst single blow fell in 1690. Austria had captured the city two years earlier and started a modern fortress, but the Ottomans returned, and a shell set off a gunpowder store. The explosion destroyed the despot's castle and, according to the fortress's own history, killed more than a thousand people. Austria came back in 1717 and built on a grand scale under Colonel Nicolas Doxat de Démoret. Then the Treaty of Belgrade, in 1739, handed everything to the Ottomans without a fight and obliged the Austrians to pull down their own new fortifications. The fortress took most of its present form during that century.\n\nSerbian rebels held it from 1807 to 1813, during the First Uprising. The lasting change came on 6 April 1867, when the Ottoman commander gave the keys of the city to Prince Mihailo Obrenović at Kalemegdan. Two years later the open ground in front of the walls began to be laid out as a park. The First World War badly damaged the ramparts and swept away the old buildings inside them. Since 1946 the fortress and the park have been protected together.",
+  "how_to_visit": "**Getting there:** The fortress stands at the end of Knez Mihailova, Belgrade's main pedestrian street, about 15 minutes on foot from Republic Square. City buses, trams and trolleybuses have been free for everyone since January 2025, so you do not need a ticket to get close. From Nikola Tesla Airport, the free bus 72 reaches Zeleni Venac in about 30 to 40 minutes, and from there it is a walk of about 15 minutes. If you only want the Nebojša Tower, go along the riverside instead: it stands at the bottom of the hill, on Bulevar Vojvode Bojovića.\n\n**Tickets:** The grounds, ramparts and viewpoints are free. The official website lists separate tickets for each site: RSD 120 for the Roman Well, RSD 100 for the bunker, RSD 200 each for the Big Gunpowder Magazine and the Nebojša Tower, and RSD 80 for the Clock Tower. One ticket for all five costs RSD 450, a little under €4, and does not have to be used in one day. The Military Museum charges RSD 350. On GetYourGuide, a guided walk through the old town and the fortress starts from €38 per person; its published route covers Kalemegdan and Ružica Church but does not mention the underground sites, so buy those tickets separately.\n\n**Practical tips:** The paid sites open from 11:00 to 19:00 between 15 April and 15 October, and from 10:00 to 17:00 the rest of the year, with the last entry half an hour before closing. They close on Mondays, and the Nebojša Tower on Tuesdays too. In the winter season, the Roman Well, the bunker, the gunpowder magazine and the casemates must be booked at least 24 hours ahead, for a minimum of three people. The Military Museum keeps its own hours: Tuesday to Sunday, 10:00 to 17:00. Wear shoes with a good grip, because the cobbles and ramps between the Upper and Lower Town are uneven and slippery after rain. The old walls have long drops and few railings, so keep children close. Bring a layer for the well and the bunker, and in summer carry water: there is little shade on the Upper Town.\n\n**Combine with:** [Smederevo Fortress](/castles/serbia/smederevo-fortress), about 40 km southeast in a straight line, where the Serbian capital moved after Belgrade returned to Hungary. [Golubac Fortress](/castles/serbia/golubac-fortress), about 100 km east, guards the entrance to the Iron Gates; a [day tour from Belgrade](/tours/serbia/belgrade-danube-fortresses-golubac-smederevo) visits both. [Petrovaradin Fortress](/castles/serbia/petrovaradin-fortress), about 65 km northwest, faces Novi Sad across the Danube.",
   "faqs": [
     {
       "question": "Is Belgrade Fortress free to enter?",
-      "answer": "Yes — Kalemegdan Park and the fortress grounds are free to enter at all times. There are charges for specific indoor attractions: the Military Museum (small fee), underground tours (ticketed through tour operators), and temporary exhibitions. The park itself, the walking paths, the terraces and the views over the two rivers are entirely free."
-    },
-    {
-      "question": "What is the Roman well and why is it famous?",
-      "answer": "The Roman well at Kalemegdan is actually an Austrian engineering feat built in the 1720s, not by the Romans — the name is simply colloquial. It was drilled 60 metres into the rock to provide a water supply independent of a besieged city above. The well became famous when Alfred Hitchcock visited Belgrade in the 1960s and reportedly declared it his favourite spot in the city, entranced by the perfect circle of light at the bottom. The story has made it one of Belgrade's most-photographed sites."
+      "answer": "Yes. The fortress and Kalemegdan Park are open day and night, and you can walk the ramparts, visit the terrace and see the Victor monument without paying. Only the interiors have tickets: the Roman Well, the bunker, the Clock Tower, the Big Gunpowder Magazine, the Nebojša Tower, the casemates and the Military Museum. Each one costs a few euros or less, and you can choose only the ones that interest you."
     },
     {
       "question": "How much are Belgrade Fortress tickets?",
-      "answer": "Entry to Belgrade Fortress and its grounds is free. The GetYourGuide Guided City Tour and Kalemegdan Fortress Visit starts from €38 per person; for charges at individual attractions, check the official Belgrade Fortress website."
+      "answer": "There is no general ticket, because the grounds are free. The official website lists a combined ticket for five sites at RSD 450, or RSD 350 for students and seniors, which is under €4. The Military Museum is separate. A guided walk through the old town and the fortress on GetYourGuide starts from €38 per person, and what you pay for there is the guide."
     },
     {
       "question": "Do you need to book Belgrade Fortress tickets in advance?",
-      "answer": "No booking is needed to enter the fortress, because entry is free. Guided visits, including the underground tour, can be reserved in advance through GetYourGuide, and the official Belgrade Fortress website lists current opening hours."
+      "answer": "Not to enter the fortress, and not for the Nebojša Tower at any time of year. For the Roman Well, the bunker, the gunpowder magazine and the casemates it depends on the season. From 15 April to 15 October you can simply turn up; in winter you have to give at least 24 hours' notice, and the minimum is three people. A guided tour is best reserved a few days ahead in summer."
+    },
+    {
+      "question": "How long do you need at Belgrade Fortress?",
+      "answer": "Allow one to two hours for the Upper Town, the ramparts and the river view. Add another hour or two if you want to go down the Roman Well, see the bunker and walk to the Lower Town for the gunpowder magazine and the Nebojša Tower. With the Military Museum as well, it fills half a day. If you have only an hour, go shortly before sunset."
+    },
+    {
+      "question": "Is the Roman Well really Roman?",
+      "answer": "No. A document in the war archives in Vienna records that it was finished in 1731, when Austria held the fortress. People in Belgrade began calling it Roman in the 19th century, because it looked ancient and mysterious. Excavations just before the Second World War showed that it was not connected to the Sava, as people used to believe. It is one of the most unusual places to visit here, but the stairs are steep."
+    },
+    {
+      "question": "Is Belgrade Fortress the same as Kalemegdan?",
+      "answer": "Almost. Kalemegdan is the park laid out from 1869 on the open field in front of the walls, and Belgrade Fortress is the walled area behind it, divided into the Upper Town and the Lower Town. The two run into each other without a fence, and local people use the name Kalemegdan for the whole place. If you ask for directions, either name will get you there."
+    },
+    {
+      "question": "Is Belgrade Fortress wheelchair accessible?",
+      "answer": "In part. The main paths through Kalemegdan Park and much of the Upper Town are broad and fairly level, so the river view is within reach, although some stretches are cobbled. The Roman Well and the bunker are reached by stairs and are not suitable for wheelchairs. The way down to the Lower Town is steep, so it is easier to approach the Nebojša Tower from the riverside road."
     }
   ],
   "hero_image": {
     "url": "/images/castles/belgrade-fortress.webp",
-    "alt": "Belgrade Fortress at sunset with the confluence of the Sava and Danube rivers visible from the upper terrace",
-    "credit": "Unsplash",
-    "width": 1600,
-    "height": 900
+    "alt": "Brick ramparts, a small watchtower and gardens at Belgrade Fortress, with the river beyond, on a clear autumn day",
+    "credit": "BrankaVV / Wikimedia Commons, CC BY-SA 4.0",
+    "width": 1000,
+    "height": 750
   },
   "gallery": [],
   "og_image": "/images/castles/belgrade-fortress.webp",
   "instagram_tag": "#kalemegdan",
   "meta_title": "Belgrade Fortress Tickets, Tours & Opening Hours",
-  "meta_description": "Belgrade Fortress tickets: entry to Kalemegdan is free; guided city visits start from €38 per person. Roman well, Cold War bunkers and river views at sunset.",
+  "meta_description": "Belgrade Fortress tickets, hours and tips: Kalemegdan is free to enter, guided walks start from €38. What to see, from the Roman Well to Nebojša Tower.",
   "tags": [
     "roman",
     "byzantine",
@@ -86,7 +101,7 @@
     "balkans",
     "sunset-views"
   ],
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-29",
   "routes": [],
   "nearby_castles": [
     "golubac-fortress",
@@ -106,7 +121,7 @@
       "duration": "1.5 - 4 hours",
       "price_from": 38,
       "rating": 4.9,
-      "reviews": 89,
+      "reviews": 102,
       "is_top_pick": true,
       "booking_url_override": "https://www.getyourguide.com/belgrade-l1688/belgrade-must-see-introduction-city-tour-t465369/?partner_id=XDLEZT9&utm_medium=online_publisher",
       "covers_castles": [
@@ -116,5 +131,5 @@
     }
   ],
   "gyg_direct_link_override": true,
-  "tickets_text": "Entry to Belgrade Fortress and its grounds is free, so you do not need a ticket just to walk in. The GetYourGuide Guided City Tour and Kalemegdan Fortress Visit is a guided tour priced from €38 per person, lasting between 1.5 and 4 hours. For current opening hours and paid attractions, check the [official Belgrade Fortress website](https://www.beogradskatvrdjava.co.rs/?lang=en)."
+  "tickets_text": "Entry to Belgrade Fortress and its grounds is free, so you do not need a ticket just to walk in. The Roman Well, the bunker, the towers and the Military Museum charge small separate fees. The GetYourGuide Guided City Tour and Kalemegdan Fortress Visit is a guided walk priced from €38 per person, lasting between 1.5 and 4 hours. For current prices and opening hours, check the [official Belgrade Fortress website](https://www.beogradskatvrdjava.co.rs/?lang=en)."
 }
