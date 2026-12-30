@@ -127,7 +127,7 @@ export interface Castle {
     url?: string;
     booking_url_override?: string; // When present, used as the booking button href instead of the search-URL generator. Per-castle exception only.
     title: string;
-    type: 'day_trip' | 'guided_tour' | 'skip_the_line' | 'multi_day' | 'entry_ticket' | 'boat_tour' | 'entrance_ticket';
+    type: 'day_trip' | 'guided_tour' | 'skip_the_line' | 'multi_day' | 'entry_ticket' | 'boat_tour' | 'entrance_ticket' | 'audio_tour';
     duration: string;
     price_from: number;
     rating: number | null;

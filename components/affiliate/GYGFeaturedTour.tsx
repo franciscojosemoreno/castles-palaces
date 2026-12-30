@@ -7,6 +7,7 @@ type FeaturedTour = NonNullable<Castle['gyg_featured_tours']>[number];
 const typeLabels: Partial<Record<FeaturedTour['type'], string>> = {
   day_trip: 'Day trip',
   guided_tour: 'Guided tour',
+  audio_tour: 'Audio tour',
   skip_the_line: 'Skip the line',
   multi_day: 'Multi-day',
   entry_ticket: 'Entry ticket',
