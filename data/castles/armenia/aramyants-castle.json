@@ -67,7 +67,9 @@
   ],
   "last_updated": "2026-10-11",
   "routes": [],
-  "nearby_castles": [],
+  "nearby_castles": [
+    "amberd-fortress"
+  ],
   "gyg_location_id": "1406",
   "gyg_search_query": "Aramyants Castle Akhtala Armenia tour",
   "gyg_widget_type": "activities",

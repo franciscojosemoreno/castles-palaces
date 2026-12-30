@@ -86,7 +86,13 @@
   "meta_description": "Palazzo Parisio in Naxxar, Malta: open Tuesday to Sunday, closed Mondays, tickets from €15, what to see in the palace and gardens and how to get there.",
   "tags": ["malta", "naxxar", "belle-epoque", "palace", "baroque-garden", "aristocratic", "formal-garden"],
   "last_updated": "2026-11-08",
-  "nearby_castles": ["mdina", "palazzo-falson", "grand-masters-palace", "casa-rocca-piccola"],
+  "nearby_castles": [
+    "san-anton-palace",
+    "palazzo-falson",
+    "mdina",
+    "grand-masters-palace",
+    "casa-rocca-piccola"
+  ],
   "gyg_location_id": "175667",
   "gyg_search_query": "Palazzo Parisio Malta tickets garden palace Naxxar",
   "gyg_widget_type": "activities",

@@ -788,8 +788,8 @@
   {
     "slug": "armenia",
     "name": "Armenia",
-    "description": "A landlocked country in the Caucasus, Armenia's heritage sites span medieval monasteries and 19th-century mansions alike. Haghpat and Sanahin, two 10th-century monasteries in the north, form a UNESCO World Heritage Site, while Akhtala Monastery nearby is known for its surviving medieval frescoes. In the same Lori Province region, Aramyants Castle — a European-style mansion built for the industrialist and philanthropist Mikael Aramyants — now operates as a historical museum.",
-    "seo_description_override": "Explore Armenia's heritage sites — the UNESCO monasteries of Haghpat and Sanahin, Akhtala Monastery's frescoes, and Aramyants Castle.",
+    "description": "A landlocked country in the Caucasus, Armenia's heritage sites span medieval monasteries and 19th-century mansions alike. Haghpat and Sanahin, two 10th-century monasteries in the north, form a UNESCO World Heritage Site, while Akhtala Monastery nearby is known for its surviving medieval frescoes. In the same Lori Province region, Aramyants Castle — a European-style mansion built for the industrialist and philanthropist Mikael Aramyants — now operates as a historical museum. On the southern slope of Mount Aragats, the medieval fortress of Amberd stands on a ridge between two gorges, with a church founded in 1026.",
+    "seo_description_override": "Explore Armenia's heritage sites — Amberd Fortress on Mount Aragats, Aramyants Castle, and the monasteries of Haghpat, Sanahin and Akhtala.",
     "hero_image": {
       "url": "/images/countries/armenia.webp",
       "alt": "Aramyants Castle near Akhtala in Armenia's Lori Province — a European-style mansion now used as a historical museum",
@@ -797,6 +797,7 @@
       "height": 800
     },
     "highlights": [
+      "amberd-fortress",
       "aramyants-castle"
     ],
     "thumbnail_image": {
