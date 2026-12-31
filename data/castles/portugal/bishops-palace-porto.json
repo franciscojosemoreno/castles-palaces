@@ -11,11 +11,12 @@
   "region": "Norte",
   "nearest_city": "Porto",
   "address": "Terreiro da Sé, 4050-573 Porto, Portugal",
-  "lat": 41.1436,
-  "lng": -8.611,
+  "lat": 41.142,
+  "lng": -8.6115,
   "unesco": false,
-  "built_label": "1770s to 1871",
-  "architectural_style": "A late-18th-century episcopal palace beside Porto Cathedral, essentially the work of Bishop D. Frei João Rafael de Mendonça (1771–1793), with a monumental neoclassical staircase; the façade is often associated with the influence of Nicolau Nasoni, and a late-Romanesque window of the 13th century survives to the right of the main door; badly damaged in the Siege of Porto, it was rebuilt from 1868 and completed in 1871",
+  "built_label": "Begun in the 1770s; completed in 1871",
+  "architectural_style": "Late Baroque palace with a neoclassical staircase",
+  "hours_short": "Daily from 09:00, closed at lunch",
   "opening_hours": {
     "monday": "09:00–13:00/13:30 and 14:00–17:30/18:00, closed at lunch",
     "tuesday": "09:00–13:00/13:30 and 14:00–17:30/18:00, closed at lunch",
@@ -24,60 +25,62 @@
     "friday": "09:00–13:00/13:30 and 14:00–17:30/18:00, closed at lunch",
     "saturday": "09:00–13:00/13:30 and 14:00–17:30/18:00, closed at lunch",
     "sunday": "09:00–13:00/13:30 and 14:00–17:30/18:00, closed at lunch",
-    "seasonal_note": "Open every day, Monday to Sunday, with a break at midday. Winter: 09:00–13:30 and 14:00–17:30, last entries at 13:00 and 17:00. Summer: 09:00–13:00 and 14:00–18:00, last entries at 12:30 and 17:30. Check current times with the Diocese of Porto before you go."
+    "seasonal_note": "Winter: 09:00–13:30 and 14:00–17:30. Summer: 09:00–13:00 and 14:00–18:00. Last entry 30 minutes before each closing time. Closed 1 January, Easter Sunday and 25 December, and from 13:00 on 24 and 31 December."
   },
   "price_adult": null,
   "booking_required": false,
-  "official_tickets_url": null,
+  "official_tickets_url": "https://www.diocese-porto.pt/pt/visitas-pa%C3%A7o-episcopal/",
   "visit_duration": "45 minutes to 1 hour",
-  "best_season": "Year-round",
-  "accessibility": "The palace involves stairs and corridors typical of a Baroque building. Contact in advance for detailed accessibility information.",
+  "best_season": "All year, early or late in the day",
+  "accessibility": "Not wheelchair accessible: the visit starts with the main staircase.",
   "booking_advance_days": 0,
-  "tagline": "18th-century palace of the Bishops of Porto beside the Cathedral, now a museum with views over the Douro",
+  "summary": "The Bishop's Palace of Porto (Paço Episcopal do Porto) is an 18th-century palace beside the cathedral, above the Douro in the old centre of Porto, Portugal. The Bishop of Porto still lives here, but the main staircase and state rooms have been open as a museum since 2016. The Diocese lists visits every day, with a break at midday.",
+  "tagline": "The bishop's palace that spent forty years as Porto's town hall, with a painted granite staircase above the Douro",
   "highlights": [
-    "The monumental neoclassical staircase — with mural painting and flowers carved in granite",
-    "Palatial salons with portraits of the Bishops of Porto, including works by Henrique Medina and Júlio Resende",
-    "The recreated dining room of the 3rd Viscounts of São João da Pesqueira, with the “Baixela Manuelina” silver service designed by Rafael Bordalo Pinheiro and made by Reis & Filhos",
-    "Views over the Douro at the end of the visit; the Terreiro da Sé in front of the Cathedral and palace can be visited freely",
-    "A long episcopal site — there has been a bishop's residence beside the Cathedral since at least Bishop D. Hugo (1112/1114–1136), and a late-Romanesque window of the 13th century survives to the right of the main door"
+    "The monumental staircase — the reason most people come: a neoclassical stair where flowers and garlands carved in granite run into painted walls, so that it is hard to see where the stone ends; stop on the landing and look up.",
+    "The Throne Room — also called the Red Room, for its red walls and carpet; the bishops of Porto were officially installed here, and it is the clearest reminder that this was a seat of power as well as a home.",
+    "The Green Room and the Hall of Mirrors — one was used for the bishop's audiences and the other to receive important guests; walk through them slowly to understand how a visitor was made to wait and be impressed.",
+    "The portraits of the bishops — many of the city's bishops look down from the walls, with works by the 20th-century painters Henrique Medina and Júlio Resende; they turn the visit into a short history of the Church in Porto.",
+    "The Viscounts' dining room — a recreated room with the Baixela Manuelina, a silver table service designed by Rafael Bordalo Pinheiro, better known in Portugal for his ceramics and cartoons, and made by Reis & Filhos.",
+    "The 13th-century window — a narrow late-Romanesque opening to the right of the main door, left over from the medieval residence; it is easy to miss, so look for it before you go in."
   ],
-  "description": "The Bishop's Palace of Porto, also called the Episcopal Palace (Paço Episcopal do Porto), stands beside Porto Cathedral (Sé) on the Terreiro da Sé, in the historic centre of the city. The present palace is essentially the work of Bishop D. Frei João Rafael de Mendonça (1771–1793), and its façade is often associated with the influence of Nicolau Nasoni. There has been a bishop's residence beside the Cathedral since at least Bishop D. Hugo (1112/1114–1136), and a late-Romanesque window of the 13th century survives to the right of the main door.\n\nInside, the visit takes in the monumental neoclassical staircase, with mural painting and flowers carved in granite; palatial salons hung with portraits of the Bishops of Porto, including works by Henrique Medina and Júlio Resende; and the recreated dining room of the 3rd Viscounts of São João da Pesqueira, with the “Baixela Manuelina” silver service designed by Rafael Bordalo Pinheiro and made by Reis & Filhos. The visit ends with views over the Douro.\n\nToday the palace is the official residence of the bishops and the administrative seat of the diocese, and since 2016 it has had a museum space. It is open every day with a break at midday, and the visit takes 45 minutes to 1 hour. The Terreiro da Sé in front of the Cathedral and palace can be visited freely and looks south over the Ribeira rooftops to the Douro.",
-  "history": "There has been an episcopal residence beside Porto Cathedral since at least Bishop D. Hugo (1112/1114–1136), and a late-Romanesque window of the 13th century survives to the right of the main door of the present building. The present palace is essentially the work of Bishop D. Frei João Rafael de Mendonça (1771–1793); its façade is often associated with the influence of Nicolau Nasoni.\n\nThe works were interrupted by the French occupation of 1809 and by the civil war. The Siege of Porto (1832–1833) badly damaged the building, which was rebuilt from 1868 and completed in 1871.\n\nThe palace has been a National Monument since 1910, and between 1916 and 1957 it was the seat of Porto's city council. Today it is the official residence of the bishops and the administrative seat of the diocese, and since 2016 it has had a museum space.",
-  "how_to_visit": "**Getting there:** The Bishop's Palace is on the Terreiro da Sé, directly beside Porto Cathedral, in the historic Sé neighbourhood. It is a 10-minute walk uphill from São Bento railway station, well served by the Porto Metro (São Bento stop, lines A/B/C/E/F) and the city's historic tram network. No parking at the site; Porto's historic centre is best explored on foot.\n\n**Tickets:** Tickets are sold at the entrance; admission is a few euros, and older listings show around €5. Ask at the desk about the combined ticket with the Cathedral. You can also book a guided tour of about 1 hour online through the GetYourGuide link on this page, from €15, with instant confirmation.\n\n**The view from the Terreiro da Sé:** The terrace in front of the cathedral and palace can be visited freely, and looks south over the Ribeira rooftops to the Douro and across to the port wine lodges of Vila Nova de Gaia.\n\n**Practical tips:** Allow 45 minutes to 1 hour for the visit. The palace is open every day with a break at midday; see the opening hours in the FAQ below.\n\n**Combine with:** [Palácio da Bolsa](/castles/portugal/palacio-da-bolsa), about 400 m to the west; Porto Cathedral, which adjoins the palace; the Ribeira district, reached by the steep lanes from the cathedral hill down to the riverfront; and the Dom Luís I Bridge, with the port wine lodges of Vila Nova de Gaia on the opposite bank.",
+  "description": "Most people come up the hill for the cathedral, take a photograph of the view and leave. The long white building on the south side of the square, with its rows of granite windows, looks like offices. Go through the door, and a staircase opens in front of you: grey stone, painted walls, light falling from above. It is one of those rooms that make people stop talking.\n\nThis is the house of the bishops of Porto. For centuries they were among the most powerful people in the city, and in the 1770s one of them decided that his old residence was no longer worthy of the position. The new palace was planned on a scale that Porto had not seen before. Wars stopped the work, a siege damaged it and a revolution took it away from the Church, but the bishops came back, and one still lives in the private part of the building.\n\nThe visit covers the grandest rooms. After the staircase you pass through a series of halls with period furniture and portraits of the bishops, among them the Hall of Mirrors, the chapel, the Green Room and the red Throne Room. Another room recreates the dining room of a noble couple who left their collection to the diocese, with a famous silver service on the table. The route ends with a view over the roofs of the old town and the river Douro.\n\nIt is a small museum, and 45 minutes to an hour is enough. That makes it easy to combine with the cathedral next door, whose cloister is covered with blue tiles. Come early in the morning or in the last hour of the afternoon, and keep in mind that the palace closes for lunch. Before or after, spend a few minutes on the Terreiro da Sé, the square outside, which is free and has one of the easiest viewpoints in the centre.",
+  "history": "The bishops of Porto have lived beside their cathedral for about nine hundred years. A residence already stood here in the time of Bishop Hugo, who restored the diocese in the early 12th century, and his successors kept adding to it. By the 18th century it was a complex that had grown piece by piece. In 1734 the Italian painter and architect Nicolau Nasoni, the great name of Baroque Porto, drew up a project for it. For a long time the palace was considered his work, but the surviving documents do not prove that his design was the one that was built.\n\nThe decisive figure came later. João Rafael de Mendonça, bishop from 1771 to 1793, had the old residence pulled down and ordered a new one. Its size and decoration gave Porto a true palace for the first time. He did not live to see it finished.\n\nThen history got in the way. French troops occupied the city in 1809, during the Peninsular War. The liberal revolution of 1820 was followed by civil war, and in 1832 and 1833 Porto suffered a long siege. Work stopped, and the unfinished palace was badly damaged in the fighting. Rebuilding began only in 1868. It was completed in 1871, a century after Mendonça had become bishop.\n\nThe Church did not enjoy it for long. Portugal became a republic in October 1910, and the palace was nationalised. It was already a protected monument, listed in June of the same year. The city council needed a home, because its old building was being cleared to make way for a new avenue, and on 3 February 1916 it moved into the bishop's rooms. The arrangement was meant to be temporary, but it lasted until 24 June 1957, when the new city hall on the Avenida dos Aliados was finally ready.\n\nThe bishops returned, and the diocesan offices came with them. In August 2016, under Bishop António Francisco dos Santos, the state rooms were opened to the public, and more rooms were added in 2020, together with the collection of the Viscounts of São João da Pesqueira.",
+  "how_to_visit": "**Getting there:** The palace is on the Terreiro da Sé, beside Porto Cathedral. From São Bento station, which has trains and the metro (line D), it is a walk of about ten minutes uphill. If you come from the river, the lanes and steps of the Sé quarter bring you up from the Ribeira; they are steep, but short. You can also walk straight across from Vila Nova de Gaia on the upper deck of the Dom Luís I Bridge. From the airport, take the metro and change at Trindade. Do not bring a car into this part of the city.\n\n**Tickets:** You buy your ticket at the entrance. The diocese does not publish the price on its website; Porto's cultural listings give €5 for visitors over 10, with a discount for holders of the Porto Card. The cathedral cloister has a separate ticket, so ask at the desk if a combined one is on sale. The guided tour on GetYourGuide starts from €19 per person and lasts about an hour: 15 minutes on the cathedral square and 45 minutes inside, with the entrance ticket included. It costs more than going in alone, and what you pay for is a guide in English, Portuguese, Spanish, Ukrainian or Russian.\n\n**Practical tips:** The official timetable is every day from 09:00 to 13:30 and 14:00 to 17:30 in winter, and from 09:00 to 13:00 and 14:00 to 18:00 in summer. Last entry is half an hour before each closing time. The palace closes on 1 January, Easter Sunday and 25 December, and at 13:00 on 24 and 31 December. Some guides say that it is shut on Sundays or Wednesdays, so if you are coming on one of those days, call first (+351 223 392 330). At busy times you may be asked to join a group. Photography is allowed without flash. The visit starts with the main staircase and the palace is not wheelchair accessible. Wear shoes with a good grip, because the streets around the cathedral are steep and cobbled.\n\n**Combine with:** [Palácio da Bolsa](/castles/portugal/palacio-da-bolsa), about 350 metres west in a straight line and downhill, is the 19th-century palace of Porto's merchants, with its Arab Hall. [Guimarães Castle](/castles/portugal/guimaraes-castle), about 43 km northeast, and the neighbouring [Palace of the Dukes of Braganza](/castles/portugal/palace-of-the-dukes-of-braganza) make a good day trip by train from São Bento.",
   "faqs": [
     {
       "question": "What are the Bishop's Palace Porto opening hours?",
-      "answer": "The palace is open every day, Monday to Sunday, with a break at midday, according to the Diocese of Porto's website. In winter it opens 09:00–13:30 and 14:00–17:30, with last entries at 13:00 and 17:00. In summer it opens 09:00–13:00 and 14:00–18:00, with last entries at 12:30 and 17:30. Allow 45 minutes to 1 hour for the visit."
+      "answer": "The palace opens every day with a break for lunch, according to the Diocese of Porto. In winter the hours are 09:00 to 13:30 and 14:00 to 17:30; in summer, 09:00 to 13:00 and 14:00 to 18:00. The last entry is 30 minutes before each closing time. It is closed on 1 January, Easter Sunday and 25 December, and only opens in the morning on 24 and 31 December."
     },
     {
       "question": "How much are Bishop's Palace Porto tickets?",
-      "answer": "Tickets are sold at the entrance; admission is a few euros, and older listings show around €5. Ask at the desk about the combined ticket with the Cathedral. You can also book a guided tour of about 1 hour online through the GetYourGuide link on this page, from €15, with instant confirmation."
+      "answer": "A ticket at the door costs about €5, and children up to 10 go in free, according to Porto's cultural listings; the diocese does not show prices on its website, so take this as a guide. A guided tour on GetYourGuide starts from €19 per person and includes the entrance ticket. Entry to the cathedral cloister is paid separately."
     },
     {
-      "question": "Is the Episcopal Palace the same as the Bishop's Palace in Porto?",
-      "answer": "Yes. The Bishop's Palace of Porto is also called the Episcopal Palace, and in Portuguese it is the Paço Episcopal do Porto. It stands beside Porto Cathedral on the Terreiro da Sé."
+      "question": "Is the Bishop's Palace in Porto worth visiting?",
+      "answer": "Yes, if you like historic interiors and have an hour to spare. The staircase alone justifies the price of the ticket, and there are usually fewer people than at Livraria Lello or the Clérigos Tower. If you have time for only one palace interior in Porto, the Palácio da Bolsa is the better-known choice; the Bishop's Palace is quicker, cheaper and right beside the cathedral."
     },
     {
-      "question": "What can you see inside the Bishop's Palace?",
-      "answer": "The monumental neoclassical staircase, with mural painting and flowers carved in granite; palatial salons with portraits of the Bishops of Porto, including works by Henrique Medina and Júlio Resende; the recreated dining room of the 3rd Viscounts of São João da Pesqueira, with the “Baixela Manuelina” silver service; and views over the Douro at the end of the visit."
+      "question": "Is the Episcopal Palace the same as the Bishop's Palace?",
+      "answer": "Yes. In Portuguese it is the Paço Episcopal do Porto, which is translated as either Episcopal Palace or Bishop's Palace, and you will see both names on maps and tickets. It should not be confused with the cathedral, which is the older, fortress-like church next to it. They stand on the same square, the Terreiro da Sé, but they have separate entrances."
     },
     {
-      "question": "Can you combine the Bishop's Palace with Porto Cathedral?",
-      "answer": "Yes. The palace adjoins Porto Cathedral on the Terreiro da Sé, so the two are easy to visit together. Ask at the desk about the combined ticket with the Cathedral."
+      "question": "Did Nicolau Nasoni design the Bishop's Palace?",
+      "answer": "Probably not on his own, although many guidebooks say so. Nasoni drew a project in 1734, and his influence is often seen in the façade. The present building, however, was started under Bishop João Rafael de Mendonça, who took office in 1771, when Nasoni was at the very end of his life. Portugal's heritage service says that the documents do not allow the work to be attributed to him with certainty."
     }
   ],
   "hero_image": {
     "url": "/images/castles/bishops-palace-porto.webp",
-    "alt": "The Bishop's Palace of Porto beside the Sé Cathedral, rising above the historic Ribeira district with the Douro River visible below",
-    "credit": "Castles & Palaces",
-    "width": 1600,
-    "height": 900
+    "alt": "The Bishop's Palace of Porto (Paço Episcopal do Porto), a large white building with rows of granite windows, above the houses of the old town",
+    "credit": "Krzysztof Golik / Wikimedia Commons, CC BY-SA 4.0",
+    "width": 1000,
+    "height": 750
   },
   "gallery": [],
   "og_image": "/images/castles/bishops-palace-porto.webp",
   "instagram_tag": "#pacoepiscopalporto",
-  "meta_title": "Bishop's Palace Porto (Paço Episcopal): Tickets & Opening Hours",
-  "meta_description": "Bishop's Palace of Porto (Episcopal Palace, Paço Episcopal) beside the Cathedral: opening hours, tickets, guided tours and what you see inside.",
+  "meta_title": "Bishop's Palace Porto: Tickets & Hours",
+  "meta_description": "Bishop's Palace Porto (Paço Episcopal): opening hours, ticket prices and guided tours from €19. What to see inside, from the staircase to the Throne Room.",
   "tags": [
     "baroque",
     "episcopal",
@@ -87,9 +90,14 @@
     "viewpoint",
     "religious"
   ],
-  "last_updated": "2026-11-08",
+  "last_updated": "2026-12-31",
   "routes": [],
-  "nearby_castles": [],
+  "nearby_castles": [
+    "palacio-da-bolsa",
+    "faria-castle",
+    "palace-of-the-dukes-of-braganza",
+    "guimaraes-castle"
+  ],
   "gyg_location_id": "151",
   "gyg_search_query": "Bishop's Palace Porto guided tour",
   "gyg_widget_type": "activities",
@@ -100,14 +108,15 @@
       "title": "Porto Bishop's Palace Guided Tour",
       "type": "guided_tour",
       "duration": "1 hour",
-      "price_from": 15,
-      "rating": 4.2,
-      "reviews": 16,
+      "price_from": 19,
+      "rating": 4.5,
+      "reviews": 21,
       "is_top_pick": false,
       "booking_url_override": "https://www.getyourguide.com/porto-l151/porto-bishop-s-palace-guided-tour-t906514/?partner_id=XDLEZT9&utm_medium=online_publisher",
       "covers_castles": [
         "bishops-palace-porto"
-      ]
+      ],
+      "pricing_unit": "person"
     }
   ],
   "gyg_direct_link_override": true
