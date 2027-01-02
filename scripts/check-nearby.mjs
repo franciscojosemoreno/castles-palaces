@@ -2,37 +2,38 @@
 //
 //   node scripts/check-nearby.mjs
 //
-// A castle page has two blocks that come from its JSON:
-//   - "Nearby Castles"  = `nearby_castles` (manual list), shown closest first with the distance.
+// A castle page has two blocks that use its JSON:
+//   - "Nearby Castles": worked out for the whole site by lib/nearby.js. The manual `nearby_castles` list is a
+//     preference, not the full list: its castles are kept, the nearest castle is always added, and the block is
+//     filled up to 4 by distance. It can be empty.
 //   - "More castles in <country>" = `more_castles_in_country` (max 4), same-country castles that are too
-//     far to be nearby but are worth linking between important pages.
-// Rules (150 km is MAX_NEARBY_DISTANCE_KM in lib/castles.ts):
+//     far to be nearby but are worth linking between important pages. The page leaves out the ones already in
+//     its Nearby Castles block (a remote castle's 2 nearest), and shows no block when none is left.
+// Rules (150 and 500 km are MAX_NEARBY_DISTANCE_KM and NEARBY_HIDE_BEYOND_KM in lib/nearby.js):
 //   1. Every id must be a published castle (no ghost ids, no self reference, no duplicates, the two
 //      lists do not overlap).
-//   2. A `nearby_castles` entry must be within 150 km. The only exception is the fallback for a remote
-//      castle: at most 2 entries when no published castle at all lies within 150 km but the nearest one
-//      is within 500 km. If even the nearest castle is farther than 500 km (Angra do Heroísmo, in the
-//      Azores) there is no Nearby block: `nearby_castles` stays empty and `more_castles_in_country`
-//      holds the 4 nearest castles of the same country (lib/castles.ts, NEARBY_HIDE_BEYOND_KM).
+//   2. A `nearby_castles` entry must be within 150 km. The only exception is a remote castle: at most 2
+//      entries when no published castle at all lies within 150 km but the nearest one is within 500 km
+//      (the page ignores the list there and shows the 2 nearest). If even the nearest castle is farther
+//      than 500 km (Angra do Heroísmo, in the Azores) there is no Nearby block: `nearby_castles` stays
+//      empty and `more_castles_in_country` holds the 4 nearest castles of the same country.
 //   3. `more_castles_in_country` has at most 4 entries, all in the same country folder and all farther
 //      than 150 km (a closer one belongs in `nearby_castles`).
-// A castle with no `nearby_castles` list gets its Nearby block from the coordinates at render time
-// (same 150 km cap and 2-nearest fallback), so there is nothing to check for it.
+//   4. Every published castle has at least one link from another castle page: Nearby Castles, Stay in a
+//      castle nearby, More castles in <country>, or a /castles/<country>/<id> link in its text. The Nearby
+//      blocks take in castles nobody links to, so this only fails for a castle too isolated for that: add
+//      it to the `more_castles_in_country` of a castle of its country.
 import fs from 'node:fs';
 import path from 'node:path';
+import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const castlesDir = path.join(root, 'data/castles');
-const MAX_KM = 150;
-const HIDE_BEYOND_KM = 500;
-
-function hav(a, b, c, d) {
-  const R = 6371;
-  const p = Math.PI / 180;
-  const x = Math.sin(((c - a) * p) / 2) ** 2 + Math.cos(a * p) * Math.cos(c * p) * Math.sin(((d - b) * p) / 2) ** 2;
-  return 2 * R * Math.atan2(Math.sqrt(x), Math.sqrt(1 - x));
-}
+const {
+  MAX_NEARBY_DISTANCE_KM: MAX_KM, NEARBY_HIDE_BEYOND_KM: HIDE_BEYOND_KM, MORE_IN_COUNTRY_LIMIT,
+  haversineDistanceKm, buildNearbyMap, findOrphans,
+} = createRequire(import.meta.url)('../lib/nearby.js');
 
 const castles = new Map();
 for (const folder of fs.readdirSync(castlesDir)) {
@@ -44,7 +45,7 @@ for (const folder of fs.readdirSync(castlesDir)) {
   }
 }
 const published = [...castles.values()].filter((c) => c.status === 'published');
-const km = (a, b) => hav(a.lat, a.lng, b.lat, b.lng);
+const km = (a, b) => haversineDistanceKm(a.lat, a.lng, b.lat, b.lng);
 
 const problems = [];
 let checked = 0;
@@ -90,12 +91,17 @@ for (const c of published) {
   }
 
   // 3. more_castles_in_country
-  if (more.length > 4) problems.push(`${where}: more_castles_in_country has ${more.length} entries (max 4)`);
+  if (more.length > MORE_IN_COUNTRY_LIMIT) problems.push(`${where}: more_castles_in_country has ${more.length} entries (max ${MORE_IN_COUNTRY_LIMIT})`);
   for (const id of more.filter(known)) {
     const t = castles.get(id);
     if (t.folder !== c.folder) problems.push(`${where}: more_castles_in_country has "${id}", which is in ${t.folder} (must be ${c.folder})`);
     else if (km(c, t) <= MAX_KM) problems.push(`${where}: more_castles_in_country has "${id}" at only ${Math.round(km(c, t))} km; it belongs in nearby_castles`);
   }
+}
+
+// 4. no published castle without a link from another castle page
+for (const c of findOrphans(published, buildNearbyMap(published))) {
+  problems.push(`${c.folder}/${c.id}: no other castle page links to it and no neighbour within ${MAX_KM} km can take it in; add it to the more_castles_in_country of a castle in ${c.folder}`);
 }
 
 if (problems.length) {
@@ -104,4 +110,4 @@ if (problems.length) {
   console.error('Fix the lists in data/castles (see the header of scripts/check-nearby.mjs).');
   process.exit(1);
 }
-console.log(`check-nearby — OK (${checked} castles with a manual Nearby / More list: every id exists, nearby entries within ${MAX_KM} km)`);
+console.log(`check-nearby — OK (${checked} castles with a manual Nearby / More list: every id exists, manual nearby entries within ${MAX_KM} km; all ${published.length} castles have a link from another castle page)`);

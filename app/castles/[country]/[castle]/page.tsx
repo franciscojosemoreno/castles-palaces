@@ -78,12 +78,10 @@ export default async function CastlePage({ params }: PageProps) {
 
   if (!castle || castle.status !== 'published') notFound();
 
-  // "Stay in a castle nearby" comes first; a hotel listed there is taken out of "Nearby Castles" on the same page so it
-  // never shows twice (the hand-written nearby_castles lists in the data stay as they are). It is excluded before the
-  // list is cut to 4, so "Nearby Castles" fills up with the next castles.
+  // "Stay in a castle nearby" comes first; lib/nearby.js leaves the hotels listed there out of "Nearby Castles", so a
+  // castle never shows twice. The hand-written nearby_castles lists are a preference: the block completes them by distance.
   const nearbyHotels = getNearbyHotels(castle);
-  const nearbyHotelIds = new Set(nearbyHotels.map((h) => h.castle.id));
-  const nearby = getNearbyCastles(castle, 4, nearbyHotelIds);
+  const nearby = getNearbyCastles(castle);
   const sacredSites = getSacredSitesNearby(castle.country, castle.id);
   const moreInCountry = getMoreCastlesInCountry(castle);
   const sources = getCastleSources(castle.id);

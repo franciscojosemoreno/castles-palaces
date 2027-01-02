@@ -145,12 +145,16 @@ until it does. `scripts/lint-public-copy.mjs` fills the year the same way before
 ## check-nearby.mjs
 
 Fails the build when a castle's Nearby data is wrong. Every castle page has two blocks
-that come from its JSON:
+that use its JSON:
 
-- **Nearby Castles** = `nearby_castles` (manual list), shown closest first with the
-  distance. Only castles within **150 km** (`MAX_NEARBY_DISTANCE_KM` in `lib/castles.ts`).
+- **Nearby Castles**: worked out for the whole site by `lib/nearby.js` (tests: `npm run test:nearby`).
+  The manual `nearby_castles` list is a preference: its castles are kept, the nearest castle is
+  always added and the block is filled up to 4 with the closest castles within **150 km**
+  (`MAX_NEARBY_DISTANCE_KM`). A castle that no other page links to is added to its closest
+  neighbour's block (6 castles at most). `nearby_castles` can be empty.
 - **More castles in <country>** = `more_castles_in_country` (max 4): same-country castles
-  that are too far to be nearby but worth linking between important pages.
+  that are too far to be nearby but worth linking between important pages. The page leaves out
+  the ones already in its Nearby Castles block, and shows no block when none is left.
 
 ```sh
 npm run check:nearby
@@ -159,9 +163,11 @@ npm run check:nearby
 Failures it reports: an id that is not a published castle, a castle listing itself, an id
 twice (or in both lists), a `nearby_castles` entry farther than 150 km (the only exception
 is a remote castle with nothing within 150 km but something within 500 km: at most 2 entries; with nothing within 500 km, like Angra do Heroísmo, `nearby_castles` stays empty and `more_castles_in_country` holds the 4 nearest same-country castles), a
-`more_castles_in_country` entry in another country, within 150 km, or more than 4 entries.
-A castle with no `nearby_castles` gets its block from the coordinates at render time (same
-150 km cap, and its 2 nearest if nothing is within 150 km), so there is nothing to check.
+`more_castles_in_country` entry in another country, within 150 km, or more than 4 entries;
+and a published castle with no link from any other castle page (Nearby, Stay in a castle nearby,
+More castles in <country>, or a link in the text). That last one only happens to a castle too
+isolated for the Nearby block of a neighbour: add it to the `more_castles_in_country` of a castle
+of its country.
 
 ## check-text-distances.mjs
 

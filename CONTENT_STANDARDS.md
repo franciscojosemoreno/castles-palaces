@@ -128,7 +128,9 @@ Every `how_to_visit` field must use exactly these four bold subheadings, in this
 
 **Practical tips** — one or two genuinely useful things that visitors commonly miss, get wrong, or that make the difference between a good and a bad visit. Best time to arrive, what to prioritise, what's overrated, crowd or seasonal notes, what to wear. Don't invent generic filler — only write what's specifically true about this castle and you can back from context.
 
-**Combine with** — name one or two specific nearby castles already published on the site, and link to them with internal markdown links: `[Castle Name](/castles/country/castle-id)`. Pick pairings that are genuinely practical (within a day-trip range from the same city or along the same route). Skip this section only if there is no reasonable on-site pairing — but actively look for one in `nearby_castles` before skipping. Do not force a weak pairing just to fill the section.
+**Combine with** — name one or two specific nearby castles already published on the site, and link to them with internal markdown links: `[Castle Name](/castles/country/castle-id)`. Pick pairings that are genuinely practical (within a day-trip range from the same city or along the same route). Skip this section only if there is no reasonable on-site pairing — but actively look for one in the "Nearby Castles" block of the page (not only in `nearby_castles`) before skipping. Do not force a weak pairing just to fill the section.
+
+> **Note on `nearby_castles`:** in a new ficha it can stay empty. The page always shows the nearest castle and fills the block by distance (`lib/nearby.js`). Write an id there only to keep an important castle that the distance would leave out. There is no need to edit the neighbouring fichas when you publish a new one.
 
 #### What not to do
 

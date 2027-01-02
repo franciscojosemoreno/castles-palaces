@@ -111,8 +111,9 @@ export interface Castle {
   last_updated: string;
 
   routes: string[];
-  // Manual "Nearby Castles" list: only castles within 150 km (scripts/check-nearby.mjs). The page shows
-  // them closest first, with the distance.
+  // Castles to keep in the "Nearby Castles" block whatever the distance ranking says: only castles within 150 km
+  // (scripts/check-nearby.mjs). It can be empty: the page always adds the nearest castle and fills the block up to
+  // 4 by distance (lib/nearby.js).
   nearby_castles?: string[];
   // "More castles in <country>": same-country castles that are too far to be nearby (max 4).
   more_castles_in_country?: string[];

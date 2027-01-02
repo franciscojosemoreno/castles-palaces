@@ -1,6 +1,9 @@
 import fs from 'fs';
 import path from 'path';
 import { Castle, CountryStats } from '@/types';
+import { buildNearbyMap, findNearbyHotels, haversineDistanceKm, hasVisitProduct, pickMoreInCountry, NEARBY_HOTEL_RADIUS_KM } from '@/lib/nearby';
+
+export { haversineDistanceKm, hasVisitProduct, NEARBY_HOTEL_RADIUS_KM };
 
 const CASTLES_DIR = path.join(process.cwd(), 'data/castles');
 
@@ -66,87 +69,69 @@ export function getCastlesByIds(ids: string[]): Castle[] {
     .filter((c): c is Castle => c !== undefined);
 }
 
-// Great-circle distance in km. "Nearby" is ranked and capped by this real distance (1° of longitude
-// is ~111 km at the equator but ~70 km at Portugal's latitude, so degree distance is not usable).
-export function haversineDistanceKm(lat1: number, lng1: number, lat2: number, lng2: number): number {
-  const R = 6371;
-  const dLat = (lat2 - lat1) * Math.PI / 180;
-  const dLng = (lng2 - lng1) * Math.PI / 180;
-  const a =
-    Math.sin(dLat / 2) ** 2 +
-    Math.cos(lat1 * Math.PI / 180) * Math.cos(lat2 * Math.PI / 180) * Math.sin(dLng / 2) ** 2;
-  return R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
-}
-
-/** Nothing farther than this is shown as "Nearby" (scripts/check-nearby.mjs enforces it on the data). */
-export const MAX_NEARBY_DISTANCE_KM = 150;
-/** A castle with nothing within MAX_NEARBY_DISTANCE_KM shows this many nearest castles anyway... */
-const NEARBY_FALLBACK_COUNT = 2;
-/** ...unless even the nearest one is farther than this: then there is no Nearby block at all (see getMoreCastlesInCountry). */
-export const NEARBY_HIDE_BEYOND_KM = 500;
-
 export interface NearbyCastle {
   castle: Castle;
   distanceKm: number;
 }
 
+interface NearbyIndex {
+  /** castle id -> ids of its "Nearby Castles" block, closest first (lib/nearby.js) */
+  ids: Map<string, string[]>;
+  published: Map<string, Castle>;
+}
+
+let nearbyIndex: NearbyIndex | null = null;
+
 /**
- * The "Nearby Castles" block: at most `limit` castles within MAX_NEARBY_DISTANCE_KM, closest first,
- * with their distance. A manual `nearby_castles` list is used when there is one, otherwise the
- * closest castles by coordinates. A castle with nothing within MAX_NEARBY_DISTANCE_KM (an island or
- * a remote site) shows its 2 nearest with their distance; if even the nearest is farther than
- * NEARBY_HIDE_BEYOND_KM (Angra do Heroísmo, in the Azores) the block is empty and the page lists the
- * nearest castles of its own country under "More castles in <country>" instead.
- * `excludeIds` (the hotels already shown in "Stay in a castle nearby") are taken out before the list
- * is cut to `limit`, so the block still fills up with the next castles.
+ * The Nearby blocks of the whole site, worked out together because a castle that nobody links to is added to a
+ * neighbour's block. Built once per process in production; in development it is rebuilt on every request, so an
+ * edit to the data shows on reload.
  */
-export function getNearbyCastles(castle: Castle, limit = 4, excludeIds: ReadonlySet<string> = new Set()): NearbyCastle[] {
-  const withDistance = (c: Castle): NearbyCastle => ({
-    castle: c,
-    distanceKm: haversineDistanceKm(castle.lat, castle.lng, c.lat, c.lng),
-  });
-  const byDistance = (a: NearbyCastle, b: NearbyCastle) => a.distanceKm - b.distanceKm;
-  const keep = (c: Castle) => !excludeIds.has(c.id);
-
-  if (castle.nearby_castles && castle.nearby_castles.length > 0) {
-    return getCastlesByIds(castle.nearby_castles).filter(keep).map(withDistance).sort(byDistance).slice(0, limit);
-  }
-
-  const ranked = getPublishedCastles().filter((c) => c.id !== castle.id && keep(c)).map(withDistance).sort(byDistance);
-  const near = ranked.filter((item) => item.distanceKm <= MAX_NEARBY_DISTANCE_KM).slice(0, limit);
-  if (near.length > 0) return near;
-  if (!ranked.length || ranked[0].distanceKm > NEARBY_HIDE_BEYOND_KM) return [];
-  return ranked.slice(0, NEARBY_FALLBACK_COUNT);
-}
-
-/** The "Stay in a castle nearby" block lists castle hotels within this straight-line distance. */
-export const NEARBY_HOTEL_RADIUS_KM = 30;
-const NEARBY_HOTEL_LIMIT = 3;
-
-/** A castle with a visit product (a GetYourGuide tour or a GetYourGuide search): hotel-only pages have neither. */
-export function hasVisitProduct(castle: Castle): boolean {
-  return Boolean(castle.gyg_featured_tours?.length) || Boolean(castle.gyg_search_query);
+function getNearbyIndex(): NearbyIndex {
+  if (nearbyIndex) return nearbyIndex;
+  const castles = getPublishedCastles();
+  const index = {
+    ids: buildNearbyMap(castles),
+    published: new Map(castles.map((c) => [c.id, c] as [string, Castle])),
+  };
+  if (process.env.NODE_ENV === 'production') nearbyIndex = index;
+  return index;
 }
 
 /**
- * The "Stay in a castle nearby" block of a visit page: up to NEARBY_HOTEL_LIMIT published castle hotels within
+ * The "Nearby Castles" block, closest first, with the distance. The manual `nearby_castles` list is kept, the
+ * nearest castle is always there, and the block is filled up to 4 with the closest castles within 150 km; it can
+ * reach 6 when it takes in castles that no other page links to. A castle with nothing within 150 km (an island or
+ * a remote site) shows its 2 nearest; if even the nearest is farther than 500 km (Angra do Heroísmo, in the Azores)
+ * the block is empty and the page lists castles of its own country under "More castles in <country>" instead.
+ * Hotels already shown in "Stay in a castle nearby" are left out. Full rule: lib/nearby.js.
+ */
+export function getNearbyCastles(castle: Castle): NearbyCastle[] {
+  const { ids, published } = getNearbyIndex();
+  return (ids.get(castle.id) ?? []).flatMap((id) => {
+    const c = published.get(id);
+    return c ? [{ castle: c, distanceKm: haversineDistanceKm(castle.lat, castle.lng, c.lat, c.lng) }] : [];
+  });
+}
+
+/**
+ * The "Stay in a castle nearby" block of a visit page: up to 3 published castle hotels within
  * NEARBY_HOTEL_RADIUS_KM in a straight line, closest first, with their distance. The castle itself is never listed
  * (a castle that is both a visit and a hotel), and a hotel whose booking is paused is left out. Hotel-only pages
  * show no block: it is for the visit pages, which are the ones that receive the traffic of the well-known castles.
  */
 export function getNearbyHotels(castle: Castle): NearbyCastle[] {
   if (!hasVisitProduct(castle)) return [];
-  return getPublishedCastles()
-    .filter((c) => c.id !== castle.id && c.hotel?.is_hotel === true && !c.hotel.booking_paused)
-    .map((c) => ({ castle: c, distanceKm: haversineDistanceKm(castle.lat, castle.lng, c.lat, c.lng) }))
-    .filter((item) => item.distanceKm <= NEARBY_HOTEL_RADIUS_KM)
-    .sort((a, b) => a.distanceKm - b.distanceKm)
-    .slice(0, NEARBY_HOTEL_LIMIT);
+  return findNearbyHotels(castle, getPublishedCastles());
 }
 
-/** The "More castles in <country>" block: same-country castles listed by hand that are too far to be "nearby" (max 4). */
-export function getMoreCastlesInCountry(castle: Castle, limit = 4): Castle[] {
-  return getCastlesByIds(castle.more_castles_in_country ?? []).slice(0, limit);
+/**
+ * The "More castles in <country>" block: same-country castles listed by hand that are too far to be "nearby" (max 4).
+ * A castle already shown in "Nearby Castles" on the same page is left out, so a page never repeats one (a remote
+ * castle shows its 2 nearest, which can also be in this list). When none is left the page shows no block.
+ */
+export function getMoreCastlesInCountry(castle: Castle): Castle[] {
+  return getCastlesByIds(pickMoreInCountry(castle, getNearbyIndex().ids.get(castle.id) ?? []));
 }
 
 export function getCountryStats(country: string): CountryStats {
